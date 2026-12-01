@@ -1,34 +1,34 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
-  "snapshot": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-  "updated_at": "2026-11-30 09:51:37 AM ET",
-  "generated_at": "2026-11-30 09:51:37 AM ET",
+  "headline": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+  "snapshot": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+  "updated_at": "2026-12-01 12:15:16 AM ET",
+  "generated_at": "2026-12-01 12:15:16 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 59,
-    "live_fresh_items": 7,
-    "editor_fresh_items": 12,
-    "public_fallback_items": 18,
-    "stale_or_blocked_items": 52,
+    "live_fresh_items": 17,
+    "editor_fresh_items": 38,
+    "public_fallback_items": 44,
+    "stale_or_blocked_items": 42,
     "unknown_date_items": 0,
-    "last_checked": "2026-11-30 09:51:37 AM ET"
+    "last_checked": "2026-12-01 12:15:16 AM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "snapshot": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "snapshot": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of... The competitive question is whether this changes the model race, enterprise integrations or...",
       "key_data": [
-        "Key people or organizations: Amazon, Microsoft, Google, Google Workspace",
-        "Specific figures mentioned: 365",
+        "Key people or organizations: OpenAI, Apple, In, California",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Amazon launches AI office apps to challenge Microsoft and Google"
+        "Story focus: OpenAI countersues Apple for allegedly stealing trade secrets",
+        "Source context: Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -36,29 +36,59 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Amazon.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-11-30T08:14:30-05:00",
-      "age_hours": "1.62",
+      "published": "2026-11-30T14:14:07-05:00",
+      "age_hours": "10.02",
       "freshness_status": "fresh",
-      "editorial_score": "134",
-      "urgency": "WATCH"
+      "editorial_score": "122",
+      "urgency": ""
     },
     {
-      "headline": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "snapshot": "The former AI partners are trading accusations as they prepare to compete in hardware. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "snapshot": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: OpenAI, Apple",
+        "Key people or organizations: Anthropic, And",
+        "Specific figures mentioned: 14",
+        "AI desk signal: model, chip, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 17:22:08 +0000",
+      "age_hours": "11.89",
+      "freshness_status": "fresh",
+      "editorial_score": "144",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "snapshot": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: OpenAI, French",
+        "Specific figures mentioned: 1808",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI says Apple is trying to crush its hardware ambitions",
-        "Source context: The former AI partners are trading accusations as they prepare to compete in hardware. The competitive question is whether this changes the model..."
+        "Story focus: OpenAI's latest model cracked a historical mystery. That's a warning for the future."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -71,115 +101,115 @@
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Mon, 30 Nov 2026 14:40:03 +0000",
-      "age_hours": "0.19",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "age_hours": "9.10",
       "freshness_status": "fresh",
-      "editorial_score": "92",
+      "editorial_score": "118",
       "urgency": ""
     },
     {
-      "headline": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "snapshot": "The eight-months-old startup raised a $200 million Series A led by Coatue. The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
+      "headline": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "snapshot": "AI agents can make edits, leave comments on documents, spreadsheets, presentations. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Next, CPU, Nuvacore, Series",
-        "Specific figures mentioned: $2.2B, $200 million",
-        "Story focus: Next-gen CPU startup Nuvacore hits $2.2B valuation",
-        "Source context: The eight-months-old startup raised a $200 million Series A led by Coatue. The business angle is capital allocation: investors and strategic buyers..."
+        "Key people or organizations: Amazon",
+        "AI desk signal: model, agent, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Amazon takes another shot at productivity software, this time with AI agents",
+        "Source context: AI agents can make edits, leave comments on documents, spreadsheets, presentations. The competitive question is whether this changes the model race,..."
       ],
       "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Next.",
-        "Track whether competitors, regulators or enterprise customers respond.",
+        "Watch for follow-up statements, product details or customer evidence from Amazon.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 20:13:36 +0000",
+      "age_hours": "9.03",
+      "freshness_status": "fresh",
+      "editorial_score": "120",
+      "urgency": ""
+    },
+    {
+      "headline": "Apple launches its first (RED) products in three years",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "snapshot": "(RED) Apple products return for World AIDS day.",
+      "key_data": [
+        "Key people or organizations: Apple, RED, World AIDS",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Apple launches its first (RED) products in three years",
+        "Source context: (RED) Apple products return for World AIDS day."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Apple.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 30 Nov 2026 14:11:43 +0000",
-      "age_hours": "0.67",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 21:27:12 +0000",
+      "age_hours": "7.80",
       "freshness_status": "fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "snapshot": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Actual End, End Encrypted AI Chatbot, Has Arrived, Sort Of",
-        "Specific figures mentioned: 0",
-        "AI desk signal: model, enterprise",
-        "Story focus: An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-        "Source context: Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Actual End.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 30 Nov 2026 08:00:00 +0000",
-      "age_hours": "6.86",
-      "freshness_status": "fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "'Like Being Friends With Your Drug Dealer': Inside AA for AI",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "snapshot": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology? The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Like Being Friends With, Your Drug Dealer, Inside AA, Experts",
-        "Specific figures mentioned: 12",
-        "AI desk signal: model, enterprise",
-        "Story focus: 'Like Being Friends With Your Drug Dealer'",
-        "Source context: Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Like Being Friends With.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 30 Nov 2026 07:00:00 +0000",
-      "age_hours": "7.86",
-      "freshness_status": "fresh",
-      "editorial_score": "70",
+      "editorial_score": "110",
       "urgency": "WATCH"
     }
   ],
   "editor_signals": [
     {
-      "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "snapshot": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "snapshot": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Amazon, Microsoft, Google, Google Workspace",
-        "Specific figures mentioned: 365",
+        "Key people or organizations: Anthropic, And",
+        "Specific figures mentioned: 14",
+        "AI desk signal: model, chip, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 17:22:08 +0000",
+      "age_hours": "11.89",
+      "freshness_status": "fresh",
+      "editorial_score": "144",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "snapshot": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: OpenAI, Apple, In, California",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Amazon launches AI office apps to challenge Microsoft and Google"
+        "Story focus: OpenAI countersues Apple for allegedly stealing trade secrets",
+        "Source context: Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -187,29 +217,29 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Amazon.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-11-30T08:14:30-05:00",
-      "age_hours": "1.62",
+      "published": "2026-11-30T14:14:07-05:00",
+      "age_hours": "10.02",
       "freshness_status": "fresh",
-      "editorial_score": "134",
-      "urgency": "WATCH"
+      "editorial_score": "122",
+      "urgency": ""
     },
     {
-      "headline": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "snapshot": "The former AI partners are trading accusations as they prepare to compete in hardware. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "snapshot": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: OpenAI, Apple",
+        "Key people or organizations: OpenAI, French",
+        "Specific figures mentioned: 1808",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI says Apple is trying to crush its hardware ambitions",
-        "Source context: The former AI partners are trading accusations as they prepare to compete in hardware. The competitive question is whether this changes the model..."
+        "Story focus: OpenAI's latest model cracked a historical mystery. That's a warning for the future."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -222,53 +252,54 @@
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Mon, 30 Nov 2026 14:40:03 +0000",
-      "age_hours": "0.19",
-      "freshness_status": "fresh",
-      "editorial_score": "92",
-      "urgency": ""
-    },
-    {
-      "headline": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "snapshot": "The eight-months-old startup raised a $200 million Series A led by Coatue. The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
-      "key_data": [
-        "Key people or organizations: Next, CPU, Nuvacore, Series",
-        "Specific figures mentioned: $2.2B, $200 million",
-        "Story focus: Next-gen CPU startup Nuvacore hits $2.2B valuation",
-        "Source context: The eight-months-old startup raised a $200 million Series A led by Coatue. The business angle is capital allocation: investors and strategic buyers..."
-      ],
-      "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Next.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Mon, 30 Nov 2026 14:11:43 +0000",
-      "age_hours": "0.67",
+      "published": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "age_hours": "9.10",
       "freshness_status": "fresh",
-      "editorial_score": "72",
+      "editorial_score": "118",
       "urgency": ""
     },
     {
-      "headline": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "snapshot": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "snapshot": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
       "key_data": [
-        "Key people or organizations: Actual End, End Encrypted AI Chatbot, Has Arrived, Sort Of",
-        "Specific figures mentioned: 0",
-        "AI desk signal: model, enterprise",
-        "Story focus: An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-        "Source context: Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may..."
+        "Key people or organizations: Now Jensen Huang, Nvidia, Nvidia CEO Jensen Huang, Chief Compliance",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Now Jensen Huang says Nvidia will get tough on AI export controls",
+        "Source context: Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Now Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-11-30T10:03:11-05:00",
+      "age_hours": "14.20",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "120",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "snapshot": "AI agents can make edits, leave comments on documents, spreadsheets, presentations. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Amazon",
+        "AI desk signal: model, agent, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Amazon takes another shot at productivity software, this time with AI agents",
+        "Source context: AI agents can make edits, leave comments on documents, spreadsheets, presentations. The competitive question is whether this changes the model race,..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -276,66 +307,66 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Actual End.",
+        "Watch for follow-up statements, product details or customer evidence from Amazon.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 30 Nov 2026 08:00:00 +0000",
-      "age_hours": "6.86",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 20:13:36 +0000",
+      "age_hours": "9.03",
       "freshness_status": "fresh",
-      "editorial_score": "72",
+      "editorial_score": "120",
       "urgency": ""
-    },
-    {
-      "headline": "'Like Being Friends With Your Drug Dealer': Inside AA for AI",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "snapshot": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology? The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Like Being Friends With, Your Drug Dealer, Inside AA, Experts",
-        "Specific figures mentioned: 12",
-        "AI desk signal: model, enterprise",
-        "Story focus: 'Like Being Friends With Your Drug Dealer'",
-        "Source context: Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Like Being Friends With.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 30 Nov 2026 07:00:00 +0000",
-      "age_hours": "7.86",
-      "freshness_status": "fresh",
-      "editorial_score": "70",
-      "urgency": "WATCH"
     }
   ],
   "key_storylines": [
-    "Amazon launches AI office apps to challenge Microsoft and Google",
-    "OpenAI says Apple is trying to crush its hardware ambitions",
-    "Next-gen CPU startup Nuvacore hits $2.2B valuation"
+    "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+    "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "OpenAI's latest model cracked a historical mystery. That's a warning for the future."
   ],
   "sections": [
     {
-      "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "snapshot": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "snapshot": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Amazon, Microsoft, Google, Google Workspace",
-        "Specific figures mentioned: 365",
+        "Key people or organizations: Anthropic, And",
+        "Specific figures mentioned: 14",
+        "AI desk signal: model, chip, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 17:22:08 +0000",
+      "age_hours": "11.89",
+      "freshness_status": "fresh",
+      "editorial_score": "144",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "snapshot": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: OpenAI, Apple, In, California",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Amazon launches AI office apps to challenge Microsoft and Google"
+        "Story focus: OpenAI countersues Apple for allegedly stealing trade secrets",
+        "Source context: Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -343,29 +374,29 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Amazon.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-11-30T08:14:30-05:00",
-      "age_hours": "1.62",
+      "published": "2026-11-30T14:14:07-05:00",
+      "age_hours": "10.02",
       "freshness_status": "fresh",
-      "editorial_score": "134",
-      "urgency": "WATCH"
+      "editorial_score": "122",
+      "urgency": ""
     },
     {
-      "headline": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "snapshot": "The former AI partners are trading accusations as they prepare to compete in hardware. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "snapshot": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: OpenAI, Apple",
+        "Key people or organizations: OpenAI, French",
+        "Specific figures mentioned: 1808",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI says Apple is trying to crush its hardware ambitions",
-        "Source context: The former AI partners are trading accusations as they prepare to compete in hardware. The competitive question is whether this changes the model..."
+        "Story focus: OpenAI's latest model cracked a historical mystery. That's a warning for the future."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -378,129 +409,189 @@
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Mon, 30 Nov 2026 14:40:03 +0000",
-      "age_hours": "0.19",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "age_hours": "9.10",
       "freshness_status": "fresh",
-      "editorial_score": "92",
+      "editorial_score": "118",
       "urgency": ""
     },
     {
-      "headline": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "snapshot": "The eight-months-old startup raised a $200 million Series A led by Coatue. The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
+      "headline": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "snapshot": "AI agents can make edits, leave comments on documents, spreadsheets, presentations. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Next, CPU, Nuvacore, Series",
-        "Specific figures mentioned: $2.2B, $200 million",
-        "Story focus: Next-gen CPU startup Nuvacore hits $2.2B valuation",
-        "Source context: The eight-months-old startup raised a $200 million Series A led by Coatue. The business angle is capital allocation: investors and strategic buyers..."
+        "Key people or organizations: Amazon",
+        "AI desk signal: model, agent, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Amazon takes another shot at productivity software, this time with AI agents",
+        "Source context: AI agents can make edits, leave comments on documents, spreadsheets, presentations. The competitive question is whether this changes the model race,..."
       ],
       "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Next.",
-        "Track whether competitors, regulators or enterprise customers respond.",
+        "Watch for follow-up statements, product details or customer evidence from Amazon.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 20:13:36 +0000",
+      "age_hours": "9.03",
+      "freshness_status": "fresh",
+      "editorial_score": "120",
+      "urgency": ""
+    },
+    {
+      "headline": "Apple launches its first (RED) products in three years",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "snapshot": "(RED) Apple products return for World AIDS day.",
+      "key_data": [
+        "Key people or organizations: Apple, RED, World AIDS",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Apple launches its first (RED) products in three years",
+        "Source context: (RED) Apple products return for World AIDS day."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Apple.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 30 Nov 2026 14:11:43 +0000",
-      "age_hours": "0.67",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 30 Nov 2026 21:27:12 +0000",
+      "age_hours": "7.80",
       "freshness_status": "fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "snapshot": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Actual End, End Encrypted AI Chatbot, Has Arrived, Sort Of",
-        "Specific figures mentioned: 0",
-        "AI desk signal: model, enterprise",
-        "Story focus: An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-        "Source context: Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Actual End.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 30 Nov 2026 08:00:00 +0000",
-      "age_hours": "6.86",
-      "freshness_status": "fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "'Like Being Friends With Your Drug Dealer': Inside AA for AI",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "snapshot": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology? The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Like Being Friends With, Your Drug Dealer, Inside AA, Experts",
-        "Specific figures mentioned: 12",
-        "AI desk signal: model, enterprise",
-        "Story focus: 'Like Being Friends With Your Drug Dealer'",
-        "Source context: Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Like Being Friends With.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 30 Nov 2026 07:00:00 +0000",
-      "age_hours": "7.86",
-      "freshness_status": "fresh",
-      "editorial_score": "70",
+      "editorial_score": "110",
       "urgency": "WATCH"
     },
     {
-      "headline": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "snapshot": "Caelus Space uses AI and satellite images to detect tiny structural shifts The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
+      "headline": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "snapshot": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Caelus Space",
-        "Story focus: This startup uses AI to predict building and bridge collapses from space",
-        "Source context: Caelus Space uses AI and satellite images to detect tiny structural shifts The business angle is capital allocation: investors and strategic buyers..."
+        "Key people or organizations: OpenAI, Anthropic, Dario Amodei, Sam Altman",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI echoes Anthropic's call to pace AI, minus the details",
+        "Source context: A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but..."
       ],
       "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Caelus Space.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "age_hours": "7.96",
+      "freshness_status": "fresh",
+      "editorial_score": "100",
+      "urgency": ""
+    },
+    {
+      "headline": "Anthropic says its AI hasn't broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "snapshot": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford,... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Anthropic, Early Sunday, Steve Weis, Cryptography Incident Review Group",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic says its AI hasn't broken current encryption standards",
+        "Source context: Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-11-30T18:06:28-05:00",
+      "age_hours": "6.15",
+      "freshness_status": "fresh",
+      "editorial_score": "84",
+      "urgency": ""
+    },
+    {
+      "headline": "Relax, Anthropic Probably Didn't Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "snapshot": "Despite doomsday rumors, Anthropic's forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that's widely used today. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Relax, Anthropic Probably Didn, Break Encryption, But It Could Pose",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Relax, Anthropic Probably Didn't Break Encryption. But It Could Pose a Post-Quantum Threat",
+        "Source context: Despite doomsday rumors, Anthropic's forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Relax.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Mon, 30 Nov 2026 18:02:03 +0000",
+      "age_hours": "11.22",
+      "freshness_status": "fresh",
+      "editorial_score": "76",
+      "urgency": ""
+    },
+    {
+      "headline": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "snapshot": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used...",
+      "key_data": [
+        "Key people or organizations: College Board, SAT, Advanced Placement, NPR",
+        "Story focus: The College Board says SAT test taker data was breached with help from AI",
+        "Source context: The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from College Board.",
         "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 30 Nov 2026 14:23:06 +0000",
-      "age_hours": "0.48",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-11-30T15:32:52-05:00",
+      "age_hours": "8.71",
       "freshness_status": "fresh",
-      "editorial_score": "62",
+      "editorial_score": "54",
       "urgency": ""
     }
   ],
