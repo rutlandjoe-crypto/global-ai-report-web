@@ -1,62 +1,123 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "OpenAI just dropped the cost of Dots by $80 a month",
-  "snapshot": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and... The competitive question is whether this changes the model race, enterprise integrations or...",
-  "updated_at": "2026-12-02 06:46:08 PM ET",
-  "generated_at": "2026-12-02 06:46:08 PM ET",
+  "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
+  "snapshot": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies...",
+  "updated_at": "2026-12-03 04:53:32 PM ET",
+  "generated_at": "2026-12-03 04:53:32 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 26,
-    "editor_fresh_items": 57,
+    "live_fresh_items": 31,
+    "editor_fresh_items": 55,
     "public_fallback_items": 60,
-    "stale_or_blocked_items": 34,
+    "stale_or_blocked_items": 29,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-02 06:46:08 PM ET"
+    "last_checked": "2026-12-03 04:53:32 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Professor says West Point fired him for challenging climate science censorship",
-      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-      "snapshot": "His lawsuit claims the academy censored climate science and violated his speech rights. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "snapshot": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies...",
       "key_data": [
-        "Key people or organizations: Professor, West Point, His",
-        "AI desk signal: lawsuit",
-        "Story focus: Professor says West Point fired him for challenging climate science censorship",
-        "Source context: His lawsuit claims the academy censored climate science and violated his speech rights. The story matters because AI is moving deeper into legal and..."
+        "Key people or organizations: Huang, Nvidia, Megaspeed, June",
+        "Specific figures mentioned: 2025",
+        "AI desk signal: chip, nvidia, data center",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Huang explains why Nvidia banned Megaspeed in June 2025"
       ],
       "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Professor.",
-        "Track court, regulator, creator, customer or enterprise responses.",
+        "Watch for follow-up statements, product details or customer evidence from Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+      "age_hours": "5.22",
+      "freshness_status": "fresh",
+      "editorial_score": "170",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "snapshot": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon,... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Anthropic, OpenAI, US, Amazon",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "Source context: An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-03T05:28:30-05:00",
+      "age_hours": "11.42",
+      "freshness_status": "fresh",
+      "editorial_score": "122",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "snapshot": "Microsoft-linked New Jersey data center is destroying kids' lives, lawsuit says. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Microsoft, Jersey",
+        "Specific figures mentioned: 24, 7",
+        "AI desk signal: chip, data center, enterprise, lawsuit",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
-      "published": "Wed, 02 Dec 2026 14:01:21 +0000",
-      "age_hours": "9.75",
+      "published": "Thu, 03 Dec 2026 18:39:06 +0000",
+      "age_hours": "3.24",
       "freshness_status": "fresh",
-      "editorial_score": "114",
-      "urgency": "BREAKING"
+      "editorial_score": "132",
+      "urgency": "DEVELOPING"
     },
     {
-      "headline": "Instagram bans 'unlabeled realistic AI content' from recommendations",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "snapshot": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
+      "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "snapshot": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
       "key_data": [
-        "Key people or organizations: Instagram, Meta, Facebook, In",
+        "Key people or organizations: Amazon",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Instagram bans 'unlabeled realistic AI content' from recommendations",
-        "Source context: Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new..."
+        "Story focus: Amazon bans AI toys that taught kids about bondage and finding knives",
+        "Source context: Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -64,119 +125,180 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Instagram.",
+        "Watch for follow-up statements, product details or customer evidence from Amazon.",
         "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-02T11:00:00-05:00",
-      "age_hours": "7.77",
+      "published": "2026-12-03T11:24:27-05:00",
+      "age_hours": "5.48",
       "freshness_status": "fresh",
-      "editorial_score": "94",
+      "editorial_score": "116",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Popular Deepfake 'Nudify' Apps Are Still Available in Europe Despite Ban",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "snapshot": "Despite a new prohibition, apps that remove people's clothing using AI are still readily available from within the EU. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "headline": "Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "snapshot": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Popular Deepfake, Nudify, Apps Are Still Available, Europe Despite Ban",
-        "Story focus: Popular Deepfake 'Nudify' Apps Are Still Available in Europe Despite Ban",
-        "Source context: Despite a new prohibition, apps that remove people's clothing using AI are still readily available from within the EU. The story matters because AI..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Popular Deepfake.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Wed, 02 Dec 2026 16:53:30 +0000",
-      "age_hours": "6.88",
-      "freshness_status": "fresh",
-      "editorial_score": "86",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "OpenAI just dropped the cost of Dots by $80 a month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "snapshot": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: OpenAI, Dots, Dots AI, ChatGPT",
-        "Specific figures mentioned: $80, $20, $100",
-        "AI desk signal: model, agent, enterprise",
+        "Key people or organizations: Nvidia CEO Jensen Huang, Senate",
+        "AI desk signal: chip, nvidia, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI just dropped the cost of Dots by $80 a month"
+        "Story focus: Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
+        "Source context: Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. The larger angle..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from Nvidia CEO Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-02T09:30:00-05:00",
-      "age_hours": "9.27",
-      "freshness_status": "fresh",
-      "editorial_score": "138",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "snapshot": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: Google, Gemini, Live, As",
-        "Specific figures mentioned: 4",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google says its new Gemini 4 voice model is faster — and can speak before you do"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-02T14:01:43-05:00",
-      "age_hours": "4.74",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 19:52:11 +0000",
+      "age_hours": "2.02",
       "freshness_status": "fresh",
       "editorial_score": "136",
-      "urgency": "WATCH"
+      "urgency": ""
     }
   ],
   "editor_signals": [
     {
-      "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "snapshot": "New independent safety evaluations find OpenAI and Anthropic's models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public...",
+      "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "snapshot": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies...",
       "key_data": [
-        "Key people or organizations: OpenAI, Anthropic AI, Anthropic",
-        "AI desk signal: model, agent",
+        "Key people or organizations: Huang, Nvidia, Megaspeed, June",
+        "Specific figures mentioned: 2025",
+        "AI desk signal: chip, nvidia, data center",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-        "Source context: New independent safety evaluations find OpenAI and Anthropic's models are less prone to cheating than rivals, highlighting disparities in AI agent..."
+        "Story focus: Huang explains why Nvidia banned Megaspeed in June 2025"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+      "age_hours": "5.22",
+      "freshness_status": "fresh",
+      "editorial_score": "170",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "snapshot": "Microsoft-linked New Jersey data center is destroying kids' lives, lawsuit says. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Microsoft, Jersey",
+        "Specific figures mentioned: 24, 7",
+        "AI desk signal: chip, data center, enterprise, lawsuit",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Thu, 03 Dec 2026 18:39:06 +0000",
+      "age_hours": "3.24",
+      "freshness_status": "fresh",
+      "editorial_score": "132",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "snapshot": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon,... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Anthropic, OpenAI, US, Amazon",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "Source context: An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-03T05:28:30-05:00",
+      "age_hours": "11.42",
+      "freshness_status": "fresh",
+      "editorial_score": "122",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "snapshot": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Nvidia CEO Jensen Huang, Senate",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
+        "Source context: Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. The larger angle..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia CEO Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 19:52:11 +0000",
+      "age_hours": "2.02",
+      "freshness_status": "fresh",
+      "editorial_score": "136",
+      "urgency": ""
+    },
+    {
+      "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "snapshot": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
+      "key_data": [
+        "Key people or organizations: Amazon",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Amazon bans AI toys that taught kids about bondage and finding knives",
+        "Source context: Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -184,119 +306,273 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Watch for follow-up statements, product details or customer evidence from Amazon.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-03T11:24:27-05:00",
+      "age_hours": "5.48",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": "DEVELOPING"
+    }
+  ],
+  "key_storylines": [
+    "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing",
+    "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption"
+  ],
+  "sections": [
+    {
+      "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "snapshot": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies...",
+      "key_data": [
+        "Key people or organizations: Huang, Nvidia, Megaspeed, June",
+        "Specific figures mentioned: 2025",
+        "AI desk signal: chip, nvidia, data center",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Huang explains why Nvidia banned Megaspeed in June 2025"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+      "age_hours": "5.22",
+      "freshness_status": "fresh",
+      "editorial_score": "170",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "snapshot": "Microsoft-linked New Jersey data center is destroying kids' lives, lawsuit says. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Microsoft, Jersey",
+        "Specific figures mentioned: 24, 7",
+        "AI desk signal: chip, data center, enterprise, lawsuit",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Thu, 03 Dec 2026 18:39:06 +0000",
+      "age_hours": "3.24",
+      "freshness_status": "fresh",
+      "editorial_score": "132",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "snapshot": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon,... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Anthropic, OpenAI, US, Amazon",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "Source context: An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-03T05:28:30-05:00",
+      "age_hours": "11.42",
+      "freshness_status": "fresh",
+      "editorial_score": "122",
+      "urgency": "BREAKING"
+    },
+    {
+      "headline": "Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "snapshot": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Nvidia CEO Jensen Huang, Senate",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
+        "Source context: Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them. The larger angle..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia CEO Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 19:52:11 +0000",
+      "age_hours": "2.02",
+      "freshness_status": "fresh",
+      "editorial_score": "136",
+      "urgency": ""
+    },
+    {
+      "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "snapshot": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
+      "key_data": [
+        "Key people or organizations: Amazon",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Amazon bans AI toys that taught kids about bondage and finding knives",
+        "Source context: Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Amazon.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-03T11:24:27-05:00",
+      "age_hours": "5.48",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Google has a new game-making tool for 'co-creation' with AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "snapshot": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: Google, Pillowfort, Gemini",
+        "Specific figures mentioned: 4, 2, 3",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Google has a new game-making tool for 'co-creation' with AI"
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-03T13:00:00-05:00",
+      "age_hours": "3.89",
+      "freshness_status": "fresh",
+      "editorial_score": "110",
+      "urgency": ""
+    },
+    {
+      "headline": "Warren tears into Nvidia's Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "snapshot": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products...",
+      "key_data": [
+        "Key people or organizations: Warren, Nvidia, Huang, China",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Warren tears into Nvidia's Huang over China chip sales and Trump ties",
+        "Source context: Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Warren.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 03 Dec 2026 15:48:02 +0000",
+      "age_hours": "6.09",
+      "freshness_status": "fresh",
+      "editorial_score": "110",
+      "urgency": ""
+    },
+    {
+      "headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "snapshot": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Amazon, Chatbot",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "Source context: Chatbot-powered toys need \"pre-approval,\" content filtering before being sold. The story matters because AI is moving deeper into legal and..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Amazon.",
         "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Tue, 01 Dec 2026 18:59:25 +0000",
-      "age_hours": "28.78",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "162",
-      "urgency": ""
-    },
-    {
-      "headline": "OpenAI just dropped the cost of Dots by $80 a month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "snapshot": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: OpenAI, Dots, Dots AI, ChatGPT",
-        "Specific figures mentioned: $80, $20, $100",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI just dropped the cost of Dots by $80 a month"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-02T09:30:00-05:00",
-      "age_hours": "9.27",
-      "freshness_status": "fresh",
-      "editorial_score": "138",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "snapshot": "Google's voice models are finally getting the Gemini 4 treatment. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Google, Gemini, Live, Live Translate",
-        "Specific figures mentioned: 4",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Governance angle: legal exposure, safety obligations and adoption risk.",
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
-      "published": "Wed, 02 Dec 2026 19:21:36 +0000",
-      "age_hours": "4.41",
+      "published": "Thu, 03 Dec 2026 21:38:30 +0000",
+      "age_hours": "0.25",
       "freshness_status": "fresh",
-      "editorial_score": "120",
+      "editorial_score": "102",
       "urgency": ""
     },
     {
-      "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "snapshot": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "headline": "Amazon just broke its own record for the largest launch contract in history",
+      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+      "snapshot": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
       "key_data": [
-        "Key people or organizations: Google, Gemini, Live, As",
-        "Specific figures mentioned: 4",
-        "AI desk signal: model, enterprise",
+        "Key people or organizations: Amazon, Blue Origin, United Launch Alliance, Amazon Leo",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google says its new Gemini 4 voice model is faster — and can speak before you do"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-02T14:01:43-05:00",
-      "age_hours": "4.74",
-      "freshness_status": "fresh",
-      "editorial_score": "136",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "snapshot": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Amazon, Ergo, AWS, Chinese",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
-        "Source context: AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their..."
+        "Story focus: Amazon just broke its own record for the largest launch contract in history",
+        "Source context: Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -308,316 +584,42 @@
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Tue, 01 Dec 2026 17:45:00 +0000",
-      "age_hours": "30.02",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "124",
-      "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "OpenAI just dropped the cost of Dots by $80 a month",
-    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "AWS is making Anthropic Claude available on-premises for the first time"
-  ],
-  "sections": [
-    {
-      "headline": "OpenAI just dropped the cost of Dots by $80 a month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "snapshot": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: OpenAI, Dots, Dots AI, ChatGPT",
-        "Specific figures mentioned: $80, $20, $100",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI just dropped the cost of Dots by $80 a month"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-02T09:30:00-05:00",
-      "age_hours": "9.27",
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Thu, 03 Dec 2026 10:31:08 +0000",
+      "age_hours": "11.37",
       "freshness_status": "fresh",
-      "editorial_score": "138",
+      "editorial_score": "102",
       "urgency": "WATCH"
     },
     {
-      "headline": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "snapshot": "Google's voice models are finally getting the Gemini 4 treatment. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "snapshot": "Gentlr promises a \"zero rupture\" breakup with the help of an AI replica. It's a fake startup promoting a horror film—but the future it imagines is already here. The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
       "key_data": [
-        "Key people or organizations: Google, Gemini, Live, Live Translate",
-        "Specific figures mentioned: 4",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
+        "Key people or organizations: Dystopian AI Breakup, Service Is Actually, Marketing Stunt, Gentlr",
+        "Story focus: That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+        "Source context: Gentlr promises a \"zero rupture\" breakup with the help of an AI replica. It's a fake startup promoting a horror film—but the future it imagines is..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
+        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
+        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Wed, 02 Dec 2026 19:21:36 +0000",
-      "age_hours": "4.41",
-      "freshness_status": "fresh",
-      "editorial_score": "120",
-      "urgency": ""
-    },
-    {
-      "headline": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "snapshot": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: AWS, Anthropic Claude, By, Factories",
-        "AI desk signal: chip, data center, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: AWS is making Anthropic Claude available on-premises for the first time",
-        "Source context: By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from AWS.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 02 Dec 2026 14:00:00 +0000",
-      "age_hours": "9.77",
-      "freshness_status": "fresh",
-      "editorial_score": "118",
-      "urgency": ""
-    },
-    {
-      "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "snapshot": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: Google, Gemini, Live, As",
-        "Specific figures mentioned: 4",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google says its new Gemini 4 voice model is faster — and can speak before you do"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-02T14:01:43-05:00",
-      "age_hours": "4.74",
-      "freshness_status": "fresh",
-      "editorial_score": "136",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "snapshot": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Sequoia, Index, Bessemer, Ora",
-        "Specific figures mentioned: $75M, $435M",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Sequoia.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 02 Dec 2026 13:00:00 +0000",
-      "age_hours": "10.77",
-      "freshness_status": "fresh",
-      "editorial_score": "114",
-      "urgency": ""
-    },
-    {
-      "headline": "Professor says West Point fired him for challenging climate science censorship",
-      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-      "snapshot": "His lawsuit claims the academy censored climate science and violated his speech rights. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Professor, West Point, His",
-        "AI desk signal: lawsuit",
-        "Story focus: Professor says West Point fired him for challenging climate science censorship",
-        "Source context: His lawsuit claims the academy censored climate science and violated his speech rights. The story matters because AI is moving deeper into legal and..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Professor.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Wed, 02 Dec 2026 14:01:21 +0000",
-      "age_hours": "9.75",
-      "freshness_status": "fresh",
-      "editorial_score": "114",
-      "urgency": "BREAKING"
-    },
-    {
-      "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "snapshot": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: OpenAI, Dots, ChatGPT Plus, ChatGPT",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI rolls out Dots agent to ChatGPT Plus",
-        "Source context: OpenAI is also updating ChatGPT mobile app's design with a tab for dots. The competitive question is whether this changes the model race, enterprise..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 02 Dec 2026 14:35:00 +0000",
-      "age_hours": "9.19",
-      "freshness_status": "fresh",
-      "editorial_score": "110",
-      "urgency": ""
-    },
-    {
-      "headline": "Instagram bans 'unlabeled realistic AI content' from recommendations",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "snapshot": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
-      "key_data": [
-        "Key people or organizations: Instagram, Meta, Facebook, In",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Instagram bans 'unlabeled realistic AI content' from recommendations",
-        "Source context: Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Instagram.",
+        "Watch for follow-up statements, product details or customer evidence from Dystopian AI Breakup.",
         "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-02T11:00:00-05:00",
-      "age_hours": "7.77",
-      "freshness_status": "fresh",
-      "editorial_score": "94",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Don't Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "snapshot": "A new benchmark exposes some surprising weaknesses in the abilities of today's most advanced models The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Don, Panic, Is Still Too, Lazy",
-        "AI desk signal: model, enterprise",
-        "Story focus: Don't Panic",
-        "Source context: A new benchmark exposes some surprising weaknesses in the abilities of today's most advanced models The competitive question is whether this changes..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Don.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
-      "published": "Wed, 02 Dec 2026 19:38:13 +0000",
-      "age_hours": "4.13",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "age_hours": "7.89",
       "freshness_status": "fresh",
-      "editorial_score": "90",
+      "editorial_score": "62",
       "urgency": ""
-    },
-    {
-      "headline": "Popular Deepfake 'Nudify' Apps Are Still Available in Europe Despite Ban",
-      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-      "snapshot": "Despite a new prohibition, apps that remove people's clothing using AI are still readily available from within the EU. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Popular Deepfake, Nudify, Apps Are Still Available, Europe Despite Ban",
-        "Story focus: Popular Deepfake 'Nudify' Apps Are Still Available in Europe Despite Ban",
-        "Source context: Despite a new prohibition, apps that remove people's clothing using AI are still readily available from within the EU. The story matters because AI..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Popular Deepfake.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Wed, 02 Dec 2026 16:53:30 +0000",
-      "age_hours": "6.88",
-      "freshness_status": "fresh",
-      "editorial_score": "86",
-      "urgency": "DEVELOPING"
     }
   ],
   "editorial_brain": {
