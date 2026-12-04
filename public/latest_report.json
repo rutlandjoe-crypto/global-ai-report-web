@@ -1,112 +1,51 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "AI Kids Toys Are Close to Extinction This Christmas",
-  "snapshot": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don't have much holiday cheer left. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-  "updated_at": "2026-12-04 07:43:25 AM ET",
-  "generated_at": "2026-12-04 07:43:25 AM ET",
+  "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+  "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+  "updated_at": "2026-12-04 02:30:13 PM ET",
+  "generated_at": "2026-12-04 02:30:13 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 4,
-    "editor_fresh_items": 44,
+    "live_fresh_items": 13,
+    "editor_fresh_items": 48,
     "public_fallback_items": 60,
-    "stale_or_blocked_items": 56,
+    "stale_or_blocked_items": 47,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-04 07:43:25 AM ET"
+    "last_checked": "2026-12-04 02:30:13 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "snapshot": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies...",
+      "headline": "DoorDash systems were hacked using 'automated AI tools'",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "snapshot": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their...",
       "key_data": [
-        "Key people or organizations: Huang, Nvidia, Megaspeed, June",
-        "Specific figures mentioned: 2025",
-        "AI desk signal: chip, nvidia, data center",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Huang explains why Nvidia banned Megaspeed in June 2025"
+        "Key people or organizations: DoorDash, November, According",
+        "Story focus: DoorDash systems were hacked using 'automated AI tools'",
+        "Source context: DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November...."
       ],
       "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Huang.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Thu, 03 Dec 2026 16:40:08 +0000",
-      "age_hours": "20.05",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "140",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "snapshot": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
-      "key_data": [
-        "Key people or organizations: Amazon",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Amazon bans AI toys that taught kids about bondage and finding knives",
-        "Source context: Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Amazon.",
-        "Track whether competitors, regulators or enterprise customers respond.",
+        "Watch for follow-up statements, product details or customer evidence from DoorDash.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-03T11:24:27-05:00",
-      "age_hours": "20.32",
-      "freshness_status": "editor_fresh",
+      "published": "2026-12-04T08:57:34-05:00",
+      "age_hours": "5.54",
+      "freshness_status": "fresh",
       "editorial_score": "86",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "snapshot": "Microsoft-linked New Jersey data center is destroying kids' lives, lawsuit says. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Microsoft, Jersey",
-        "Specific figures mentioned: 24, 7",
-        "AI desk signal: chip, data center, enterprise, lawsuit",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing"
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Thu, 03 Dec 2026 18:39:06 +0000",
-      "age_hours": "18.07",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "102",
-      "urgency": "DEVELOPING"
+      "urgency": "WATCH"
     },
     {
       "headline": "AI Kids Toys Are Close to Extinction This Christmas",
@@ -132,38 +71,98 @@
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "age_hours": "1.72",
+      "age_hours": "8.50",
       "freshness_status": "fresh",
       "editorial_score": "84",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "snapshot": "Help yourself to prizes by helping us raise money for good causes.",
+      "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
       "key_data": [
-        "Key people or organizations: Win, Ars Technica Charity Drive, Help",
-        "Specific figures mentioned: 2026",
-        "Story focus: Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-        "Source context: Help yourself to prizes by helping us raise money for good causes."
+        "Key people or organizations: Rocket Report, Iran, ICBMs, Amazon",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Rocket Report",
+        "Source context: Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
       ],
       "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Win.",
-        "Track whether competitors, regulators or enterprise customers respond.",
+        "Watch for follow-up statements, product details or customer evidence from Rocket Report.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
-      "published": "Fri, 04 Dec 2026 12:00:10 +0000",
-      "age_hours": "0.72",
+      "published": "Fri, 04 Dec 2026 16:16:49 +0000",
+      "age_hours": "3.22",
       "freshness_status": "fresh",
-      "editorial_score": "54",
+      "editorial_score": "102",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "snapshot": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal,... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: Trump, Jensen Huang, President Donald Trump, Nvidia CEO Jensen Huang",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Trump is flip-flopping on Jensen Huang — or is he?",
+        "Source context: President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Trump.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-04T13:45:03-05:00",
+      "age_hours": "0.75",
+      "freshness_status": "fresh",
+      "editorial_score": "84",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Jensen Huang's testimony has made Nvidia's mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "snapshot": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Jensen Huang, Nvidia, Capitol Hill",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Jensen Huang's testimony has made Nvidia's mess a lot bigger",
+        "Source context: Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect. The larger angle is AI infrastructure: compute..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 04 Dec 2026 18:52:15 +0000",
+      "age_hours": "0.63",
+      "freshness_status": "fresh",
+      "editorial_score": "94",
       "urgency": ""
     }
   ],
@@ -193,69 +192,67 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 03 Dec 2026 16:40:08 +0000",
-      "age_hours": "20.05",
+      "age_hours": "26.83",
       "freshness_status": "editor_fresh",
       "editorial_score": "140",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing",
-      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "snapshot": "Microsoft-linked New Jersey data center is destroying kids' lives, lawsuit says. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
       "key_data": [
-        "Key people or organizations: Microsoft, Jersey",
-        "Specific figures mentioned: 24, 7",
-        "AI desk signal: chip, data center, enterprise, lawsuit",
+        "Key people or organizations: Rocket Report, Iran, ICBMs, Amazon",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Microsoft sued by families sick of data center's 24/7 noise, high-pitched squealing"
+        "Story focus: Rocket Report",
+        "Source context: Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
       ],
       "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Watch for follow-up statements, product details or customer evidence from Rocket Report.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
-      "published": "Thu, 03 Dec 2026 18:39:06 +0000",
-      "age_hours": "18.07",
-      "freshness_status": "editor_fresh",
+      "published": "Fri, 04 Dec 2026 16:16:49 +0000",
+      "age_hours": "3.22",
+      "freshness_status": "fresh",
       "editorial_score": "102",
-      "urgency": "DEVELOPING"
+      "urgency": "WATCH"
     },
     {
-      "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "snapshot": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
+      "headline": "DoorDash systems were hacked using 'automated AI tools'",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "snapshot": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their...",
       "key_data": [
-        "Key people or organizations: Amazon",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Amazon bans AI toys that taught kids about bondage and finding knives",
-        "Source context: Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for..."
+        "Key people or organizations: DoorDash, November, According",
+        "Story focus: DoorDash systems were hacked using 'automated AI tools'",
+        "Source context: DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November...."
       ],
       "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Amazon.",
-        "Track whether competitors, regulators or enterprise customers respond.",
+        "Watch for follow-up statements, product details or customer evidence from DoorDash.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-03T11:24:27-05:00",
-      "age_hours": "20.32",
-      "freshness_status": "editor_fresh",
+      "published": "2026-12-04T08:57:34-05:00",
+      "age_hours": "5.54",
+      "freshness_status": "fresh",
       "editorial_score": "86",
-      "urgency": "DEVELOPING"
+      "urgency": "WATCH"
     },
     {
       "headline": "Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
@@ -282,161 +279,9 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 03 Dec 2026 19:52:11 +0000",
-      "age_hours": "16.85",
+      "age_hours": "23.63",
       "freshness_status": "editor_fresh",
       "editorial_score": "106",
-      "urgency": ""
-    },
-    {
-      "headline": "AI Kids Toys Are Close to Extinction This Christmas",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "snapshot": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don't have much holiday cheer left. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Kids Toys Are, Close, Extinction This Christmas, Delisted",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: AI Kids Toys Are Close to Extinction This Christmas",
-        "Source context: Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don't have much holiday cheer left...."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kids Toys Are.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "age_hours": "1.72",
-      "freshness_status": "fresh",
-      "editorial_score": "84",
-      "urgency": "DEVELOPING"
-    }
-  ],
-  "key_storylines": [
-    "AI Kids Toys Are Close to Extinction This Christmas",
-    "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-    "Huang explains why Nvidia banned Megaspeed in June 2025"
-  ],
-  "sections": [
-    {
-      "headline": "AI Kids Toys Are Close to Extinction This Christmas",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "snapshot": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don't have much holiday cheer left. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Kids Toys Are, Close, Extinction This Christmas, Delisted",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: AI Kids Toys Are Close to Extinction This Christmas",
-        "Source context: Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don't have much holiday cheer left...."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kids Toys Are.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "age_hours": "1.72",
-      "freshness_status": "fresh",
-      "editorial_score": "84",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "snapshot": "Help yourself to prizes by helping us raise money for good causes.",
-      "key_data": [
-        "Key people or organizations: Win, Ars Technica Charity Drive, Help",
-        "Specific figures mentioned: 2026",
-        "Story focus: Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-        "Source context: Help yourself to prizes by helping us raise money for good causes."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Win.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Fri, 04 Dec 2026 12:00:10 +0000",
-      "age_hours": "0.72",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "snapshot": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies...",
-      "key_data": [
-        "Key people or organizations: Huang, Nvidia, Megaspeed, June",
-        "Specific figures mentioned: 2025",
-        "AI desk signal: chip, nvidia, data center",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Huang explains why Nvidia banned Megaspeed in June 2025"
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Huang.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Thu, 03 Dec 2026 16:40:08 +0000",
-      "age_hours": "20.05",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "140",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "snapshot": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they're easily digestible for humans.",
-      "key_data": [
-        "Key people or organizations: Generated Math Is Littered, Problems, Humans Are Trying, Fix It With AI",
-        "Story focus: AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-        "Source context: Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they're easily digestible for humans."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Generated Math Is Littered.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 04 Dec 2026 10:30:00 +0000",
-      "age_hours": "2.22",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
       "urgency": ""
     },
     {
@@ -464,20 +309,172 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Thu, 03 Dec 2026 18:39:06 +0000",
-      "age_hours": "18.07",
+      "age_hours": "24.85",
       "freshness_status": "editor_fresh",
       "editorial_score": "102",
       "urgency": "DEVELOPING"
+    }
+  ],
+  "key_storylines": [
+    "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+    "Jensen Huang's testimony has made Nvidia's mess a lot bigger",
+    "DoorDash systems were hacked using 'automated AI tools'"
+  ],
+  "sections": [
+    {
+      "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "key_data": [
+        "Key people or organizations: Rocket Report, Iran, ICBMs, Amazon",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Rocket Report",
+        "Source context: Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Rocket Report.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Fri, 04 Dec 2026 16:16:49 +0000",
+      "age_hours": "3.22",
+      "freshness_status": "fresh",
+      "editorial_score": "102",
+      "urgency": "WATCH"
     },
     {
-      "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "snapshot": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before... The story matters because AI is moving deeper into legal and regulatory territory, where product speed,...",
+      "headline": "Jensen Huang's testimony has made Nvidia's mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "snapshot": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Amazon",
+        "Key people or organizations: Jensen Huang, Nvidia, Capitol Hill",
+        "AI desk signal: chip, nvidia, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Amazon bans AI toys that taught kids about bondage and finding knives",
-        "Source context: Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for..."
+        "Story focus: Jensen Huang's testimony has made Nvidia's mess a lot bigger",
+        "Source context: Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect. The larger angle is AI infrastructure: compute..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 04 Dec 2026 18:52:15 +0000",
+      "age_hours": "0.63",
+      "freshness_status": "fresh",
+      "editorial_score": "94",
+      "urgency": ""
+    },
+    {
+      "headline": "DoorDash systems were hacked using 'automated AI tools'",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "snapshot": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their...",
+      "key_data": [
+        "Key people or organizations: DoorDash, November, According",
+        "Story focus: DoorDash systems were hacked using 'automated AI tools'",
+        "Source context: DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from DoorDash.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-04T08:57:34-05:00",
+      "age_hours": "5.54",
+      "freshness_status": "fresh",
+      "editorial_score": "86",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "snapshot": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: The biggest obstacle to runaway AI is paying for compute",
+        "Source context: A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from the main source or organization.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "age_hours": "6.50",
+      "freshness_status": "fresh",
+      "editorial_score": "90",
+      "urgency": ""
+    },
+    {
+      "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "snapshot": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal,... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: Trump, Jensen Huang, President Donald Trump, Nvidia CEO Jensen Huang",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Trump is flip-flopping on Jensen Huang — or is he?",
+        "Source context: President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Trump.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-04T13:45:03-05:00",
+      "age_hours": "0.75",
+      "freshness_status": "fresh",
+      "editorial_score": "84",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "snapshot": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don't have much holiday cheer left. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Kids Toys Are, Close, Extinction This Christmas, Delisted",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: AI Kids Toys Are Close to Extinction This Christmas",
+        "Source context: Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don't have much holiday cheer left...."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -485,18 +482,131 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Amazon.",
-        "Track whether competitors, regulators or enterprise customers respond.",
+        "Watch for follow-up statements, product details or customer evidence from Kids Toys Are.",
+        "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "age_hours": "8.50",
+      "freshness_status": "fresh",
+      "editorial_score": "84",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "snapshot": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "key_data": [
+        "Key people or organizations: Robot, DARPA",
+        "Story focus: Robot dogs and drones win DARPA's disaster triage challenge",
+        "Source context: How a university team mixed people and tech to decide who needs treatment fast."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Robot.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Fri, 04 Dec 2026 17:37:42 +0000",
+      "age_hours": "1.88",
+      "freshness_status": "fresh",
+      "editorial_score": "64",
+      "urgency": ""
+    },
+    {
+      "headline": "AI video can now reframe reality, making it harder than ever to tell what's real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "snapshot": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real...",
+      "key_data": [
+        "Key people or organizations: But, In",
+        "Specific figures mentioned: 2026",
+        "Story focus: AI video can now reframe reality, making it harder than ever to tell what's real",
+        "Source context: AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from But.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-03T11:24:27-05:00",
-      "age_hours": "20.32",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "86",
-      "urgency": "DEVELOPING"
+      "published": "2026-12-04T07:00:00-05:00",
+      "age_hours": "7.50",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "snapshot": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they're easily digestible for humans.",
+      "key_data": [
+        "Key people or organizations: Generated Math Is Littered, Problems, Humans Are Trying, Fix It With AI",
+        "Story focus: AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+        "Source context: Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they're easily digestible for humans."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Generated Math Is Littered.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Fri, 04 Dec 2026 10:30:00 +0000",
+      "age_hours": "9.00",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "The European Space Agency is seeking its own human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "snapshot": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "key_data": [
+        "Key people or organizations: European Space Agency, There, Europe",
+        "Story focus: The European Space Agency is seeking its own human spaceflight program",
+        "Source context: \"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\""
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from European Space Agency.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Fri, 04 Dec 2026 18:27:06 +0000",
+      "age_hours": "1.05",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
     }
   ],
   "editorial_brain": {
