@@ -1,10 +1,10 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
-  "snapshot": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-  "updated_at": "2026-12-05 06:16:21 AM ET",
-  "generated_at": "2026-12-05 06:16:21 AM ET",
+  "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+  "snapshot": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+  "updated_at": "2026-12-05 07:52:56 AM ET",
+  "generated_at": "2026-12-05 07:52:56 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
@@ -12,11 +12,11 @@
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
     "live_fresh_items": 2,
-    "editor_fresh_items": 26,
+    "editor_fresh_items": 25,
     "public_fallback_items": 58,
     "stale_or_blocked_items": 58,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-05 06:16:21 AM ET"
+    "last_checked": "2026-12-05 07:52:56 AM ET"
   },
   "live_newsroom": [
     {
@@ -44,38 +44,9 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "age_hours": "9.79",
+      "age_hours": "11.40",
       "freshness_status": "fresh",
       "editorial_score": "106",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "snapshot": "Co-founder's lawsuit accuses Foundation's CEO of being a \"serial fraudster.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Robo, Co, Foundation, CEO",
-        "AI desk signal: lawsuit",
-        "Story focus: Robo-soldier startup imploding after co-founder firing, missed payrolls",
-        "Source context: Co-founder's lawsuit accuses Foundation's CEO of being a \"serial fraudster.\" The story matters because AI is moving deeper into legal and regulatory..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Robo.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Fri, 04 Dec 2026 20:37:49 +0000",
-      "age_hours": "14.64",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "62",
       "urgency": "DEVELOPING"
     },
     {
@@ -101,9 +72,38 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-04T08:57:34-05:00",
-      "age_hours": "21.31",
+      "age_hours": "22.92",
       "freshness_status": "editor_fresh",
       "editorial_score": "56",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "key_data": [
+        "Key people or organizations: Rocket Report, Iran, ICBMs, Amazon",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Rocket Report",
+        "Source context: Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Rocket Report.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Fri, 04 Dec 2026 16:16:49 +0000",
+      "age_hours": "20.60",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
       "urgency": "WATCH"
     },
     {
@@ -131,71 +131,72 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "age_hours": "11.03",
-      "freshness_status": "fresh",
-      "editorial_score": "120",
+      "age_hours": "12.64",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "90",
       "urgency": ""
     },
     {
-      "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "snapshot": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Rocket Report, Iran, ICBMs, Amazon",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Rocket Report",
-        "Source context: Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
+        "Key people or organizations: TSMC, Arizona, You",
+        "Specific figures mentioned: $100B, $100 billion",
+        "AI desk signal: chip, enterprise",
+        "Story focus: TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "Source context: You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. The larger angle is AI infrastructure: compute..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Rocket Report.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from TSMC.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Fri, 04 Dec 2026 16:16:49 +0000",
-      "age_hours": "18.99",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "age_hours": "14.76",
       "freshness_status": "editor_fresh",
-      "editorial_score": "72",
-      "urgency": "WATCH"
+      "editorial_score": "68",
+      "urgency": ""
     }
   ],
   "editor_signals": [
     {
-      "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "snapshot": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "snapshot": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: OpenAI, Revenue",
-        "Specific figures mentioned: $50B",
-        "AI desk signal: model, enterprise",
+        "Key people or organizations: In, SEC, Nvidia, Huang",
+        "AI desk signal: chip, nvidia, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI's annualized revenue reportedly hovers at $50B"
+        "Story focus: In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "Source context: Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\" The larger angle is AI infrastructure:..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from In.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "age_hours": "11.03",
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "age_hours": "11.40",
       "freshness_status": "fresh",
-      "editorial_score": "120",
-      "urgency": ""
+      "editorial_score": "106",
+      "urgency": "DEVELOPING"
     },
     {
       "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
@@ -221,7 +222,7 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 04 Dec 2026 16:16:49 +0000",
-      "age_hours": "18.99",
+      "age_hours": "20.60",
       "freshness_status": "editor_fresh",
       "editorial_score": "72",
       "urgency": "WATCH"
@@ -249,51 +250,51 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-04T08:57:34-05:00",
-      "age_hours": "21.31",
+      "age_hours": "22.92",
       "freshness_status": "editor_fresh",
       "editorial_score": "56",
       "urgency": "WATCH"
     },
     {
-      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "snapshot": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "snapshot": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: In, SEC, Nvidia, Huang",
-        "AI desk signal: chip, nvidia, enterprise",
+        "Key people or organizations: OpenAI, Revenue",
+        "Specific figures mentioned: $50B",
+        "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "Source context: Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\" The larger angle is AI infrastructure:..."
+        "Story focus: OpenAI's annualized revenue reportedly hovers at $50B"
       ],
       "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from In.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "age_hours": "9.79",
-      "freshness_status": "fresh",
-      "editorial_score": "106",
-      "urgency": "DEVELOPING"
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "age_hours": "12.64",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "90",
+      "urgency": ""
     },
     {
-      "headline": "Nvidia CEO Jensen Huang's credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "snapshot": "Senators from both parties challenged Nvidia CEO Jensen Huang's credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and...",
+      "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "snapshot": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Nvidia CEO Jensen Huang, Senate, Senators, China",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Nvidia CEO Jensen Huang's credibility takes a beating in the Senate",
-        "Source context: Senators from both parties challenged Nvidia CEO Jensen Huang's credibility, pressing him on chip smuggling to China, his relationship with Trump,..."
+        "Key people or organizations: TSMC, Arizona, You",
+        "Specific figures mentioned: $100B, $100 billion",
+        "AI desk signal: chip, enterprise",
+        "Story focus: TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "Source context: You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. The larger angle is AI infrastructure: compute..."
       ],
       "why_it_matters": [
         "AI competition is increasingly being decided by infrastructure, not just product announcements.",
@@ -301,113 +302,26 @@
         "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Nvidia CEO Jensen Huang.",
+        "Watch for follow-up statements, product details or customer evidence from TSMC.",
         "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
-      "age_hours": "34.67",
+      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "age_hours": "14.76",
       "freshness_status": "editor_fresh",
-      "editorial_score": "72",
+      "editorial_score": "68",
       "urgency": ""
     }
   ],
   "key_storylines": [
-    "OpenAI's annualized revenue reportedly hovers at $50B",
-    "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+    "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
     "DoorDash systems were hacked using 'automated AI tools'"
   ],
   "sections": [
-    {
-      "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "snapshot": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: OpenAI, Revenue",
-        "Specific figures mentioned: $50B",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI's annualized revenue reportedly hovers at $50B"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "age_hours": "11.03",
-      "freshness_status": "fresh",
-      "editorial_score": "120",
-      "urgency": ""
-    },
-    {
-      "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
-      "key_data": [
-        "Key people or organizations: Rocket Report, Iran, ICBMs, Amazon",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Rocket Report",
-        "Source context: Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Rocket Report.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Fri, 04 Dec 2026 16:16:49 +0000",
-      "age_hours": "18.99",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "72",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "DoorDash systems were hacked using 'automated AI tools'",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "snapshot": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their...",
-      "key_data": [
-        "Key people or organizations: DoorDash, November, According",
-        "Story focus: DoorDash systems were hacked using 'automated AI tools'",
-        "Source context: DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November...."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from DoorDash.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-04T08:57:34-05:00",
-      "age_hours": "21.31",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "56",
-      "urgency": "WATCH"
-    },
     {
       "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -433,50 +347,19 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sat, 05 Dec 2026 01:29:08 +0000",
-      "age_hours": "9.79",
+      "age_hours": "11.40",
       "freshness_status": "fresh",
       "editorial_score": "106",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Nvidia CEO Jensen Huang's credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "snapshot": "Senators from both parties challenged Nvidia CEO Jensen Huang's credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and...",
+      "headline": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "snapshot": "Researchers say one in four recommended videos violated TikTok's own safety policies. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
       "key_data": [
-        "Key people or organizations: Nvidia CEO Jensen Huang, Senate, Senators, China",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Nvidia CEO Jensen Huang's credibility takes a beating in the Senate",
-        "Source context: Senators from both parties challenged Nvidia CEO Jensen Huang's credibility, pressing him on chip smuggling to China, his relationship with Trump,..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Nvidia CEO Jensen Huang.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
-      "age_hours": "34.67",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "snapshot": "Co-founder's lawsuit accuses Foundation's CEO of being a \"serial fraudster.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Robo, Co, Foundation, CEO",
-        "AI desk signal: lawsuit",
-        "Story focus: Robo-soldier startup imploding after co-founder firing, missed payrolls",
-        "Source context: Co-founder's lawsuit accuses Foundation's CEO of being a \"serial fraudster.\" The story matters because AI is moving deeper into legal and regulatory..."
+        "Key people or organizations: TikTok, Researchers",
+        "Story focus: TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+        "Source context: Researchers say one in four recommended videos violated TikTok's own safety policies. The story matters because AI is moving deeper into legal and..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -484,18 +367,135 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Robo.",
+        "Watch for follow-up statements, product details or customer evidence from TikTok.",
         "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "editor_note": "Governance angle: legal exposure, safety obligations and adoption risk.",
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
-      "published": "Fri, 04 Dec 2026 20:37:49 +0000",
-      "age_hours": "14.64",
+      "published": "Sat, 05 Dec 2026 12:00:40 +0000",
+      "age_hours": "0.87",
+      "freshness_status": "fresh",
+      "editorial_score": "64",
+      "urgency": ""
+    },
+    {
+      "headline": "DoorDash systems were hacked using 'automated AI tools'",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "snapshot": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their...",
+      "key_data": [
+        "Key people or organizations: DoorDash, November, According",
+        "Story focus: DoorDash systems were hacked using 'automated AI tools'",
+        "Source context: DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from DoorDash.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-04T08:57:34-05:00",
+      "age_hours": "22.92",
       "freshness_status": "editor_fresh",
-      "editorial_score": "62",
-      "urgency": "DEVELOPING"
+      "editorial_score": "56",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "snapshot": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "key_data": [
+        "Key people or organizations: Rocket Report, Iran, ICBMs, Amazon",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Rocket Report",
+        "Source context: Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Rocket Report.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Fri, 04 Dec 2026 16:16:49 +0000",
+      "age_hours": "20.60",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "snapshot": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: OpenAI, Revenue",
+        "Specific figures mentioned: $50B",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI's annualized revenue reportedly hovers at $50B"
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "age_hours": "12.64",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "90",
+      "urgency": ""
+    },
+    {
+      "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "snapshot": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: TSMC, Arizona, You",
+        "Specific figures mentioned: $100B, $100 billion",
+        "AI desk signal: chip, enterprise",
+        "Story focus: TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "Source context: You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. The larger angle is AI infrastructure: compute..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from TSMC.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "age_hours": "14.76",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "68",
+      "urgency": ""
     }
   ],
   "editorial_brain": {
