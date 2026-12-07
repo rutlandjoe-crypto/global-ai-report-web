@@ -1,33 +1,34 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "Apple could build an App Store for AI agents",
-  "snapshot": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman... The competitive question is whether this changes the model race, enterprise integrations or...",
-  "updated_at": "2026-12-07 05:55:19 AM ET",
-  "generated_at": "2026-12-07 05:55:19 AM ET",
+  "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+  "snapshot": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+  "updated_at": "2026-12-07 06:25:32 PM ET",
+  "generated_at": "2026-12-07 06:25:32 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 0,
-    "editor_fresh_items": 9,
+    "live_fresh_items": 21,
+    "editor_fresh_items": 30,
     "public_fallback_items": 41,
-    "stale_or_blocked_items": 60,
+    "stale_or_blocked_items": 39,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-07 05:55:19 AM ET"
+    "last_checked": "2026-12-07 06:25:32 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "snapshot": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It's part of an effort to appease artists and listeners. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "snapshot": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
       "key_data": [
-        "Key people or organizations: Tidal Is Building, Safe Haven From AI, Music Slop, Tidal",
-        "Specific figures mentioned: 29",
-        "Story focus: Tidal Is Building a Safe Haven From AI Music Slop",
-        "Source context: Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It's part of an effort to appease artists..."
+        "Key people or organizations: OpenAI, ChatGPT, Tumbler Ridge",
+        "AI desk signal: lawsuit",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "Source context: OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -35,59 +36,29 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Tidal Is Building.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
         "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Sun, 06 Dec 2026 12:00:00 +0000",
-      "age_hours": "22.92",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "46",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "age_hours": "7.63",
+      "freshness_status": "fresh",
+      "editorial_score": "156",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "snapshot": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "snapshot": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
       "key_data": [
-        "Key people or organizations: Apple, App Store, We, Siri",
-        "AI desk signal: model, agent, enterprise",
+        "Key people or organizations: Nvidia, Microsoft, OpenAI, Notion",
+        "AI desk signal: agent, chip, nvidia",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Apple could build an App Store for AI agents",
-        "Source context: We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Apple.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-06T14:11:59-05:00",
-      "age_hours": "15.72",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "90",
-      "urgency": ""
-    },
-    {
-      "headline": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "snapshot": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Attorney General Todd Blanche, Nvidia",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-        "Source context: The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia. The larger angle is AI infrastructure: compute capacity, chip..."
+        "Story focus: Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "Source context: OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg...."
       ],
       "why_it_matters": [
         "AI competition is increasingly being decided by infrastructure, not just product announcements.",
@@ -95,56 +66,88 @@
         "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Attorney General Todd Blanche.",
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-07T13:26:12-05:00",
+      "age_hours": "4.99",
+      "freshness_status": "fresh",
+      "editorial_score": "136",
+      "urgency": ""
+    },
+    {
+      "headline": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+      "snapshot": "The 2026 season delivered some good racing despite flawed technical regulations. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Abu Dhabi, Now",
+        "Specific figures mentioned: 2026",
+        "AI desk signal: regulation",
+        "Story focus: F1 in Abu Dhabi",
+        "Source context: The 2026 season delivered some good racing despite flawed technical regulations. The story matters because AI is moving deeper into legal and..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Abu Dhabi.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Governance angle: legal exposure, safety obligations and adoption risk.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 07 Dec 2026 17:17:43 +0000",
+      "age_hours": "6.13",
+      "freshness_status": "fresh",
+      "editorial_score": "72",
+      "urgency": ""
+    },
+    {
+      "headline": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "snapshot": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Nvidia, Beijing, Chinese AI, DeepSeek",
+        "Specific figures mentioned: 2024",
+        "AI desk signal: llm, chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
         "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "age_hours": "14.43",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "46",
-      "urgency": ""
+      "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "age_hours": "2.03",
+      "freshness_status": "fresh",
+      "editorial_score": "102",
+      "urgency": "WATCH"
     },
     {
-      "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "snapshot": "Anything is recommending that its app-building customers migrate to rival Replit. The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
+      "headline": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "snapshot": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Vibe, Anything, Replit",
-        "Specific figures mentioned: $100M",
-        "Story focus: Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "Source context: Anything is recommending that its app-building customers migrate to rival Replit. The business angle is capital allocation: investors and strategic..."
-      ],
-      "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Vibe.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "age_hours": "13.21",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "42",
-      "urgency": ""
-    },
-    {
-      "headline": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "snapshot": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for...",
-      "key_data": [
-        "Key people or organizations: YouTube, Tidal, Deezer, It",
-        "Story focus: YouTube is demonetizing AI music",
-        "Source context: YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken..."
+        "Key people or organizations: Cohere, Transcription",
+        "AI desk signal: model, enterprise",
+        "Story focus: Cohere updates its open source transcription model, launches a nano version",
+        "Source context: Cohere's Transcription model has a mode to clean speech, which is suitable for dictation. The competitive question is whether this changes the model..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -152,22 +155,142 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from YouTube.",
+        "Watch for follow-up statements, product details or customer evidence from Cohere.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-06T11:21:15-05:00",
-      "age_hours": "18.57",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "34",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "age_hours": "9.43",
+      "freshness_status": "fresh",
+      "editorial_score": "90",
       "urgency": "WATCH"
     }
   ],
   "editor_signals": [
     {
+      "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "snapshot": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: OpenAI, ChatGPT, Tumbler Ridge",
+        "AI desk signal: lawsuit",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "Source context: OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "age_hours": "7.63",
+      "freshness_status": "fresh",
+      "editorial_score": "156",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "snapshot": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: Nvidia, Microsoft, OpenAI, Notion",
+        "AI desk signal: agent, chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "Source context: OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg...."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-07T13:26:12-05:00",
+      "age_hours": "4.99",
+      "freshness_status": "fresh",
+      "editorial_score": "136",
+      "urgency": ""
+    },
+    {
+      "headline": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+      "snapshot": "The 2026 season delivered some good racing despite flawed technical regulations. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Abu Dhabi, Now",
+        "Specific figures mentioned: 2026",
+        "AI desk signal: regulation",
+        "Story focus: F1 in Abu Dhabi",
+        "Source context: The 2026 season delivered some good racing despite flawed technical regulations. The story matters because AI is moving deeper into legal and..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Abu Dhabi.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Governance angle: legal exposure, safety obligations and adoption risk.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 07 Dec 2026 17:17:43 +0000",
+      "age_hours": "6.13",
+      "freshness_status": "fresh",
+      "editorial_score": "72",
+      "urgency": ""
+    },
+    {
+      "headline": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "snapshot": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Nvidia, Beijing, Chinese AI, DeepSeek",
+        "Specific figures mentioned: 2024",
+        "AI desk signal: llm, chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "age_hours": "2.03",
+      "freshness_status": "fresh",
+      "editorial_score": "102",
+      "urgency": "WATCH"
+    },
+    {
       "headline": "Apple could build an App Store for AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
       "snapshot": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman... The competitive question is whether this changes the model race, enterprise integrations or...",
@@ -192,203 +315,28 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-06T14:11:59-05:00",
-      "age_hours": "15.72",
+      "age_hours": "28.23",
       "freshness_status": "editor_fresh",
       "editorial_score": "90",
       "urgency": ""
-    },
-    {
-      "headline": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "snapshot": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Attorney General Todd Blanche, Nvidia",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-        "Source context: The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia. The larger angle is AI infrastructure: compute capacity, chip..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Attorney General Todd Blanche.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "age_hours": "14.43",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "46",
-      "urgency": ""
-    },
-    {
-      "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "snapshot": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It's part of an effort to appease artists and listeners. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Tidal Is Building, Safe Haven From AI, Music Slop, Tidal",
-        "Specific figures mentioned: 29",
-        "Story focus: Tidal Is Building a Safe Haven From AI Music Slop",
-        "Source context: Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It's part of an effort to appease artists..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Tidal Is Building.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Sun, 06 Dec 2026 12:00:00 +0000",
-      "age_hours": "22.92",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "46",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "snapshot": "Anything is recommending that its app-building customers migrate to rival Replit. The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
-      "key_data": [
-        "Key people or organizations: Vibe, Anything, Replit",
-        "Specific figures mentioned: $100M",
-        "Story focus: Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "Source context: Anything is recommending that its app-building customers migrate to rival Replit. The business angle is capital allocation: investors and strategic..."
-      ],
-      "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Vibe.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "age_hours": "13.21",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "42",
-      "urgency": ""
-    },
-    {
-      "headline": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "snapshot": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for...",
-      "key_data": [
-        "Key people or organizations: YouTube, Tidal, Deezer, It",
-        "Story focus: YouTube is demonetizing AI music",
-        "Source context: YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from YouTube.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-06T11:21:15-05:00",
-      "age_hours": "18.57",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "34",
-      "urgency": "WATCH"
     }
   ],
   "key_storylines": [
-    "Apple could build an App Store for AI agents",
-    "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-    "Tidal Is Building a Safe Haven From AI Music Slop"
+    "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "F1 in Abu Dhabi: Now no one has to drive these cars again"
   ],
   "sections": [
     {
-      "headline": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "snapshot": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "snapshot": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
       "key_data": [
-        "Key people or organizations: Apple, App Store, We, Siri",
-        "AI desk signal: model, agent, enterprise",
+        "Key people or organizations: OpenAI, ChatGPT, Tumbler Ridge",
+        "AI desk signal: lawsuit",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Apple could build an App Store for AI agents",
-        "Source context: We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Apple.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-06T14:11:59-05:00",
-      "age_hours": "15.72",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "90",
-      "urgency": ""
-    },
-    {
-      "headline": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "snapshot": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Attorney General Todd Blanche, Nvidia",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
-        "Source context: The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia. The larger angle is AI infrastructure: compute capacity, chip..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Attorney General Todd Blanche.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "age_hours": "14.43",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "46",
-      "urgency": ""
-    },
-    {
-      "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "snapshot": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It's part of an effort to appease artists and listeners. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Tidal Is Building, Safe Haven From AI, Music Slop, Tidal",
-        "Specific figures mentioned: 29",
-        "Story focus: Tidal Is Building a Safe Haven From AI Music Slop",
-        "Source context: Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It's part of an effort to appease artists..."
+        "Story focus: OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+        "Source context: OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -396,56 +344,118 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Tidal Is Building.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
         "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Sun, 06 Dec 2026 12:00:00 +0000",
-      "age_hours": "22.92",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "46",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "age_hours": "7.63",
+      "freshness_status": "fresh",
+      "editorial_score": "156",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "snapshot": "Anything is recommending that its app-building customers migrate to rival Replit. The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
+      "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "snapshot": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
       "key_data": [
-        "Key people or organizations: Vibe, Anything, Replit",
-        "Specific figures mentioned: $100M",
-        "Story focus: Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "Source context: Anything is recommending that its app-building customers migrate to rival Replit. The business angle is capital allocation: investors and strategic..."
+        "Key people or organizations: Nvidia, Microsoft, OpenAI, Notion",
+        "AI desk signal: agent, chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "Source context: OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg...."
       ],
       "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Vibe.",
-        "Track whether competitors, regulators or enterprise customers respond.",
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 21:42:49 +0000",
-      "age_hours": "13.21",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "42",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-07T13:26:12-05:00",
+      "age_hours": "4.99",
+      "freshness_status": "fresh",
+      "editorial_score": "136",
       "urgency": ""
     },
     {
-      "headline": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "snapshot": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for...",
+      "headline": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+      "snapshot": "The 2026 season delivered some good racing despite flawed technical regulations. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
       "key_data": [
-        "Key people or organizations: YouTube, Tidal, Deezer, It",
-        "Story focus: YouTube is demonetizing AI music",
-        "Source context: YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken..."
+        "Key people or organizations: Abu Dhabi, Now",
+        "Specific figures mentioned: 2026",
+        "AI desk signal: regulation",
+        "Story focus: F1 in Abu Dhabi",
+        "Source context: The 2026 season delivered some good racing despite flawed technical regulations. The story matters because AI is moving deeper into legal and..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Abu Dhabi.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Governance angle: legal exposure, safety obligations and adoption risk.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 07 Dec 2026 17:17:43 +0000",
+      "age_hours": "6.13",
+      "freshness_status": "fresh",
+      "editorial_score": "72",
+      "urgency": ""
+    },
+    {
+      "headline": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "snapshot": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Nvidia, Beijing, Chinese AI, DeepSeek",
+        "Specific figures mentioned: 2024",
+        "AI desk signal: llm, chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+      "age_hours": "2.03",
+      "freshness_status": "fresh",
+      "editorial_score": "102",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "snapshot": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Cohere, Transcription",
+        "AI desk signal: model, enterprise",
+        "Story focus: Cohere updates its open source transcription model, launches a nano version",
+        "Source context: Cohere's Transcription model has a mode to clean speech, which is suitable for dictation. The competitive question is whether this changes the model..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -453,45 +463,103 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from YouTube.",
+        "Watch for follow-up statements, product details or customer evidence from Cohere.",
         "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "age_hours": "9.43",
+      "freshness_status": "fresh",
+      "editorial_score": "90",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "snapshot": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding...",
+      "key_data": [
+        "Key people or organizations: Welcome, Hollywood, But",
+        "Story focus: Welcome to the age of AI paranoia",
+        "Source context: Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Welcome.",
+        "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-06T11:21:15-05:00",
-      "age_hours": "18.57",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "34",
-      "urgency": "WATCH"
+      "published": "2026-12-07T07:30:00-05:00",
+      "age_hours": "10.93",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
     },
     {
-      "headline": "Pangram CEO says we should 'not pretend' its AI detector is 'infallible'",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "snapshot": "Even Pangram CEO Max Spero thinks that it's a mistake to treat the startup's AI detection tool as \"infallible.\" The business angle is capital allocation: investors and strategic buyers are still sorting which AI companies have real defensibility beyond headline momentum.",
+      "headline": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "snapshot": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
       "key_data": [
-        "Key people or organizations: Pangram CEO, Even Pangram CEO Max, Spero",
-        "Story focus: Pangram CEO says we should 'not pretend' its AI detector is 'infallible'",
-        "Source context: Even Pangram CEO Max Spero thinks that it's a mistake to treat the startup's AI detection tool as \"infallible.\" The business angle is capital..."
+        "Key people or organizations: Iran, US, Strait, Hormuz",
+        "Specific figures mentioned: 16",
+        "Story focus: Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+        "Source context: Iran posted photos and video of a beached US Saronic Corsair drone boat."
       ],
       "why_it_matters": [
-        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
-        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
-        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Pangram CEO.",
+        "Watch for follow-up statements, product details or customer evidence from Iran.",
         "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 06 Dec 2026 16:32:36 +0000",
-      "age_hours": "18.38",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "32",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 07 Dec 2026 19:02:43 +0000",
+      "age_hours": "4.38",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "snapshot": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "key_data": [
+        "Key people or organizations: Paradox, Crusader Kings, Admission, Steam",
+        "Specific figures mentioned: 3",
+        "Story focus: Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "Source context: Admission highlights how Steam's AI disclosure rules can be insufficient."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Paradox.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 07 Dec 2026 17:52:54 +0000",
+      "age_hours": "5.54",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
       "urgency": ""
     }
   ],
