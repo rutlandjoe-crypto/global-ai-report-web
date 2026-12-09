@@ -1,54 +1,24 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-  "snapshot": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-  "updated_at": "2026-12-08 05:59:55 PM ET",
-  "generated_at": "2026-12-08 05:59:55 PM ET",
+  "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "snapshot": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and...",
+  "updated_at": "2026-12-09 12:16:17 AM ET",
+  "generated_at": "2026-12-09 12:16:17 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 37,
-    "editor_fresh_items": 52,
+    "live_fresh_items": 21,
+    "editor_fresh_items": 50,
     "public_fallback_items": 53,
-    "stale_or_blocked_items": 23,
+    "stale_or_blocked_items": 39,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-08 05:59:55 PM ET"
+    "last_checked": "2026-12-09 12:16:17 AM ET"
   },
   "live_newsroom": [
-    {
-      "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "snapshot": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: York Times, SpaceXAI, Grok, OpenAI",
-        "AI desk signal: chip, enterprise, lawsuit",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "Source context: The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from York Times.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 15:01:22 +0000",
-      "age_hours": "7.98",
-      "freshness_status": "fresh",
-      "editorial_score": "176",
-      "urgency": "DEVELOPING"
-    },
     {
       "headline": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
@@ -73,21 +43,20 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Tue, 08 Dec 2026 20:04:38 +0000",
-      "age_hours": "2.92",
+      "age_hours": "9.19",
       "freshness_status": "fresh",
       "editorial_score": "128",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Google's Nano Banana 3 AI image generator can match your custom style",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "snapshot": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful... The story matters because AI is moving deeper into legal and regulatory territory, where product...",
+      "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "snapshot": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
       "key_data": [
-        "Key people or organizations: Google, Nano Banana, Gemini, As",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
+        "Key people or organizations: Anthropic, Claude",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google's Nano Banana 3 AI image generator can match your custom style"
+        "Story focus: Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "Source context: Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. The story..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -95,121 +64,119 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-08T12:00:00-05:00",
-      "age_hours": "6.00",
-      "freshness_status": "fresh",
-      "editorial_score": "142",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "snapshot": "The new model rolls out across Google's Gemini ecosystem today. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Google, Nano Banana, Gemini",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google unveils Nano Banana 3 image model supporting transparency and layers"
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Tue, 08 Dec 2026 17:14:00 +0000",
-      "age_hours": "5.77",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Google's Nano Banana 3 adds layers to take on pro image editing",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "snapshot": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Google, Nano Banana",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google's Nano Banana 3 adds layers to take on pro image editing"
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
         "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "age_hours": "6.00",
+      "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "age_hours": "9.52",
       "freshness_status": "fresh",
-      "editorial_score": "126",
+      "editorial_score": "124",
       "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "snapshot": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in... The story matters because AI is moving deeper into legal and regulatory territory, where product...",
+      "key_data": [
+        "Key people or organizations: Anthropic, Claude, In",
+        "AI desk signal: model",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "Source context: Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-08T16:31:00-05:00",
+      "age_hours": "7.75",
+      "freshness_status": "fresh",
+      "editorial_score": "138",
+      "urgency": ""
+    },
+    {
+      "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "snapshot": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "key_data": [
+        "Key people or organizations: Canva, Cora",
+        "Story focus: Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "Source context: Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Canva.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "age_hours": "11.27",
+      "freshness_status": "fresh",
+      "editorial_score": "102",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "snapshot": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and...",
+      "key_data": [
+        "Key people or organizations: Microsoft, It",
+        "AI desk signal: model, agent, regulation",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Microsoft",
+        "Source context: Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "age_hours": "6.16",
+      "freshness_status": "fresh",
+      "editorial_score": "182",
+      "urgency": ""
     }
   ],
   "editor_signals": [
     {
-      "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "snapshot": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "snapshot": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and...",
       "key_data": [
-        "Key people or organizations: York Times, SpaceXAI, Grok, OpenAI",
-        "AI desk signal: chip, enterprise, lawsuit",
+        "Key people or organizations: Microsoft, It",
+        "AI desk signal: model, agent, regulation",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "Source context: The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from York Times.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 15:01:22 +0000",
-      "age_hours": "7.98",
-      "freshness_status": "fresh",
-      "editorial_score": "176",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "snapshot": "The new model rolls out across Google's Gemini ecosystem today. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Google, Nano Banana, Gemini",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google unveils Nano Banana 3 image model supporting transparency and layers"
+        "Story focus: Microsoft",
+        "Source context: Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -217,48 +184,18 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
         "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Tue, 08 Dec 2026 17:14:00 +0000",
-      "age_hours": "5.77",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "age_hours": "6.16",
       "freshness_status": "fresh",
-      "editorial_score": "160",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Google's Nano Banana 3 AI image generator can match your custom style",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "snapshot": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful... The story matters because AI is moving deeper into legal and regulatory territory, where product...",
-      "key_data": [
-        "Key people or organizations: Google, Nano Banana, Gemini, As",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google's Nano Banana 3 AI image generator can match your custom style"
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-08T12:00:00-05:00",
-      "age_hours": "6.00",
-      "freshness_status": "fresh",
-      "editorial_score": "142",
-      "urgency": "DEVELOPING"
+      "editorial_score": "182",
+      "urgency": ""
     },
     {
       "headline": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -285,196 +222,9 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Tue, 08 Dec 2026 19:44:47 +0000",
-      "age_hours": "3.25",
+      "age_hours": "9.52",
       "freshness_status": "fresh",
       "editorial_score": "146",
-      "urgency": ""
-    },
-    {
-      "headline": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "snapshot": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
-      "key_data": [
-        "Key people or organizations: Inco AI, Inco",
-        "Specific figures mentioned: $45 million",
-        "AI desk signal: agent, chip",
-        "Story focus: Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-        "Source context: Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Inco AI.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "age_hours": "12.00",
-      "freshness_status": "fresh",
-      "editorial_score": "142",
-      "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "Google unveils Nano Banana 3 image model supporting transparency and layers",
-    "Google's Nano Banana 3 AI image generator can match your custom style"
-  ],
-  "sections": [
-    {
-      "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "snapshot": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: York Times, SpaceXAI, Grok, OpenAI",
-        "AI desk signal: chip, enterprise, lawsuit",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "Source context: The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from York Times.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 15:01:22 +0000",
-      "age_hours": "7.98",
-      "freshness_status": "fresh",
-      "editorial_score": "176",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "snapshot": "The new model rolls out across Google's Gemini ecosystem today. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Google, Nano Banana, Gemini",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google unveils Nano Banana 3 image model supporting transparency and layers"
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Tue, 08 Dec 2026 17:14:00 +0000",
-      "age_hours": "5.77",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Google's Nano Banana 3 AI image generator can match your custom style",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "snapshot": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful... The story matters because AI is moving deeper into legal and regulatory territory, where product...",
-      "key_data": [
-        "Key people or organizations: Google, Nano Banana, Gemini, As",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google's Nano Banana 3 AI image generator can match your custom style"
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-08T12:00:00-05:00",
-      "age_hours": "6.00",
-      "freshness_status": "fresh",
-      "editorial_score": "142",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "snapshot": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\" The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Microsoft, Executive",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Microsoft president says AI models converse using \"language\" humans don't understand",
-        "Source context: Executive floats pre-release testing or halting of models \"deemed too dangerous.\" The competitive question is whether this changes the model race,..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Tue, 08 Dec 2026 19:44:47 +0000",
-      "age_hours": "3.25",
-      "freshness_status": "fresh",
-      "editorial_score": "146",
-      "urgency": ""
-    },
-    {
-      "headline": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "snapshot": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
-      "key_data": [
-        "Key people or organizations: Inco AI, Inco",
-        "Specific figures mentioned: $45 million",
-        "AI desk signal: agent, chip",
-        "Story focus: Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-        "Source context: Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Inco AI.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "age_hours": "12.00",
-      "freshness_status": "fresh",
-      "editorial_score": "142",
       "urgency": ""
     },
     {
@@ -502,7 +252,164 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-08T16:31:00-05:00",
-      "age_hours": "1.48",
+      "age_hours": "7.75",
+      "freshness_status": "fresh",
+      "editorial_score": "138",
+      "urgency": ""
+    },
+    {
+      "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "snapshot": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: York Times, SpaceXAI, Grok, OpenAI",
+        "AI desk signal: chip, enterprise, lawsuit",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "Source context: The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. The larger angle is AI infrastructure: compute..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from York Times.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Tue, 08 Dec 2026 15:01:22 +0000",
+      "age_hours": "14.25",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "146",
+      "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "snapshot": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: DOJ, Megaspeed, Nvidia, US Department",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "Source context: The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from DOJ.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-08T14:40:46-05:00",
+      "age_hours": "9.59",
+      "freshness_status": "fresh",
+      "editorial_score": "136",
+      "urgency": ""
+    }
+  ],
+  "key_storylines": [
+    "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "Anthropic blocks Claude from cybersecurity research that could crack encryption"
+  ],
+  "sections": [
+    {
+      "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "snapshot": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and...",
+      "key_data": [
+        "Key people or organizations: Microsoft, It",
+        "AI desk signal: model, agent, regulation",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Microsoft",
+        "Source context: Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+      "age_hours": "6.16",
+      "freshness_status": "fresh",
+      "editorial_score": "182",
+      "urgency": ""
+    },
+    {
+      "headline": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "snapshot": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\" The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Microsoft, Executive",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Microsoft president says AI models converse using \"language\" humans don't understand",
+        "Source context: Executive floats pre-release testing or halting of models \"deemed too dangerous.\" The competitive question is whether this changes the model race,..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Tue, 08 Dec 2026 19:44:47 +0000",
+      "age_hours": "9.52",
+      "freshness_status": "fresh",
+      "editorial_score": "146",
+      "urgency": ""
+    },
+    {
+      "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "snapshot": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in... The story matters because AI is moving deeper into legal and regulatory territory, where product...",
+      "key_data": [
+        "Key people or organizations: Anthropic, Claude, In",
+        "AI desk signal: model",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "Source context: Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-08T16:31:00-05:00",
+      "age_hours": "7.75",
       "freshness_status": "fresh",
       "editorial_score": "138",
       "urgency": ""
@@ -532,7 +439,7 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-08T14:40:46-05:00",
-      "age_hours": "3.32",
+      "age_hours": "9.59",
       "freshness_status": "fresh",
       "editorial_score": "136",
       "urgency": ""
@@ -561,21 +468,20 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Tue, 08 Dec 2026 20:04:38 +0000",
-      "age_hours": "2.92",
+      "age_hours": "9.19",
       "freshness_status": "fresh",
       "editorial_score": "128",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Google's Nano Banana 3 adds layers to take on pro image editing",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "snapshot": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "snapshot": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
       "key_data": [
-        "Key people or organizations: Google, Nano Banana",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model",
+        "Key people or organizations: Anthropic, Claude",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google's Nano Banana 3 adds layers to take on pro image editing"
+        "Story focus: Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "Source context: Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. The story..."
       ],
       "why_it_matters": [
         "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
@@ -583,29 +489,56 @@
         "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
         "Track court, regulator, creator, customer or enterprise responses.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "age_hours": "6.00",
+      "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+      "age_hours": "9.52",
       "freshness_status": "fresh",
-      "editorial_score": "126",
+      "editorial_score": "124",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "snapshot": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "snapshot": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Google Wants AI Art, Grow Up, Hired, Ex",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-        "Source context: Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted..."
+        "Key people or organizations: Car",
+        "AI desk signal: chip, data center, enterprise",
+        "Story focus: Car prices to tick up as AI data centers gobble up chips needed by automakers",
+        "Source context: Car buyers prepare to pay the toll as memory chip shortage comes for automakers. The larger angle is AI infrastructure: compute capacity, chip access..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Car.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Tue, 08 Dec 2026 17:53:05 +0000",
+      "age_hours": "11.39",
+      "freshness_status": "fresh",
+      "editorial_score": "124",
+      "urgency": ""
+    },
+    {
+      "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "snapshot": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "key_data": [
+        "Key people or organizations: Canva, Cora",
+        "Story focus: Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "Source context: Canva is hoping to attract more users with its Cora assistant after growth slowdown"
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -613,17 +546,47 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google Wants AI Art.",
+        "Watch for follow-up statements, product details or customer evidence from Canva.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "age_hours": "11.27",
+      "freshness_status": "fresh",
+      "editorial_score": "102",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Microsoft says 'humanity has lost control' of AI, and it's time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "snapshot": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts.... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Microsoft, Microsoft President Brad Smith, Washington, DC",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Microsoft says 'humanity has lost control' of AI, and it's time to do something about it",
+        "Source context: Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively,..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Microsoft.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "age_hours": "6.00",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-08T13:21:20-05:00",
+      "age_hours": "10.92",
       "freshness_status": "fresh",
-      "editorial_score": "100",
+      "editorial_score": "84",
       "urgency": ""
     }
   ],
