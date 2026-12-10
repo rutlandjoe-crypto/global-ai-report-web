@@ -1,24 +1,54 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-  "snapshot": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform...",
-  "updated_at": "2026-12-09 06:02:05 PM ET",
-  "generated_at": "2026-12-09 06:02:05 PM ET",
+  "headline": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
+  "snapshot": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang's missteps. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+  "updated_at": "2026-12-10 03:37:57 AM ET",
+  "generated_at": "2026-12-10 03:37:57 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 37,
-    "editor_fresh_items": 56,
-    "public_fallback_items": 57,
-    "stale_or_blocked_items": 23,
+    "live_fresh_items": 16,
+    "editor_fresh_items": 47,
+    "public_fallback_items": 58,
+    "stale_or_blocked_items": 44,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-09 06:02:05 PM ET"
+    "last_checked": "2026-12-10 03:37:57 AM ET"
   },
   "live_newsroom": [
+    {
+      "headline": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "snapshot": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Nvidia, China",
+        "Specific figures mentioned: 10",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia just issued a slew of new warnings about problems with its business"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "age_hours": "8.00",
+      "freshness_status": "fresh",
+      "editorial_score": "96",
+      "urgency": ""
+    },
     {
       "headline": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
       "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
@@ -44,40 +74,10 @@
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Wed, 09 Dec 2026 22:45:59 +0000",
-      "age_hours": "0.27",
+      "age_hours": "9.87",
       "freshness_status": "fresh",
       "editorial_score": "96",
       "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "snapshot": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform...",
-      "key_data": [
-        "Key people or organizations: As Google, Meta, Muse, Messenger",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-        "Source context: The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from As Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 17:50:19 +0000",
-      "age_hours": "5.20",
-      "freshness_status": "fresh",
-      "editorial_score": "136",
-      "urgency": "WATCH"
     },
     {
       "headline": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
@@ -104,21 +104,20 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Wed, 09 Dec 2026 21:15:28 +0000",
-      "age_hours": "1.78",
+      "age_hours": "11.37",
       "freshness_status": "fresh",
       "editorial_score": "128",
       "urgency": ""
     },
     {
-      "headline": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "snapshot": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "snapshot": "Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots—and return Europe to its former industrial glory. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Google, Gemini AI, Gemini, Google Workspace",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google is rolling out its Gemini AI agent for work",
-        "Source context: Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other..."
+        "Key people or organizations: Startup Is, Enlisting Robots, Break China, Grip",
+        "AI desk signal: model, enterprise",
+        "Story focus: An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+        "Source context: Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots—and return Europe to..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -126,29 +125,28 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Watch for follow-up statements, product details or customer evidence from Startup Is.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-09T09:30:00-05:00",
-      "age_hours": "8.53",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "age_hours": "0.63",
       "freshness_status": "fresh",
-      "editorial_score": "128",
+      "editorial_score": "116",
       "urgency": ""
     },
     {
-      "headline": "Reflection Robotics' new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "snapshot": "It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "headline": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "snapshot": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Reflection Robotics, It, July, Cota Capital",
-        "Specific figures mentioned: $12 million",
-        "AI desk signal: model, enterprise",
-        "Story focus: Reflection Robotics' new model aims to one-shot electronics manufacturing",
-        "Source context: It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led..."
+        "Key people or organizations: Former, Foil",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: Former product chief at X launches trust infrastructure startup called Foil",
+        "Source context: A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -156,18 +154,18 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Reflection Robotics.",
+        "Watch for follow-up statements, product details or customer evidence from Former.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "age_hours": "11.03",
+      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "age_hours": "10.19",
       "freshness_status": "fresh",
-      "editorial_score": "124",
-      "urgency": ""
+      "editorial_score": "116",
+      "urgency": "WATCH"
     }
   ],
   "editor_signals": [
@@ -196,42 +194,12 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Tue, 08 Dec 2026 23:06:51 +0000",
-      "age_hours": "23.92",
+      "age_hours": "33.52",
       "freshness_status": "editor_fresh",
       "editorial_score": "152",
       "urgency": ""
     },
     {
-      "headline": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "snapshot": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-      "key_data": [
-        "Key people or organizations: Google, Gemini AI, Gemini, Google Workspace",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google is rolling out its Gemini AI agent for work",
-        "Source context: Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-09T09:30:00-05:00",
-      "age_hours": "8.53",
-      "freshness_status": "fresh",
-      "editorial_score": "128",
-      "urgency": ""
-    },
-    {
       "headline": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
       "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
       "snapshot": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang's missteps. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
@@ -256,51 +224,20 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Wed, 09 Dec 2026 21:15:28 +0000",
-      "age_hours": "1.78",
+      "age_hours": "11.37",
       "freshness_status": "fresh",
       "editorial_score": "128",
       "urgency": ""
     },
     {
-      "headline": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "snapshot": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform...",
+      "headline": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "snapshot": "Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots—and return Europe to its former industrial glory. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: As Google, Meta, Muse, Messenger",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-        "Source context: The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from As Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 17:50:19 +0000",
-      "age_hours": "5.20",
-      "freshness_status": "fresh",
-      "editorial_score": "136",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Reflection Robotics' new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "snapshot": "It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: Reflection Robotics, It, July, Cota Capital",
-        "Specific figures mentioned: $12 million",
+        "Key people or organizations: Startup Is, Enlisting Robots, Break China, Grip",
         "AI desk signal: model, enterprise",
-        "Story focus: Reflection Robotics' new model aims to one-shot electronics manufacturing",
-        "Source context: It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led..."
+        "Story focus: An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+        "Source context: Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots—and return Europe to..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -308,204 +245,229 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Reflection Robotics.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "age_hours": "11.03",
-      "freshness_status": "fresh",
-      "editorial_score": "124",
-      "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-    "Google is rolling out its Gemini AI agent for work",
-    "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China"
-  ],
-  "sections": [
-    {
-      "headline": "As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "snapshot": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform...",
-      "key_data": [
-        "Key people or organizations: As Google, Meta, Muse, Messenger",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger",
-        "Source context: The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from As Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 17:50:19 +0000",
-      "age_hours": "5.20",
-      "freshness_status": "fresh",
-      "editorial_score": "136",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "snapshot": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-      "key_data": [
-        "Key people or organizations: Google, Gemini AI, Gemini, Google Workspace",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google is rolling out its Gemini AI agent for work",
-        "Source context: Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-09T09:30:00-05:00",
-      "age_hours": "8.53",
-      "freshness_status": "fresh",
-      "editorial_score": "128",
-      "urgency": ""
-    },
-    {
-      "headline": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "snapshot": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang's missteps. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Unsealed, Alice Huang, Nvidia, China",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
-        "Source context: First US charges of Nvidia chip smugglers tiptoe around Jensen Huang's missteps. The larger angle is AI infrastructure: compute capacity, chip access..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Unsealed.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Wed, 09 Dec 2026 21:15:28 +0000",
-      "age_hours": "1.78",
-      "freshness_status": "fresh",
-      "editorial_score": "128",
-      "urgency": ""
-    },
-    {
-      "headline": "Reflection Robotics' new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "snapshot": "It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: Reflection Robotics, It, July, Cota Capital",
-        "Specific figures mentioned: $12 million",
-        "AI desk signal: model, enterprise",
-        "Story focus: Reflection Robotics' new model aims to one-shot electronics manufacturing",
-        "Source context: It's been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Reflection Robotics.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
-      "age_hours": "11.03",
-      "freshness_status": "fresh",
-      "editorial_score": "124",
-      "urgency": ""
-    },
-    {
-      "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "snapshot": "Google has launched its own breed of cute little AI helpers. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Google, Gemini, Dots, Muse",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-        "Source context: Google has launched its own breed of cute little AI helpers. The competitive question is whether this changes the model race, enterprise integrations..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Wed, 09 Dec 2026 14:30:00 +0000",
-      "age_hours": "8.53",
-      "freshness_status": "fresh",
-      "editorial_score": "118",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "snapshot": "AI agents like Meta's Muse and OpenAI's Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they're acting in our best interests. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Guy Behind Siri, Wants, Make Online Shopping Less, Scammy",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-        "Source context: AI agents like Meta's Muse and OpenAI's Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they're acting in..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Guy Behind Siri.",
+        "Watch for follow-up statements, product details or customer evidence from Startup Is.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
-      "published": "Wed, 09 Dec 2026 19:45:00 +0000",
-      "age_hours": "3.28",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "age_hours": "0.63",
       "freshness_status": "fresh",
-      "editorial_score": "106",
+      "editorial_score": "116",
+      "urgency": ""
+    },
+    {
+      "headline": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "snapshot": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Former, Foil",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: Former product chief at X launches trust infrastructure startup called Foil",
+        "Source context: A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Former.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "age_hours": "10.19",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "snapshot": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "key_data": [
+        "Key people or organizations: World Mechanics",
+        "Specific figures mentioned: $30 million",
+        "Story focus: World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "Source context: A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from World Mechanics.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "age_hours": "11.34",
+      "freshness_status": "fresh",
+      "editorial_score": "114",
+      "urgency": "WATCH"
+    }
+  ],
+  "key_storylines": [
+    "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
+    "Former product chief at X launches trust infrastructure startup called Foil",
+    "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing"
+  ],
+  "sections": [
+    {
+      "headline": "Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "snapshot": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang's missteps. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Unsealed, Alice Huang, Nvidia, China",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China",
+        "Source context: First US charges of Nvidia chip smugglers tiptoe around Jensen Huang's missteps. The larger angle is AI infrastructure: compute capacity, chip access..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Unsealed.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Wed, 09 Dec 2026 21:15:28 +0000",
+      "age_hours": "11.37",
+      "freshness_status": "fresh",
+      "editorial_score": "128",
+      "urgency": ""
+    },
+    {
+      "headline": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "snapshot": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Former, Foil",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: Former product chief at X launches trust infrastructure startup called Foil",
+        "Source context: A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Former.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+      "age_hours": "10.19",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "snapshot": "Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots—and return Europe to its former industrial glory. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Startup Is, Enlisting Robots, Break China, Grip",
+        "AI desk signal: model, enterprise",
+        "Story focus: An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+        "Source context: Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots—and return Europe to..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Startup Is.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "age_hours": "0.63",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": ""
+    },
+    {
+      "headline": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "snapshot": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "key_data": [
+        "Key people or organizations: World Mechanics",
+        "Specific figures mentioned: $30 million",
+        "Story focus: World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "Source context: A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from World Mechanics.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "age_hours": "11.34",
+      "freshness_status": "fresh",
+      "editorial_score": "114",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "snapshot": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Nvidia, China",
+        "Specific figures mentioned: 10",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia just issued a slew of new warnings about problems with its business"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000",
+      "age_hours": "8.00",
+      "freshness_status": "fresh",
+      "editorial_score": "96",
       "urgency": ""
     },
     {
@@ -533,10 +495,40 @@
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Wed, 09 Dec 2026 22:45:59 +0000",
-      "age_hours": "0.27",
+      "age_hours": "9.87",
       "freshness_status": "fresh",
       "editorial_score": "96",
       "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "OpenAI says ChatGPT has new interventions for conversations involving a 'risk of violence' to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "snapshot": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: OpenAI, ChatGPT, It",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI says ChatGPT has new interventions for conversations involving a 'risk of violence' to others",
+        "Source context: OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-09T18:19:04-05:00",
+      "age_hours": "9.31",
+      "freshness_status": "fresh",
+      "editorial_score": "92",
+      "urgency": ""
     },
     {
       "headline": "OpenAI 'Power Users' Are Driving Up Water and Energy Use",
@@ -563,7 +555,7 @@
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Wed, 09 Dec 2026 21:00:00 +0000",
-      "age_hours": "2.03",
+      "age_hours": "11.63",
       "freshness_status": "fresh",
       "editorial_score": "84",
       "urgency": ""
@@ -593,39 +585,38 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Wed, 09 Dec 2026 22:18:23 +0000",
-      "age_hours": "0.73",
+      "age_hours": "10.33",
       "freshness_status": "fresh",
       "editorial_score": "84",
       "urgency": ""
     },
     {
-      "headline": "Google will spin up quantum computer at MIT in 2028",
-      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-      "snapshot": "Google is being paid an undisclosed sum to build and operate the computer for MIT. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "snapshot": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
       "key_data": [
-        "Key people or organizations: Google, MIT",
-        "Specific figures mentioned: 2028",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google will spin up quantum computer at MIT in 2028"
+        "Key people or organizations: US",
+        "Specific figures mentioned: 6, 11",
+        "Story focus: US babies may need extra measles shot as virus runs wild, pediatricians say",
+        "Source context: A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from US.",
+        "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
-      "published": "Wed, 09 Dec 2026 20:36:12 +0000",
-      "age_hours": "2.43",
+      "published": "Wed, 09 Dec 2026 21:49:28 +0000",
+      "age_hours": "10.81",
       "freshness_status": "fresh",
-      "editorial_score": "84",
+      "editorial_score": "54",
       "urgency": ""
     }
   ],
