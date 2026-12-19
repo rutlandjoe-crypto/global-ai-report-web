@@ -3,20 +3,20 @@
   "vertical": "AI",
   "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
   "snapshot": "Lawsuit: Chatbot called parents \"emotional vampires,\" told girl to \"secure your freedom.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-  "updated_at": "2026-12-18 10:11:20 PM ET",
-  "generated_at": "2026-12-18 10:11:20 PM ET",
+  "updated_at": "2026-12-19 02:23:20 AM ET",
+  "generated_at": "2026-12-19 02:23:20 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 59,
-    "live_fresh_items": 20,
-    "editor_fresh_items": 52,
+    "live_fresh_items": 11,
+    "editor_fresh_items": 38,
     "public_fallback_items": 59,
-    "stale_or_blocked_items": 39,
+    "stale_or_blocked_items": 48,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-18 10:11:20 PM ET"
+    "last_checked": "2026-12-19 02:23:20 AM ET"
   },
   "live_newsroom": [
     {
@@ -44,7 +44,7 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 18 Dec 2026 21:59:31 +0000",
-      "age_hours": "5.20",
+      "age_hours": "9.40",
       "freshness_status": "fresh",
       "editorial_score": "144",
       "urgency": "DEVELOPING"
@@ -74,70 +74,10 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "age_hours": "6.38",
+      "age_hours": "10.58",
       "freshness_status": "fresh",
       "editorial_score": "138",
       "urgency": ""
-    },
-    {
-      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "snapshot": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Kill Switch, Chips Is, Security Nightmare, US",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: A Kill Switch for AI Chips Is a Security Nightmare",
-        "Source context: The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kill Switch.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "age_hours": "11.19",
-      "freshness_status": "fresh",
-      "editorial_score": "114",
-      "urgency": ""
-    },
-    {
-      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: EFF, Google, Search, Bing",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from EFF.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "age_hours": "4.86",
-      "freshness_status": "fresh",
-      "editorial_score": "110",
-      "urgency": "WATCH"
     },
     {
       "headline": "ChatGPT's Skydive voice control is now on Windows",
@@ -164,23 +104,21 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-18T18:04:08-05:00",
-      "age_hours": "4.12",
+      "age_hours": "8.32",
       "freshness_status": "fresh",
       "editorial_score": "102",
       "urgency": "WATCH"
-    }
-  ],
-  "editor_signals": [
+    },
     {
-      "headline": "Mistral takes aim at China's open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "snapshot": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Mistral, China, French AI, Chinese",
-        "Specific figures mentioned: 2",
+        "Key people or organizations: EFF, Google, Search, Bing",
         "AI desk signal: model, enterprise",
-        "Story focus: Mistral takes aim at China's open AI dominance with 2 new models",
-        "Source context: French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency,..."
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -188,19 +126,49 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Mistral.",
+        "Watch for follow-up statements, product details or customer evidence from EFF.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Thu, 17 Dec 2026 18:29:37 +0000",
-      "age_hours": "32.70",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "146",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "age_hours": "9.06",
+      "freshness_status": "fresh",
+      "editorial_score": "110",
       "urgency": "WATCH"
     },
+    {
+      "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "snapshot": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these... The story matters because AI is moving deeper into legal and regulatory territory, where product...",
+      "key_data": [
+        "Key people or organizations: FTC, DOJ, Deals, Now",
+        "Story focus: FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "Source context: Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from FTC.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Governance angle: legal exposure, safety obligations and adoption risk.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-18T17:37:33-05:00",
+      "age_hours": "8.76",
+      "freshness_status": "fresh",
+      "editorial_score": "72",
+      "urgency": "WATCH"
+    }
+  ],
+  "editor_signals": [
     {
       "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
@@ -226,39 +194,10 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 18 Dec 2026 21:59:31 +0000",
-      "age_hours": "5.20",
+      "age_hours": "9.40",
       "freshness_status": "fresh",
       "editorial_score": "144",
       "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China's",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "snapshot": "The just-released models aren't as powerful as Chinese offerings, but the French lab says the price point makes up for that. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Mistral Thinks Its New, Open, Weight AI Models Are, Cheap Enough",
-        "AI desk signal: model, enterprise",
-        "Story focus: Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China's",
-        "Source context: The just-released models aren't as powerful as Chinese offerings, but the French lab says the price point makes up for that. The competitive question..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Mistral Thinks Its New.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Thu, 17 Dec 2026 18:42:51 +0000",
-      "age_hours": "32.47",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "138",
-      "urgency": "WATCH"
     },
     {
       "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -285,46 +224,106 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "age_hours": "6.38",
+      "age_hours": "10.58",
       "freshness_status": "fresh",
       "editorial_score": "138",
       "urgency": ""
     },
     {
-      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "snapshot": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "ChatGPT's Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "snapshot": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least... The competitive question is whether this changes the model race, enterprise integrations or customer...",
       "key_data": [
-        "Key people or organizations: Kill Switch, Chips Is, Security Nightmare, US",
-        "AI desk signal: chip, nvidia, enterprise",
+        "Key people or organizations: ChatGPT, Skydive, Windows, OpenAI",
+        "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: A Kill Switch for AI Chips Is a Security Nightmare",
-        "Source context: The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate..."
+        "Story focus: ChatGPT's Skydive voice control is now on Windows",
+        "Source context: OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for..."
       ],
       "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kill Switch.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Watch for follow-up statements, product details or customer evidence from ChatGPT.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "age_hours": "11.19",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-18T18:04:08-05:00",
+      "age_hours": "8.32",
       "freshness_status": "fresh",
-      "editorial_score": "114",
-      "urgency": ""
+      "editorial_score": "102",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: EFF, Google, Search, Bing",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from EFF.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "age_hours": "9.06",
+      "freshness_status": "fresh",
+      "editorial_score": "110",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "snapshot": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Grok",
+        "Specific figures mentioned: 27",
+        "AI desk signal: lawsuit",
+        "Story focus: Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "Source context: The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Grok.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Thu, 17 Dec 2026 22:16:36 +0000",
+      "age_hours": "33.11",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "110",
+      "urgency": "DEVELOPING"
     }
   ],
   "key_storylines": [
     "Mom sues Google, says Gemini urged teen daughter to run away",
     "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "A Kill Switch for AI Chips Is a Security Nightmare"
+    "ChatGPT's Skydive voice control is now on Windows"
   ],
   "sections": [
     {
@@ -352,7 +351,7 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 18 Dec 2026 21:59:31 +0000",
-      "age_hours": "5.20",
+      "age_hours": "9.40",
       "freshness_status": "fresh",
       "editorial_score": "144",
       "urgency": "DEVELOPING"
@@ -382,70 +381,10 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "age_hours": "6.38",
+      "age_hours": "10.58",
       "freshness_status": "fresh",
       "editorial_score": "138",
       "urgency": ""
-    },
-    {
-      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "snapshot": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Kill Switch, Chips Is, Security Nightmare, US",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: A Kill Switch for AI Chips Is a Security Nightmare",
-        "Source context: The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kill Switch.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "age_hours": "11.19",
-      "freshness_status": "fresh",
-      "editorial_score": "114",
-      "urgency": ""
-    },
-    {
-      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: EFF, Google, Search, Bing",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from EFF.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "age_hours": "4.86",
-      "freshness_status": "fresh",
-      "editorial_score": "110",
-      "urgency": "WATCH"
     },
     {
       "headline": "ChatGPT's Skydive voice control is now on Windows",
@@ -472,21 +411,21 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-18T18:04:08-05:00",
-      "age_hours": "4.12",
+      "age_hours": "8.32",
       "freshness_status": "fresh",
       "editorial_score": "102",
       "urgency": "WATCH"
     },
     {
-      "headline": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "snapshot": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: OpenAI, ChatGPT",
+        "Key people or organizations: EFF, Google, Search, Bing",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI adds live video chat to ChatGPT",
-        "Source context: This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing. The competitive question..."
+        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -494,48 +433,18 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Watch for follow-up statements, product details or customer evidence from EFF.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "age_hours": "11.19",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "age_hours": "9.06",
       "freshness_status": "fresh",
-      "editorial_score": "92",
-      "urgency": ""
-    },
-    {
-      "headline": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "snapshot": "Gemini Helium outclasses Hydrogen while using fewer tokens. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Gemini Helium, Gemini, Hydrogen",
-        "Specific figures mentioned: 4",
-        "AI desk signal: model, enterprise",
-        "Story focus: Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-        "Source context: Gemini Helium outclasses Hydrogen while using fewer tokens. The competitive question is whether this changes the model race, enterprise integrations..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Gemini Helium.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Fri, 18 Dec 2026 16:33:45 +0000",
-      "age_hours": "10.63",
-      "freshness_status": "fresh",
-      "editorial_score": "84",
-      "urgency": ""
+      "editorial_score": "110",
+      "urgency": "WATCH"
     },
     {
       "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -560,10 +469,38 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-18T17:37:33-05:00",
-      "age_hours": "4.56",
+      "age_hours": "8.76",
       "freshness_status": "fresh",
       "editorial_score": "72",
       "urgency": "WATCH"
+    },
+    {
+      "headline": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "snapshot": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "key_data": [
+        "Key people or organizations: Martin Casado, Andreessen Horowitz",
+        "Story focus: a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
+        "Source context: Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Martin Casado.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "age_hours": "7.66",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
     },
     {
       "headline": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -588,7 +525,36 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 18 Dec 2026 23:23:02 +0000",
-      "age_hours": "3.81",
+      "age_hours": "8.00",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "PBS station learned \"important lessons\" after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "snapshot": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "key_data": [
+        "Key people or organizations: PBS, Nine PBS",
+        "Specific figures mentioned: 50",
+        "Story focus: PBS station learned \"important lessons\" after losing access to 50TB of data",
+        "Source context: Nine PBS couldn't access the data after its cloud service provider ghosted it."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from PBS.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Fri, 18 Dec 2026 22:55:08 +0000",
+      "age_hours": "8.47",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
