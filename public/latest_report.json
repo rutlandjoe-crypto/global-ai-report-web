@@ -1,22 +1,22 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "The year AI got better, and the backlash got worse",
-  "snapshot": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the... The competitive question is whether this changes the model race, enterprise integrations or...",
-  "updated_at": "2026-12-19 08:30:51 PM ET",
-  "generated_at": "2026-12-19 08:30:51 PM ET",
+  "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+  "snapshot": "Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+  "updated_at": "2026-12-20 12:51:49 AM ET",
+  "generated_at": "2026-12-20 12:51:49 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 59,
-    "live_fresh_items": 5,
-    "editor_fresh_items": 29,
+    "live_fresh_items": 3,
+    "editor_fresh_items": 22,
     "public_fallback_items": 59,
-    "stale_or_blocked_items": 54,
+    "stale_or_blocked_items": 56,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-19 08:30:51 PM ET"
+    "last_checked": "2026-12-20 12:51:49 AM ET"
   },
   "live_newsroom": [
     {
@@ -44,39 +44,10 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 18 Dec 2026 21:59:31 +0000",
-      "age_hours": "27.52",
+      "age_hours": "31.87",
       "freshness_status": "editor_fresh",
       "editorial_score": "114",
       "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "snapshot": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: Today, Verge, Hayden Field, And",
-        "AI desk signal: model, agent, enterprise",
-        "Story focus: The year AI got better, and the backlash got worse",
-        "Source context: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it...."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Today.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-19T10:00:00-05:00",
-      "age_hours": "10.51",
-      "freshness_status": "fresh",
-      "editorial_score": "126",
-      "urgency": ""
     },
     {
       "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -103,9 +74,38 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "age_hours": "28.71",
+      "age_hours": "33.06",
       "freshness_status": "editor_fresh",
       "editorial_score": "108",
+      "urgency": ""
+    },
+    {
+      "headline": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "snapshot": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: Today, Verge, Hayden Field, And",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: The year AI got better, and the backlash got worse",
+        "Source context: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Today.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-19T10:00:00-05:00",
+      "age_hours": "14.86",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "96",
       "urgency": ""
     },
     {
@@ -132,73 +132,44 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "age_hours": "5.42",
+      "age_hours": "9.76",
       "freshness_status": "fresh",
       "editorial_score": "102",
       "urgency": ""
     },
     {
-      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "snapshot": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Kill Switch, Chips Is, Security Nightmare, US",
-        "AI desk signal: chip, nvidia, enterprise",
+        "Key people or organizations: EFF, Google, Search, Bing",
+        "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: A Kill Switch for AI Chips Is a Security Nightmare",
-        "Source context: The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate..."
+        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
       ],
       "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kill Switch.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Watch for follow-up statements, product details or customer evidence from EFF.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "age_hours": "33.51",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "age_hours": "31.53",
       "freshness_status": "editor_fresh",
-      "editorial_score": "84",
-      "urgency": ""
+      "editorial_score": "80",
+      "urgency": "WATCH"
     }
   ],
   "editor_signals": [
     {
-      "headline": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "snapshot": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the... The competitive question is whether this changes the model race, enterprise integrations or...",
-      "key_data": [
-        "Key people or organizations: Today, Verge, Hayden Field, And",
-        "AI desk signal: model, agent, enterprise",
-        "Story focus: The year AI got better, and the backlash got worse",
-        "Source context: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it...."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Today.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-19T10:00:00-05:00",
-      "age_hours": "10.51",
-      "freshness_status": "fresh",
-      "editorial_score": "126",
-      "urgency": ""
-    },
-    {
       "headline": "Mom sues Google, says Gemini urged teen daughter to run away",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "snapshot": "Lawsuit: Chatbot called parents \"emotional vampires,\" told girl to \"secure your freedom.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
@@ -223,7 +194,7 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 18 Dec 2026 21:59:31 +0000",
-      "age_hours": "27.52",
+      "age_hours": "31.87",
       "freshness_status": "editor_fresh",
       "editorial_score": "114",
       "urgency": "DEVELOPING"
@@ -253,77 +224,11 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "age_hours": "28.71",
+      "age_hours": "33.06",
       "freshness_status": "editor_fresh",
       "editorial_score": "108",
       "urgency": ""
     },
-    {
-      "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "snapshot": "Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Is Anthropic, Anthropic, We",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-        "Source context: Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Is Anthropic.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "age_hours": "5.42",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
-      "urgency": ""
-    },
-    {
-      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "snapshot": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Kill Switch, Chips Is, Security Nightmare, US",
-        "AI desk signal: chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: A Kill Switch for AI Chips Is a Security Nightmare",
-        "Source context: The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kill Switch.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "age_hours": "33.51",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "84",
-      "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "The year AI got better, and the backlash got worse",
-    "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-    "Mom sues Google, says Gemini urged teen daughter to run away"
-  ],
-  "sections": [
     {
       "headline": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -348,9 +253,9 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-19T10:00:00-05:00",
-      "age_hours": "10.51",
-      "freshness_status": "fresh",
-      "editorial_score": "126",
+      "age_hours": "14.86",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "96",
       "urgency": ""
     },
     {
@@ -377,7 +282,73 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "age_hours": "5.42",
+      "age_hours": "9.76",
+      "freshness_status": "fresh",
+      "editorial_score": "102",
+      "urgency": ""
+    },
+    {
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: EFF, Google, Search, Bing",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from EFF.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "age_hours": "31.53",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "80",
+      "urgency": "WATCH"
+    }
+  ],
+  "key_storylines": [
+    "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+    "Mom sues Google, says Gemini urged teen daughter to run away",
+    "The year AI got better, and the backlash got worse"
+  ],
+  "sections": [
+    {
+      "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "snapshot": "Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Is Anthropic, Anthropic, We",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+        "Source context: Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Is Anthropic.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "age_hours": "9.76",
       "freshness_status": "fresh",
       "editorial_score": "102",
       "urgency": ""
@@ -407,10 +378,39 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 18 Dec 2026 21:59:31 +0000",
-      "age_hours": "27.52",
+      "age_hours": "31.87",
       "freshness_status": "editor_fresh",
       "editorial_score": "114",
       "urgency": "DEVELOPING"
+    },
+    {
+      "headline": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "snapshot": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: Today, Verge, Hayden Field, And",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: The year AI got better, and the backlash got worse",
+        "Source context: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Today.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-19T10:00:00-05:00",
+      "age_hours": "14.86",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "96",
+      "urgency": ""
     },
     {
       "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
@@ -435,7 +435,7 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sat, 19 Dec 2026 20:43:28 +0000",
-      "age_hours": "4.79",
+      "age_hours": "9.14",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
@@ -465,40 +465,40 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "age_hours": "28.71",
+      "age_hours": "33.06",
       "freshness_status": "editor_fresh",
       "editorial_score": "108",
       "urgency": ""
     },
     {
-      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "snapshot": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "snapshot": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Kill Switch, Chips Is, Security Nightmare, US",
-        "AI desk signal: chip, nvidia, enterprise",
+        "Key people or organizations: EFF, Google, Search, Bing",
+        "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: A Kill Switch for AI Chips Is a Security Nightmare",
-        "Source context: The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate..."
+        "Story focus: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "Source context: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing. The competitive question..."
       ],
       "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Kill Switch.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Watch for follow-up statements, product details or customer evidence from EFF.",
+        "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "age_hours": "33.51",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "age_hours": "31.53",
       "freshness_status": "editor_fresh",
-      "editorial_score": "84",
-      "urgency": ""
+      "editorial_score": "80",
+      "urgency": "WATCH"
     }
   ],
   "editorial_brain": {
