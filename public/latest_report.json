@@ -1,34 +1,33 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "I Let OpenAI's Skydive Loose on My iPhone—and I Could Barely Keep Up",
-  "snapshot": "OpenAI's desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It's scary fast and got me $20 off. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-  "updated_at": "2026-12-20 04:05:11 PM ET",
-  "generated_at": "2026-12-20 04:05:11 PM ET",
+  "headline": "US Senate passes new chip export controls",
+  "snapshot": "The House could take up the bill on Monday. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+  "updated_at": "2026-12-20 07:07:53 PM ET",
+  "generated_at": "2026-12-20 07:07:53 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 5,
-    "editor_fresh_items": 14,
-    "public_fallback_items": 47,
-    "stale_or_blocked_items": 55,
+    "live_fresh_items": 4,
+    "editor_fresh_items": 15,
+    "public_fallback_items": 45,
+    "stale_or_blocked_items": 56,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-20 04:05:11 PM ET"
+    "last_checked": "2026-12-20 07:07:53 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "snapshot": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "snapshot": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the... The competitive question is whether this changes the model race, enterprise integrations or...",
       "key_data": [
-        "Key people or organizations: OpenAI, Millennium Prize, If",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "Source context: OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best..."
+        "Key people or organizations: Today, Verge, Hayden Field, And",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: The year AI got better, and the backlash got worse",
+        "Source context: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it...."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -36,18 +35,47 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Watch for follow-up statements, product details or customer evidence from Today.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-20T06:59:15-05:00",
-      "age_hours": "9.10",
-      "freshness_status": "fresh",
+      "published": "2026-12-19T10:00:00-05:00",
+      "age_hours": "33.13",
+      "freshness_status": "editor_fresh",
       "editorial_score": "96",
-      "urgency": "BREAKING"
+      "urgency": ""
+    },
+    {
+      "headline": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "snapshot": "The House could take up the bill on Monday. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: US Senate, House",
+        "AI desk signal: chip, enterprise",
+        "Story focus: US Senate passes new chip export controls",
+        "Source context: The House could take up the bill on Monday. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from US Senate.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "age_hours": "3.05",
+      "freshness_status": "fresh",
+      "editorial_score": "80",
+      "urgency": ""
     },
     {
       "headline": "I Let OpenAI's Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -74,38 +102,37 @@
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "age_hours": "10.59",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
+      "age_hours": "13.63",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
       "urgency": ""
     },
     {
-      "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "snapshot": "Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "headline": "'Dune' director says 'there's no AI in the film'",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "snapshot": "\"If it replaces human creativity, then there's a problem.\"",
       "key_data": [
-        "Key people or organizations: Is Anthropic, Anthropic, We",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-        "Source context: Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where..."
+        "Key people or organizations: Dune, If",
+        "Story focus: 'Dune' director says 'there's no AI in the film'",
+        "Source context: \"If it replaces human creativity, then there's a problem.\""
       ],
       "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Is Anthropic.",
-        "Track court, regulator, creator, customer or enterprise responses.",
+        "Watch for follow-up statements, product details or customer evidence from Dune.",
+        "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "age_hours": "24.99",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "72",
+      "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "age_hours": "2.32",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
       "urgency": ""
     },
     {
@@ -131,41 +158,71 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sun, 20 Dec 2026 17:26:34 +0000",
-      "age_hours": "3.64",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "snapshot": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "key_data": [
-        "Key people or organizations: Martin Casado, Westworld, Grokbot, Weird Science",
-        "Story focus: a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
-        "Source context: Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and..."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Martin Casado.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 20 Dec 2026 16:10:00 +0000",
-      "age_hours": "4.92",
+      "age_hours": "6.69",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
     }
   ],
   "editor_signals": [
+    {
+      "headline": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "snapshot": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: Today, Verge, Hayden Field, And",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: The year AI got better, and the backlash got worse",
+        "Source context: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Today.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-19T10:00:00-05:00",
+      "age_hours": "33.13",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "96",
+      "urgency": ""
+    },
+    {
+      "headline": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "snapshot": "The House could take up the bill on Monday. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: US Senate, House",
+        "AI desk signal: chip, enterprise",
+        "Story focus: US Senate passes new chip export controls",
+        "Source context: The House could take up the bill on Monday. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from US Senate.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "age_hours": "3.05",
+      "freshness_status": "fresh",
+      "editorial_score": "80",
+      "urgency": ""
+    },
     {
       "headline": "I Let OpenAI's Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
@@ -191,9 +248,38 @@
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "age_hours": "10.59",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
+      "age_hours": "13.63",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
+      "urgency": ""
+    },
+    {
+      "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "snapshot": "Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Is Anthropic, Anthropic, We",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+        "Source context: Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Is Anthropic.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "age_hours": "28.03",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
       "urgency": ""
     },
     {
@@ -221,38 +307,45 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-20T06:59:15-05:00",
-      "age_hours": "9.10",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
+      "age_hours": "12.14",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "66",
       "urgency": "BREAKING"
-    },
+    }
+  ],
+  "key_storylines": [
+    "US Senate passes new chip export controls",
+    "The year AI got better, and the backlash got worse",
+    "I Let OpenAI's Skydive Loose on My iPhone—and I Could Barely Keep Up"
+  ],
+  "sections": [
     {
-      "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "snapshot": "Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "headline": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "snapshot": "The House could take up the bill on Monday. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Is Anthropic, Anthropic, We",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-        "Source context: Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where..."
+        "Key people or organizations: US Senate, House",
+        "AI desk signal: chip, enterprise",
+        "Story focus: US Senate passes new chip export controls",
+        "Source context: The House could take up the bill on Monday. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are..."
       ],
       "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Is Anthropic.",
-        "Track court, regulator, creator, customer or enterprise responses.",
+        "Watch for follow-up statements, product details or customer evidence from US Senate.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "age_hours": "24.99",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "72",
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "age_hours": "3.05",
+      "freshness_status": "fresh",
+      "editorial_score": "80",
       "urgency": ""
     },
     {
@@ -279,46 +372,11 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-19T10:00:00-05:00",
-      "age_hours": "30.09",
+      "age_hours": "33.13",
       "freshness_status": "editor_fresh",
       "editorial_score": "96",
       "urgency": ""
     },
-    {
-      "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "snapshot": "Timothée Chalamet ended his fourth stint hosting \"Saturday NIght Live\" with an F-bomb and a plea to the AI industry.",
-      "key_data": [
-        "Key people or organizations: Chalamet, SNL, NIght Live",
-        "Story focus: Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "Source context: Timothée Chalamet ended his fourth stint hosting \"Saturday NIght Live\" with an F-bomb and a plea to the AI industry."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Chalamet.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sun, 20 Dec 2026 17:26:34 +0000",
-      "age_hours": "3.64",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "I Let OpenAI's Skydive Loose on My iPhone—and I Could Barely Keep Up",
-    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "Timothée Chalamet closes SNL with a plea for AI guardrails"
-  ],
-  "sections": [
     {
       "headline": "I Let OpenAI's Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
@@ -344,40 +402,38 @@
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "age_hours": "10.59",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
+      "age_hours": "13.63",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
       "urgency": ""
     },
     {
-      "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "snapshot": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "'Dune' director says 'there's no AI in the film'",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "snapshot": "\"If it replaces human creativity, then there's a problem.\"",
       "key_data": [
-        "Key people or organizations: OpenAI, Millennium Prize, If",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "Source context: OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best..."
+        "Key people or organizations: Dune, If",
+        "Story focus: 'Dune' director says 'there's no AI in the film'",
+        "Source context: \"If it replaces human creativity, then there's a problem.\""
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from Dune.",
+        "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-20T06:59:15-05:00",
-      "age_hours": "9.10",
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "age_hours": "2.32",
       "freshness_status": "fresh",
-      "editorial_score": "96",
-      "urgency": "BREAKING"
+      "editorial_score": "54",
+      "urgency": ""
     },
     {
       "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -402,7 +458,7 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sun, 20 Dec 2026 17:26:34 +0000",
-      "age_hours": "3.64",
+      "age_hours": "6.69",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
@@ -430,67 +486,9 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sun, 20 Dec 2026 16:10:00 +0000",
-      "age_hours": "4.92",
+      "age_hours": "7.96",
       "freshness_status": "fresh",
       "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "What drove 2026's extraordinary heat and storms? El Niño is only part of the answer.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "snapshot": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-      "key_data": [
-        "Key people or organizations: El, Average, Celsius",
-        "Specific figures mentioned: 2026, 2",
-        "Story focus: What drove 2026's extraordinary heat and storms? El Niño is only part of the answer.",
-        "Source context: Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from El.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Sun, 20 Dec 2026 12:05:36 +0000",
-      "age_hours": "8.99",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "snapshot": "Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
-      "key_data": [
-        "Key people or organizations: Is Anthropic, Anthropic, We",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
-        "Source context: Anthropic said, \"We expect this approach to be unpopular.\" The story matters because AI is moving deeper into legal and regulatory territory, where..."
-      ],
-      "why_it_matters": [
-        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
-        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
-        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Is Anthropic.",
-        "Track court, regulator, creator, customer or enterprise responses.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
-      "age_hours": "24.99",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "72",
       "urgency": ""
     }
   ],
