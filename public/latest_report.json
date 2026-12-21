@@ -1,24 +1,54 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "Instinct is the first AI agent given access to Amazon listings",
-  "snapshot": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-  "updated_at": "2026-12-21 11:33:44 AM ET",
-  "generated_at": "2026-12-21 11:33:44 AM ET",
+  "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+  "snapshot": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+  "updated_at": "2026-12-21 06:19:28 PM ET",
+  "generated_at": "2026-12-21 06:19:28 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 13,
-    "editor_fresh_items": 22,
-    "public_fallback_items": 49,
-    "stale_or_blocked_items": 47,
+    "live_fresh_items": 30,
+    "editor_fresh_items": 41,
+    "public_fallback_items": 53,
+    "stale_or_blocked_items": 30,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-21 11:33:44 AM ET"
+    "last_checked": "2026-12-21 06:19:28 PM ET"
   },
   "live_newsroom": [
+    {
+      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "snapshot": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: OpenAI, GPT, Ada",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "Source context: OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. The competitive question is whether this changes the..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+      "age_hours": "5.23",
+      "freshness_status": "fresh",
+      "editorial_score": "160",
+      "urgency": "WATCH"
+    },
     {
       "headline": "Instinct is the first AI agent given access to Amazon listings",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
@@ -44,21 +74,51 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-21T09:00:00-05:00",
-      "age_hours": "2.56",
+      "age_hours": "9.32",
       "freshness_status": "fresh",
       "editorial_score": "132",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "snapshot": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "snapshot": "Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: OpenAI, Researchers, Perplexity",
+        "Key people or organizations: Congress Just Took, Chip War Against, China Into Its Own, Hands",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "Source context: Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Congress Just Took.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Mon, 21 Dec 2026 21:52:38 +0000",
+      "age_hours": "1.45",
+      "freshness_status": "fresh",
+      "editorial_score": "96",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "snapshot": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: OpenAI, Facing",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots",
-        "Source context: Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. The competitive question..."
+        "Story focus: OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "Source context: Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -70,85 +130,25 @@
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "age_hours": "1.99",
+      "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "age_hours": "1.73",
       "freshness_status": "fresh",
-      "editorial_score": "128",
-      "urgency": ""
-    },
-    {
-      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "snapshot": "The Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Saw, Wacky Huawei AI Machine, Taking, Nvidia",
-        "Specific figures mentioned: 950",
-        "AI desk signal: model, chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Saw.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 10:45:00 +0000",
-      "age_hours": "5.81",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
-      "urgency": ""
-    },
-    {
-      "headline": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "snapshot": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Instinct, Amazon, Alexa",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
-        "Source context: Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop. The competitive question is whether this changes the..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Instinct.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "age_hours": "1.69",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
+      "editorial_score": "186",
       "urgency": "WATCH"
     },
     {
-      "headline": "\"The answer is no\": What comes next after Americans voted against data centers?",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "snapshot": "Big AI questions loom for 2027 after Americans beat back data centers. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "snapshot": "OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale...",
       "key_data": [
-        "Key people or organizations: Americans, Big AI",
-        "Specific figures mentioned: 2027",
-        "AI desk signal: chip, data center, enterprise",
-        "Story focus: \"The answer is no\"",
-        "Source context: Big AI questions loom for 2027 after Americans beat back data centers. The larger angle is AI infrastructure: compute capacity, chip access and..."
+        "Key people or organizations: OpenAI",
+        "AI desk signal: agent, chip",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+        "Source context: OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the..."
       ],
       "why_it_matters": [
         "AI competition is increasingly being decided by infrastructure, not just product announcements.",
@@ -156,61 +156,31 @@
         "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Americans.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
         "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Mon, 21 Dec 2026 12:00:51 +0000",
-      "age_hours": "4.55",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "age_hours": "6.62",
       "freshness_status": "fresh",
-      "editorial_score": "72",
+      "editorial_score": "172",
       "urgency": ""
     }
   ],
   "editor_signals": [
     {
-      "headline": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "snapshot": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "snapshot": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
       "key_data": [
-        "Key people or organizations: Instinct, Amazon",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Instinct is the first AI agent given access to Amazon listings",
-        "Source context: Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Instinct.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-21T09:00:00-05:00",
-      "age_hours": "2.56",
-      "freshness_status": "fresh",
-      "editorial_score": "132",
-      "urgency": "DEVELOPING"
-    },
-    {
-      "headline": "OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "snapshot": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: OpenAI, Researchers, Perplexity",
+        "Key people or organizations: OpenAI, Facing",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots",
-        "Source context: Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. The competitive question..."
+        "Story focus: OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "Source context: Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -222,25 +192,55 @@
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "age_hours": "1.99",
+      "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "age_hours": "1.73",
       "freshness_status": "fresh",
-      "editorial_score": "128",
+      "editorial_score": "186",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "snapshot": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Anthropic, On Monday, Claude Opus, Claude Sonnet",
+        "Specific figures mentioned: 5.6",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic debuts new models with controversial restrictions on AI research"
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-21T14:00:00-05:00",
+      "age_hours": "4.32",
+      "freshness_status": "fresh",
+      "editorial_score": "154",
       "urgency": ""
     },
     {
-      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "snapshot": "The Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "snapshot": "Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Saw, Wacky Huawei AI Machine, Taking, Nvidia",
-        "Specific figures mentioned: 950",
-        "AI desk signal: model, chip, nvidia, enterprise",
+        "Key people or organizations: Congress Just Took, Chip War Against, China Into Its Own, Hands",
+        "AI desk signal: chip, nvidia, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
+        "Story focus: Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "Source context: Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle..."
       ],
       "why_it_matters": [
         "AI competition is increasingly being decided by infrastructure, not just product announcements.",
@@ -248,29 +248,59 @@
         "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Saw.",
+        "Watch for follow-up statements, product details or customer evidence from Congress Just Took.",
         "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 10:45:00 +0000",
-      "age_hours": "5.81",
+      "published": "Mon, 21 Dec 2026 21:52:38 +0000",
+      "age_hours": "1.45",
       "freshness_status": "fresh",
-      "editorial_score": "102",
+      "editorial_score": "96",
       "urgency": ""
     },
     {
-      "headline": "OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "snapshot": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "headline": "OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "snapshot": "OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale...",
       "key_data": [
-        "Key people or organizations: OpenAI, Months, Hugging Face",
+        "Key people or organizations: OpenAI",
+        "AI desk signal: agent, chip",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+        "Source context: OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "age_hours": "6.62",
+      "freshness_status": "fresh",
+      "editorial_score": "172",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "snapshot": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: OpenAI, GPT, Ada",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry",
-        "Source context: Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on..."
+        "Story focus: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "Source context: OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. The competitive question is whether this changes the..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -282,52 +312,172 @@
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-20T21:03:04-05:00",
-      "age_hours": "14.51",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "114",
-      "urgency": ""
-    },
-    {
-      "headline": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "snapshot": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Instinct, Amazon, Alexa",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
-        "Source context: Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop. The competitive question is whether this changes the..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Instinct.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "age_hours": "1.69",
+      "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+      "age_hours": "5.23",
       "freshness_status": "fresh",
-      "editorial_score": "102",
+      "editorial_score": "160",
       "urgency": "WATCH"
     }
   ],
   "key_storylines": [
-    "Instinct is the first AI agent given access to Amazon listings",
-    "OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots",
-    "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
+    "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "Anthropic debuts new models with controversial restrictions on AI research",
+    "Congress Just Took the AI Chip War Against China Into Its Own Hands"
   ],
   "sections": [
+    {
+      "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "snapshot": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: OpenAI, Facing",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "Source context: Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "age_hours": "1.73",
+      "freshness_status": "fresh",
+      "editorial_score": "186",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "snapshot": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Anthropic, On Monday, Claude Opus, Claude Sonnet",
+        "Specific figures mentioned: 5.6",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Anthropic debuts new models with controversial restrictions on AI research"
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-21T14:00:00-05:00",
+      "age_hours": "4.32",
+      "freshness_status": "fresh",
+      "editorial_score": "154",
+      "urgency": ""
+    },
+    {
+      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "snapshot": "Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Congress Just Took, Chip War Against, China Into Its Own, Hands",
+        "AI desk signal: chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "Source context: Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Congress Just Took.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Mon, 21 Dec 2026 21:52:38 +0000",
+      "age_hours": "1.45",
+      "freshness_status": "fresh",
+      "editorial_score": "96",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "snapshot": "OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale...",
+      "key_data": [
+        "Key people or organizations: OpenAI",
+        "AI desk signal: agent, chip",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+        "Source context: OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "age_hours": "6.62",
+      "freshness_status": "fresh",
+      "editorial_score": "172",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "snapshot": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: OpenAI, GPT, Ada",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "Source context: OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. The competitive question is whether this changes the..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 18:05:35 +0000",
+      "age_hours": "5.23",
+      "freshness_status": "fresh",
+      "editorial_score": "160",
+      "urgency": "WATCH"
+    },
     {
       "headline": "Instinct is the first AI agent given access to Amazon listings",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
@@ -353,21 +503,51 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-21T09:00:00-05:00",
-      "age_hours": "2.56",
+      "age_hours": "9.32",
       "freshness_status": "fresh",
       "editorial_score": "132",
       "urgency": "DEVELOPING"
     },
     {
-      "headline": "OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "snapshot": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "snapshot": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act,... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
       "key_data": [
-        "Key people or organizations: OpenAI, Researchers, Perplexity",
+        "Key people or organizations: Nvidia, Congress, President Donald Trump, House",
+        "Specific figures mentioned: 331, 0",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Nvidia scandal propels Congress to crack down on chip exports"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-21T18:05:26-05:00",
+      "age_hours": "0.23",
+      "freshness_status": "fresh",
+      "editorial_score": "118",
+      "urgency": ""
+    },
+    {
+      "headline": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "snapshot": "A clever workaround strips AI summaries while preserving useful search tools. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: EFF, Google, Bing, Just",
         "AI desk signal: model, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: OpenAI thinks 'perplexity' could help put a speed limit on AI. Researchers see some blind spots",
-        "Source context: Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds. The competitive question..."
+        "Story focus: EFF's new browser extension strips Google and Bing down to Just the Links",
+        "Source context: A clever workaround strips AI summaries while preserving useful search tools. The competitive question is whether this changes the model race,..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -375,107 +555,17 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Watch for follow-up statements, product details or customer evidence from EFF.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "age_hours": "1.99",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 21 Dec 2026 22:11:56 +0000",
+      "age_hours": "1.13",
       "freshness_status": "fresh",
-      "editorial_score": "128",
-      "urgency": ""
-    },
-    {
-      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "snapshot": "The Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
-      "key_data": [
-        "Key people or organizations: Saw, Wacky Huawei AI Machine, Taking, Nvidia",
-        "Specific figures mentioned: 950",
-        "AI desk signal: model, chip, nvidia, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Saw.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 10:45:00 +0000",
-      "age_hours": "5.81",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
-      "urgency": ""
-    },
-    {
-      "headline": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "snapshot": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Instinct, Amazon, Alexa",
-        "AI desk signal: model, agent, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
-        "Source context: Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop. The competitive question is whether this changes the..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Instinct.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "age_hours": "1.69",
-      "freshness_status": "fresh",
-      "editorial_score": "102",
-      "urgency": "WATCH"
-    },
-    {
-      "headline": "Why People Hate Data Centers This Time Around",
-      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "snapshot": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and...",
-      "key_data": [
-        "Key people or organizations: People Hate Data, Centers This Time Around, For, But",
-        "Specific figures mentioned: 2026",
-        "AI desk signal: chip, data center, enterprise",
-        "Story focus: Why People Hate Data Centers This Time Around",
-        "Source context: For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from People Hate Data.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "age_hours": "5.56",
-      "freshness_status": "fresh",
-      "editorial_score": "72",
+      "editorial_score": "84",
       "urgency": ""
     },
     {
@@ -503,49 +593,20 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Mon, 21 Dec 2026 12:00:51 +0000",
-      "age_hours": "4.55",
+      "age_hours": "11.31",
       "freshness_status": "fresh",
       "editorial_score": "72",
       "urgency": ""
     },
     {
-      "headline": "'Artificial' Roasts AI's Creators—and Sends a Dark Warning About Its Dangers",
-      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "snapshot": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "snapshot": "One robot can install 600 solar panels per day in tandem with a human coworker.",
       "key_data": [
-        "Key people or organizations: Artificial, Roasts AI, Creators, Sends",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: 'Artificial' Roasts AI's Creators—and Sends a Dark Warning About Its Dangers",
-        "Source context: From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Artificial.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "age_hours": "4.56",
-      "freshness_status": "fresh",
-      "editorial_score": "62",
-      "urgency": ""
-    },
-    {
-      "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "snapshot": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel's show about big ideas and other problems. I'm Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on...",
-      "key_data": [
-        "Key people or organizations: Nilay Patel, Bill Gates, Elon Musk, Greg Ott",
-        "Story focus: Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-        "Source context: This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel's show about big ideas and other..."
+        "Key people or organizations: Robots, US, One",
+        "Specific figures mentioned: 600",
+        "Story focus: Robots build solar farms as US solar power growth faces labor shortage",
+        "Source context: One robot can install 600 solar panels per day in tandem with a human coworker."
       ],
       "why_it_matters": [
         "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
@@ -553,45 +614,17 @@
         "Editors should separate real market movement from promotional noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Nilay Patel.",
+        "Watch for follow-up statements, product details or customer evidence from Robots.",
         "Track whether competitors, regulators or enterprise customers respond.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-21T10:00:00-05:00",
-      "age_hours": "1.56",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 21 Dec 2026 20:29:59 +0000",
+      "age_hours": "2.82",
       "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "When we look at AI all we see is ourselves",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "snapshot": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on...",
-      "key_data": [
-        "Key people or organizations: Most, It, Mark Zuckerberg, Dario Amodei",
-        "Story focus: When we look at AI all we see is ourselves",
-        "Source context: Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and..."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Most.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-21T07:00:00-05:00",
-      "age_hours": "4.56",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
+      "editorial_score": "64",
       "urgency": ""
     }
   ],
