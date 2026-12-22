@@ -1,22 +1,22 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-  "snapshot": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-  "updated_at": "2026-12-22 12:20:56 AM ET",
-  "generated_at": "2026-12-22 12:20:56 AM ET",
+  "headline": "Meta Muses can now talk to each other",
+  "snapshot": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background... The competitive question is whether this changes the model race, enterprise integrations or...",
+  "updated_at": "2026-12-22 07:13:12 AM ET",
+  "generated_at": "2026-12-22 07:13:12 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 60,
-    "live_fresh_items": 17,
+    "live_fresh_items": 3,
     "editor_fresh_items": 38,
-    "public_fallback_items": 51,
-    "stale_or_blocked_items": 43,
+    "public_fallback_items": 52,
+    "stale_or_blocked_items": 57,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-22 12:20:56 AM ET"
+    "last_checked": "2026-12-22 07:13:12 AM ET"
   },
   "live_newsroom": [
     {
@@ -44,9 +44,9 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "age_hours": "11.26",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
+      "age_hours": "18.13",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "130",
       "urgency": "WATCH"
     },
     {
@@ -74,21 +74,21 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-21T14:00:00-05:00",
-      "age_hours": "10.35",
-      "freshness_status": "fresh",
-      "editorial_score": "154",
+      "age_hours": "17.22",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "124",
       "urgency": ""
     },
     {
-      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "snapshot": "Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "snapshot": "The Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Congress Just Took, Chip War Against, China Into Its Own, Hands",
-        "AI desk signal: chip, nvidia, enterprise",
+        "Key people or organizations: Saw, Wacky Huawei AI Machine, Taking, Nvidia",
+        "Specific figures mentioned: 950",
+        "AI desk signal: model, chip, nvidia, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Congress Just Took the AI Chip War Against China Into Its Own Hands",
-        "Source context: Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle..."
+        "Story focus: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
       ],
       "why_it_matters": [
         "AI competition is increasingly being decided by infrastructure, not just product announcements.",
@@ -96,17 +96,17 @@
         "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Congress Just Took.",
+        "Watch for follow-up statements, product details or customer evidence from Saw.",
         "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 21:52:38 +0000",
-      "age_hours": "7.47",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
+      "published": "Mon, 21 Dec 2026 10:45:00 +0000",
+      "age_hours": "25.47",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
       "urgency": ""
     },
     {
@@ -134,39 +134,39 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "age_hours": "7.75",
-      "freshness_status": "fresh",
-      "editorial_score": "186",
+      "age_hours": "14.63",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "156",
       "urgency": "WATCH"
     },
     {
-      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "snapshot": "Pricing will remain the same for both models. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "snapshot": "OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale...",
       "key_data": [
-        "Key people or organizations: Anthropic, Sonnet, Opus, Pricing",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model, enterprise",
+        "Key people or organizations: OpenAI",
+        "AI desk signal: agent, chip",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+        "Story focus: OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+        "Source context: OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "age_hours": "9.85",
-      "freshness_status": "fresh",
-      "editorial_score": "146",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "age_hours": "19.52",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "142",
       "urgency": ""
     }
   ],
@@ -196,9 +196,9 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "age_hours": "7.75",
-      "freshness_status": "fresh",
-      "editorial_score": "186",
+      "age_hours": "14.63",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "156",
       "urgency": "WATCH"
     },
     {
@@ -226,21 +226,21 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-21T14:00:00-05:00",
-      "age_hours": "10.35",
-      "freshness_status": "fresh",
-      "editorial_score": "154",
+      "age_hours": "17.22",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "124",
       "urgency": ""
     },
     {
-      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "snapshot": "Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "snapshot": "The Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
       "key_data": [
-        "Key people or organizations: Congress Just Took, Chip War Against, China Into Its Own, Hands",
-        "AI desk signal: chip, nvidia, enterprise",
+        "Key people or organizations: Saw, Wacky Huawei AI Machine, Taking, Nvidia",
+        "Specific figures mentioned: 950",
+        "AI desk signal: model, chip, nvidia, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Congress Just Took the AI Chip War Against China Into Its Own Hands",
-        "Source context: Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle..."
+        "Story focus: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
       ],
       "why_it_matters": [
         "AI competition is increasingly being decided by infrastructure, not just product announcements.",
@@ -248,17 +248,47 @@
         "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Congress Just Took.",
+        "Watch for follow-up statements, product details or customer evidence from Saw.",
         "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 21:52:38 +0000",
-      "age_hours": "7.47",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
+      "published": "Mon, 21 Dec 2026 10:45:00 +0000",
+      "age_hours": "25.47",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
+      "urgency": ""
+    },
+    {
+      "headline": "OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "snapshot": "OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale...",
+      "key_data": [
+        "Key people or organizations: OpenAI",
+        "AI desk signal: agent, chip",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+        "Source context: OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "age_hours": "19.52",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "142",
       "urgency": ""
     },
     {
@@ -286,21 +316,28 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "age_hours": "11.26",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
+      "age_hours": "18.13",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "130",
       "urgency": "WATCH"
-    },
+    }
+  ],
+  "key_storylines": [
+    "Meta Muses can now talk to each other",
+    "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
+  ],
+  "sections": [
     {
-      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "snapshot": "Pricing will remain the same for both models. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "headline": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "snapshot": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background... The competitive question is whether this changes the model race, enterprise integrations or...",
       "key_data": [
-        "Key people or organizations: Anthropic, Sonnet, Opus, Pricing",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model, enterprise",
+        "Key people or organizations: Meta Muses, Meta, Muse, Muse Network",
+        "AI desk signal: model, agent, enterprise",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+        "Story focus: Meta Muses can now talk to each other",
+        "Source context: Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your..."
       ],
       "why_it_matters": [
         "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
@@ -308,26 +345,19 @@
         "Editors should separate meaningful product movement from promotional AI noise."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
+        "Watch for follow-up statements, product details or customer evidence from Meta Muses.",
         "Track whether competitors answer with pricing, product or integration changes.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "age_hours": "9.85",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-22T05:41:22-05:00",
+      "age_hours": "1.53",
       "freshness_status": "fresh",
-      "editorial_score": "146",
+      "editorial_score": "112",
       "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "Anthropic debuts new models with controversial restrictions on AI research",
-    "Congress Just Took the AI Chip War Against China Into Its Own Hands"
-  ],
-  "sections": [
+    },
     {
       "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
@@ -353,10 +383,40 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "age_hours": "7.75",
-      "freshness_status": "fresh",
-      "editorial_score": "186",
+      "age_hours": "14.63",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "156",
       "urgency": "WATCH"
+    },
+    {
+      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "snapshot": "The Atlas 950 is China's best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Saw, Wacky Huawei AI Machine, Taking, Nvidia",
+        "Specific figures mentioned: 950",
+        "AI desk signal: model, chip, nvidia, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Saw.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Mon, 21 Dec 2026 10:45:00 +0000",
+      "age_hours": "25.47",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "72",
+      "urgency": ""
     },
     {
       "headline": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -383,21 +443,21 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-21T14:00:00-05:00",
-      "age_hours": "10.35",
-      "freshness_status": "fresh",
-      "editorial_score": "154",
+      "age_hours": "17.22",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "124",
       "urgency": ""
     },
     {
-      "headline": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "snapshot": "Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "headline": "OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "snapshot": "OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous. The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale...",
       "key_data": [
-        "Key people or organizations: Congress Just Took, Chip War Against, China Into Its Own, Hands",
-        "AI desk signal: chip, nvidia, enterprise",
+        "Key people or organizations: OpenAI",
+        "AI desk signal: agent, chip",
         "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Congress Just Took the AI Chip War Against China Into Its Own Hands",
-        "Source context: Nvidia CEO Jensen Huang's affairs galvanized Congress to pass sweeping measures designed to slow China's development of advanced AI. The larger angle..."
+        "Story focus: OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+        "Source context: OpenAI's experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the..."
       ],
       "why_it_matters": [
         "AI competition is increasingly being decided by infrastructure, not just product announcements.",
@@ -405,17 +465,17 @@
         "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Congress Just Took.",
+        "Watch for follow-up statements, product details or customer evidence from OpenAI.",
         "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
       "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 21 Dec 2026 21:52:38 +0000",
-      "age_hours": "7.47",
-      "freshness_status": "fresh",
-      "editorial_score": "96",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Mon, 21 Dec 2026 16:42:11 +0000",
+      "age_hours": "19.52",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "142",
       "urgency": ""
     },
     {
@@ -443,157 +503,10 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "age_hours": "11.26",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
+      "age_hours": "18.13",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "130",
       "urgency": "WATCH"
-    },
-    {
-      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "snapshot": "Pricing will remain the same for both models. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Anthropic, Sonnet, Opus, Pricing",
-        "Specific figures mentioned: 3",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Anthropic.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Mon, 21 Dec 2026 19:30:00 +0000",
-      "age_hours": "9.85",
-      "freshness_status": "fresh",
-      "editorial_score": "146",
-      "urgency": ""
-    },
-    {
-      "headline": "Nvidia scandal propels Congress to crack down on chip exports",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "snapshot": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act,... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
-      "key_data": [
-        "Key people or organizations: Nvidia, Congress, President Donald Trump, House",
-        "Specific figures mentioned: 331, 0",
-        "AI desk signal: chip, nvidia",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Nvidia scandal propels Congress to crack down on chip exports"
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Nvidia.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-21T18:05:26-05:00",
-      "age_hours": "6.26",
-      "freshness_status": "fresh",
-      "editorial_score": "118",
-      "urgency": ""
-    },
-    {
-      "headline": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "snapshot": "A clever workaround strips AI summaries while preserving useful search tools. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: EFF, Google, Bing, Just",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: EFF's new browser extension strips Google and Bing down to Just the Links",
-        "Source context: A clever workaround strips AI summaries while preserving useful search tools. The competitive question is whether this changes the model race,..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from EFF.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Mon, 21 Dec 2026 22:11:56 +0000",
-      "age_hours": "7.15",
-      "freshness_status": "fresh",
-      "editorial_score": "84",
-      "urgency": ""
-    },
-    {
-      "headline": "Robots build solar farms as US solar power growth faces labor shortage",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "snapshot": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "key_data": [
-        "Key people or organizations: Robots, US, One",
-        "Specific figures mentioned: 600",
-        "Story focus: Robots build solar farms as US solar power growth faces labor shortage",
-        "Source context: One robot can install 600 solar panels per day in tandem with a human coworker."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Robots.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Mon, 21 Dec 2026 20:29:59 +0000",
-      "age_hours": "8.85",
-      "freshness_status": "fresh",
-      "editorial_score": "64",
-      "urgency": ""
-    },
-    {
-      "headline": "When AI can outthink us, what still makes humans special?",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "snapshot": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "key_data": [
-        "Key people or organizations: Catholic, Silicon Valley",
-        "Story focus: When AI can outthink us, what still makes humans special?",
-        "Source context: A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
-      ],
-      "why_it_matters": [
-        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
-        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
-        "Editors should separate real market movement from promotional noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Catholic.",
-        "Track whether competitors, regulators or enterprise customers respond.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
-      "source_feed": "https://arstechnica.com/feed/",
-      "source_name": "arstechnica.com",
-      "published": "Mon, 21 Dec 2026 21:08:03 +0000",
-      "age_hours": "8.21",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
     }
   ],
   "editorial_brain": {
