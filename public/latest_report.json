@@ -3,8 +3,8 @@
   "vertical": "AI",
   "headline": "2026 was the year AI pace-quitting became a thing",
   "snapshot": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public...",
-  "updated_at": "2026-12-25 09:00:28 PM ET",
-  "generated_at": "2026-12-25 09:00:28 PM ET",
+  "updated_at": "2026-12-26 02:53:55 AM ET",
+  "generated_at": "2026-12-26 02:53:55 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
@@ -12,11 +12,11 @@
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 59,
     "live_fresh_items": 1,
-    "editor_fresh_items": 9,
-    "public_fallback_items": 40,
+    "editor_fresh_items": 4,
+    "public_fallback_items": 39,
     "stale_or_blocked_items": 58,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-25 09:00:28 PM ET"
+    "last_checked": "2026-12-26 02:53:55 AM ET"
   },
   "live_newsroom": [
     {
@@ -44,39 +44,40 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "age_hours": "27.46",
+      "age_hours": "33.35",
       "freshness_status": "editor_fresh",
       "editorial_score": "98",
       "urgency": ""
     },
     {
-      "headline": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "snapshot": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS,... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "snapshot": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
       "key_data": [
-        "Key people or organizations: Rabbit",
-        "AI desk signal: model, agent, enterprise",
-        "Story focus: Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
-        "Source context: Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly..."
+        "Key people or organizations: Jensen Huang, It, Nvidia, But Huang",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Jensen Huang and the dark side of the founder myth",
+        "Source context: It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Rabbit.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-24T13:00:00-05:00",
-      "age_hours": "32.01",
+      "published": "2026-12-25T07:00:00-05:00",
+      "age_hours": "19.90",
       "freshness_status": "editor_fresh",
-      "editorial_score": "52",
-      "urgency": "WATCH"
+      "editorial_score": "24",
+      "urgency": ""
     },
     {
       "headline": "My smoke alarm expired like a carton of milk—your holiday gadgets don't have to",
@@ -101,7 +102,7 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 25 Dec 2026 11:00:28 +0000",
-      "age_hours": "15.00",
+      "age_hours": "20.89",
       "freshness_status": "editor_fresh",
       "editorial_score": "24",
       "urgency": ""
@@ -131,38 +132,9 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "age_hours": "2.58",
+      "age_hours": "8.47",
       "freshness_status": "fresh",
       "editorial_score": "90",
-      "urgency": ""
-    },
-    {
-      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "snapshot": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Popular, Things, ChatGPT, Claude",
-        "AI desk signal: model, enterprise",
-        "Story focus: Popular to-do app Things now works with ChatGPT and Claude",
-        "Source context: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. The competitive question is..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Popular.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "age_hours": "35.01",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "62",
       "urgency": ""
     }
   ],
@@ -192,39 +164,40 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "age_hours": "27.46",
+      "age_hours": "33.35",
       "freshness_status": "editor_fresh",
       "editorial_score": "98",
       "urgency": ""
     },
     {
-      "headline": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "snapshot": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS,... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "snapshot": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
       "key_data": [
-        "Key people or organizations: Rabbit",
-        "AI desk signal: model, agent, enterprise",
-        "Story focus: Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
-        "Source context: Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly..."
+        "Key people or organizations: Jensen Huang, It, Nvidia, But Huang",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Jensen Huang and the dark side of the founder myth",
+        "Source context: It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Rabbit.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-24T13:00:00-05:00",
-      "age_hours": "32.01",
+      "published": "2026-12-25T07:00:00-05:00",
+      "age_hours": "19.90",
       "freshness_status": "editor_fresh",
-      "editorial_score": "52",
-      "urgency": "WATCH"
+      "editorial_score": "24",
+      "urgency": ""
     },
     {
       "headline": "My smoke alarm expired like a carton of milk—your holiday gadgets don't have to",
@@ -249,7 +222,7 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 25 Dec 2026 11:00:28 +0000",
-      "age_hours": "15.00",
+      "age_hours": "20.89",
       "freshness_status": "editor_fresh",
       "editorial_score": "24",
       "urgency": ""
@@ -279,44 +252,15 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "age_hours": "2.58",
+      "age_hours": "8.47",
       "freshness_status": "fresh",
       "editorial_score": "90",
-      "urgency": ""
-    },
-    {
-      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "snapshot": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Popular, Things, ChatGPT, Claude",
-        "AI desk signal: model, enterprise",
-        "Story focus: Popular to-do app Things now works with ChatGPT and Claude",
-        "Source context: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. The competitive question is..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Popular.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "age_hours": "35.01",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "62",
       "urgency": ""
     }
   ],
   "key_storylines": [
     "2026 was the year AI pace-quitting became a thing",
-    "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+    "Jensen Huang and the dark side of the founder myth",
     "My smoke alarm expired like a carton of milk—your holiday gadgets don't have to"
   ],
   "sections": [
@@ -345,39 +289,40 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "age_hours": "2.58",
+      "age_hours": "8.47",
       "freshness_status": "fresh",
       "editorial_score": "90",
       "urgency": ""
     },
     {
-      "headline": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "snapshot": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS,... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "snapshot": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
       "key_data": [
-        "Key people or organizations: Rabbit",
-        "AI desk signal: model, agent, enterprise",
-        "Story focus: Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
-        "Source context: Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly..."
+        "Key people or organizations: Jensen Huang, It, Nvidia, But Huang",
+        "AI desk signal: chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Jensen Huang and the dark side of the founder myth",
+        "Source context: It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised..."
       ],
       "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
       ],
       "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Rabbit.",
-        "Track whether competitors answer with pricing, product or integration changes.",
+        "Watch for follow-up statements, product details or customer evidence from Jensen Huang.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
         "Look for measurable adoption signals rather than promotional claims."
       ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-24T13:00:00-05:00",
-      "age_hours": "32.01",
+      "published": "2026-12-25T07:00:00-05:00",
+      "age_hours": "19.90",
       "freshness_status": "editor_fresh",
-      "editorial_score": "52",
-      "urgency": "WATCH"
+      "editorial_score": "24",
+      "urgency": ""
     },
     {
       "headline": "My smoke alarm expired like a carton of milk—your holiday gadgets don't have to",
@@ -402,7 +347,7 @@
       "source_feed": "https://arstechnica.com/feed/",
       "source_name": "arstechnica.com",
       "published": "Fri, 25 Dec 2026 11:00:28 +0000",
-      "age_hours": "15.00",
+      "age_hours": "20.89",
       "freshness_status": "editor_fresh",
       "editorial_score": "24",
       "urgency": ""
@@ -432,68 +377,9 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "age_hours": "27.46",
+      "age_hours": "33.35",
       "freshness_status": "editor_fresh",
       "editorial_score": "98",
-      "urgency": ""
-    },
-    {
-      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "snapshot": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
-      "key_data": [
-        "Key people or organizations: Popular, Things, ChatGPT, Claude",
-        "AI desk signal: model, enterprise",
-        "Story focus: Popular to-do app Things now works with ChatGPT and Claude",
-        "Source context: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things. The competitive question is..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Popular.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "age_hours": "35.01",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "62",
-      "urgency": ""
-    },
-    {
-      "headline": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "snapshot": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
-      "key_data": [
-        "Key people or organizations: Jensen Huang, It, Nvidia, But Huang",
-        "AI desk signal: chip, nvidia",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Jensen Huang and the dark side of the founder myth",
-        "Source context: It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised..."
-      ],
-      "why_it_matters": [
-        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
-        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
-        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Jensen Huang.",
-        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-25T07:00:00-05:00",
-      "age_hours": "14.01",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "24",
       "urgency": ""
     }
   ],
