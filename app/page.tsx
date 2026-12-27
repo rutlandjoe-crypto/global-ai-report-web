@@ -8,7 +8,7 @@ import { huangColumn } from "@/app/lib/huang-column";
 import EditorialStandard from "@/components/EditorialStandard";
 import StructuredIntelligenceBox from "@/components/StructuredIntelligenceBox";
 import SocialIconLinks from "@/app/SocialIconLinks";
-import { readerNotes, getEditorialItems, SITE_URL, toEditorialItem } from "@/app/lib/editorial-archive";
+import { readerSummary, readerNotes, getEditorialItems, SITE_URL, toEditorialItem } from "@/app/lib/editorial-archive";
 import { formatUpdatedAt } from "@/lib/formatUpdatedAt";
 import {
   buildInfrastructureFinanceWatch,
@@ -430,11 +430,11 @@ function NewsroomBriefing({ items }: { items: string[] }) {
 function StoryCard({ story, index }: { story: AnyObj; index: number }) {
   const title = storyTitle(story, index);
   const url = storyUrl(story);
-  const summary = storySummary(story);
+  const summary = readerSummary(storySummary(story));
   const editorialItem = toEditorialItem(story);
   const editorialUrl = editorialItem ? `/editorial/${editorialItem.slug}` : "";
 
-  const keyData = asList(story.key_data || story.keyData || story.data || story.metrics);
+  const keyData = readerNotes(asList(story.key_data || story.keyData || story.data || story.metrics));
   const why = readerNotes(asList(story.why_it_matters || story.whyItMatters || story.why));
   const watch = readerNotes(asList(story.what_to_watch || story.whatToWatch || story.watch));
   const angles = readerNotes(asList(story.story_angles || story.storyAngles || story.angles));
@@ -666,7 +666,7 @@ export default async function Page() {
             </h1>
 
             <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-700">
-              {snapshot}
+              {readerSummary(snapshot)}
             </p>
 
             <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold">
