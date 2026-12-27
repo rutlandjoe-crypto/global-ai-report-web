@@ -697,6 +697,51 @@ def breaking_score(story: dict[str, str]) -> int:
     return score
 
 
+# Evidence must come from the article, never the feed name or URL.
+AI_EVIDENCE = re.compile(
+    r"\b(?:ai|artificial intelligence|machine learning|deep learning|generative ai|"
+    r"openai|anthropic|chatgpt|chatbots?|gpt(?:-\d+)?|llms?|large language models?|"
+    r"deepmind|deepseek|hugging face|neural networks?|foundation models?|"
+    r"language models?|agentic|copilot|gemini|claude|gro[kq]|xai|"
+    r"nvidia|deepfakes?|robotics|humanoid robots?|image generators?)\b", re.I
+)
+
+
+def ai_term(text: str, term: str) -> bool:
+    return bool(re.search(r"(?<!\w)" + re.escape(term) + r"(?!\w)", text, re.I))
+
+
+def ai_brief(headline: str, summary: str) -> dict[str, Any]:
+    """Use the supplied excerpt and only add matched, bounded editorial context."""
+    excerpt = clean_text(summary)
+    if len(excerpt) > 400:
+        sentences = re.split(r"(?<=[.!?])\s+", excerpt)
+        excerpt = sentences[0] if len(sentences[0]) <= 400 else smart_trim(excerpt, 400)
+    text = (headline + " " + excerpt).lower()
+    why, watch = [], []
+    if re.search(r"\b(?:chatbots?|chatgpt)\b", text) and "medical advice" in text and re.search(
+        r"push back|user resistance|challenged", text
+    ):
+        why = ["A test that scores only the first answer can miss a change in advice after a user objects."]
+        watch = ["How often did the advice change when users pushed back without providing new information?"]
+    elif re.search(r"\b(?:publishers?|newsrooms?)\b", text) and re.search(
+        r"\b(?:clicks?|referrals?|traffic)\b", text
+    ) and re.search(r"\b(?:answers?|summaries|overviews?)\b", text):
+        why = ["A citation in an AI answer can give a publisher visibility without sending a reader to the story."]
+        watch = ["How do referral rates compare for the same queries with and without an AI answer?"]
+    elif re.search(r"\bdata cent(?:er|re)s?\b", text) and re.search(
+        r"\b(?:megawatts?|gigawatts?|mw|gw)\b", text
+    ):
+        why = ["A power rating describes capacity. It does not establish how much computing power is online."]
+        watch = ["How much of the stated capacity is connected to the grid and operating today?"]
+    elif re.search(r"\b(?:models?|llms?)\b", text) and "benchmark" in text and re.search(
+        r"\b(?:beats?|outperforms?|scores?|accuracy)\b", text
+    ):
+        watch = ["Were the models tested on the same tasks with the same tools and computing budget?"]
+    return {"snapshot": excerpt, "key_data": [], "why_it_matters": why,
+            "what_to_watch": watch, "editor_note": ""}
+
+
 def is_bad_public_story(story: dict[str, str], site_slug: str) -> bool:
     headline = clean_text(story.get("headline", "")).lower()
     snapshot = clean_text(story.get("snapshot", "")).lower()
@@ -728,9 +773,9 @@ def is_bad_public_story(story: dict[str, str], site_slug: str) -> bool:
             return True
 
     if site_slug == "ai":
-        if contains_any(combined, AI_BLOCK_TERMS):
+        if any(ai_term(combined, term) for term in AI_BLOCK_TERMS):
             return True
-        if not contains_any(combined, AI_PRIORITY_TERMS):
+        if not AI_EVIDENCE.search(combined) or not snapshot or snapshot == headline:
             return True
 
     if site_slug == "entertainment":
@@ -779,14 +824,14 @@ def score_story(story: dict[str, str], site_slug: str) -> int:
 
     elif site_slug == "ai":
         for term in AI_PRIORITY_TERMS:
-            if term in combined:
+            if ai_term(combined, term):
                 score += 8
         for term in AI_STRONG_NEWS_TERMS:
-            if term in combined:
+            if ai_term(combined, term):
                 score += 10
-        if any(term in headline for term in AI_HIGH_AUTHORITY_TERMS):
+        if any(ai_term(headline, term) for term in AI_HIGH_AUTHORITY_TERMS):
             score += 22
-        if any(term in headline for term in ["launch", "release", "released", "unveils", "announces", "lawsuit", "funding", "chip", "model"]):
+        if any(ai_term(headline, term) for term in ["launch", "release", "released", "unveils", "announces", "lawsuit", "funding", "chip", "model"]):
             score += 16
 
     elif site_slug == "entertainment":
@@ -1601,6 +1646,20 @@ def enrich_story(story: dict[str, str], site_slug: str, signal_mode: bool = Fals
     raw_headline = strip_public_labels(story.get("headline", ""))
     headline = make_signal_headline(story, site_slug) if signal_mode else raw_headline
     headline = smart_trim(strip_public_labels(headline), 150)
+    if site_slug == "ai":
+        return {
+            "headline": clean_text(headline),
+            "url": clean_text(story.get("url", "#")),
+            **ai_brief(headline, story.get("snapshot", "")),
+            "source_feed": clean_text(story.get("source_feed", "")),
+            "source_name": clean_text(story.get("source_name", "")) or source_name_from_url(story.get("source_feed", "")),
+            "published": clean_text(story.get("published", "")),
+            "age_hours": clean_text(story.get("age_hours", "")),
+            "freshness_status": clean_text(story.get("freshness_status", "")),
+            "editorial_score": clean_text(story.get("editorial_score", "0")),
+            "urgency": clean_text(urgency_label(story)),
+        }
+
     snapshot = clean_snapshot_for_public(site_slug, headline, story.get("snapshot", "") or raw_headline or headline)
     key_data = [clean_text(item) for item in make_key_data(site_slug, headline, snapshot)]
 
