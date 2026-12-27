@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getEditorialItems, SITE_URL } from "../lib/editorial-archive";
+import { publicationTime, getEditorialItems, SITE_URL } from "../lib/editorial-archive";
 
 export const dynamic = "force-dynamic";
 
@@ -14,15 +14,16 @@ export default async function ArchivePage() {
   const items = await getEditorialItems();
 
   return (
-    <main>
-      <h1>Global AI Report Editorial Archive</h1>
+    <main className="mx-auto max-w-4xl px-5 py-10">
+      <Link href="/" className="text-blue-700">Back to Global AI Report</Link>
+      <h1 className="my-6 text-3xl font-bold">Global AI Report Editorial Archive</h1>
       <ul>
         {items.map((item) => (
-          <li key={item.slug}>
-            <Link href={`/editorial/${item.slug}`}>{item.headline}</Link>
+          <li className="border-b border-slate-200 py-4" key={item.slug}>
+            <Link className="font-semibold hover:underline" href={`/editorial/${item.slug}`}>{item.headline}</Link>
             <br />
-            <time dateTime={new Date(item.published).toISOString()}>
-              {item.published}
+            <time className="text-sm text-slate-600" dateTime={new Date(item.published).toISOString()}>
+              {publicationTime(item.published)}
             </time>
           </li>
         ))}
