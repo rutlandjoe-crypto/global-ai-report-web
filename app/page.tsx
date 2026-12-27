@@ -8,7 +8,7 @@ import { huangColumn } from "@/app/lib/huang-column";
 import EditorialStandard from "@/components/EditorialStandard";
 import StructuredIntelligenceBox from "@/components/StructuredIntelligenceBox";
 import SocialIconLinks from "@/app/SocialIconLinks";
-import { getEditorialItems, SITE_URL, toEditorialItem } from "@/app/lib/editorial-archive";
+import { readerSummary, readerNotes, getEditorialItems, SITE_URL, toEditorialItem } from "@/app/lib/editorial-archive";
 import { formatUpdatedAt } from "@/lib/formatUpdatedAt";
 import {
   buildInfrastructureFinanceWatch,
@@ -430,14 +430,14 @@ function NewsroomBriefing({ items }: { items: string[] }) {
 function StoryCard({ story, index }: { story: AnyObj; index: number }) {
   const title = storyTitle(story, index);
   const url = storyUrl(story);
-  const summary = storySummary(story);
+  const summary = readerSummary(storySummary(story));
   const editorialItem = toEditorialItem(story);
   const editorialUrl = editorialItem ? `/editorial/${editorialItem.slug}` : "";
 
-  const keyData = asList(story.key_data || story.keyData || story.data || story.metrics);
-  const why = asList(story.why_it_matters || story.whyItMatters || story.why);
-  const watch = asList(story.what_to_watch || story.whatToWatch || story.watch);
-  const angles = asList(story.story_angles || story.storyAngles || story.angles);
+  const keyData = readerNotes(asList(story.key_data || story.keyData || story.data || story.metrics));
+  const why = readerNotes(asList(story.why_it_matters || story.whyItMatters || story.why));
+  const watch = readerNotes(asList(story.what_to_watch || story.whatToWatch || story.watch));
+  const angles = readerNotes(asList(story.story_angles || story.storyAngles || story.angles));
 
   return (
     <article className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
@@ -471,25 +471,25 @@ function StoryCard({ story, index }: { story: AnyObj; index: number }) {
       ) : null}
 
       <div className="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-4">
-        <div className="rounded-xl bg-slate-50 p-3">
+        {keyData.length > 0 && (<div className="rounded-xl bg-slate-50 p-3">
           <p className="mb-2 text-xs font-black uppercase text-slate-600">Key Data</p>
-          <LineList items={keyData.length ? keyData : ["The clearest available signal will appear here as the story develops."]} />
-        </div>
+          <LineList items={keyData} />
+        </div>)}
 
-        <div className="rounded-xl bg-slate-50 p-3">
+        {why.length > 0 && (<div className="rounded-xl bg-slate-50 p-3">
           <p className="mb-2 text-xs font-black uppercase text-slate-600">Why It Matters</p>
-          <LineList items={why.length ? why : ["This affects AI coverage priorities, enterprise adoption, policy direction or market strategy."]} />
-        </div>
+          <LineList items={why} />
+        </div>)}
 
-        <div className="rounded-xl bg-slate-50 p-3">
+        {watch.length > 0 && (<div className="rounded-xl bg-slate-50 p-3">
           <p className="mb-2 text-xs font-black uppercase text-slate-600">What To Watch</p>
-          <LineList items={watch.length ? watch : ["Monitor the next company, model, policy, infrastructure or market response."]} />
-        </div>
+          <LineList items={watch} />
+        </div>)}
 
-        <div className="rounded-xl bg-slate-50 p-3">
+        {angles.length > 0 && (<div className="rounded-xl bg-slate-50 p-3">
           <p className="mb-2 text-xs font-black uppercase text-slate-600">Story Angles</p>
-          <LineList items={angles.length ? angles : ["The strongest AI stories usually connect a company move, technical shift, policy response or business consequence."]} />
-        </div>
+          <LineList items={angles} />
+        </div>)}
       </div>
     </article>
   );
@@ -666,7 +666,7 @@ export default async function Page() {
             </h1>
 
             <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-700">
-              {snapshot}
+              {readerSummary(snapshot)}
             </p>
 
             <div className="mt-5 flex flex-wrap gap-3 text-sm font-bold">

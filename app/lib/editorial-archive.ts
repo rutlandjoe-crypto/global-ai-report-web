@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { list } from "@vercel/blob";
 import report from "../../public/latest_report.json";
 import archivedReportItems from "../../public/editorial-archive.json";
@@ -97,25 +98,77 @@ export const archivedEditorialItems: EditorialItem[] = (
   .map(toEditorialItem)
   .filter((item): item is EditorialItem => item !== null);
 
-export async function getStoredEditorialItems(): Promise<EditorialItem[]> {
-  try {
-    const { blobs } = await list({ prefix: "editorial/", limit: 1000 });
-    const items = await Promise.all(
-      blobs
-        .filter((blob) => blob.pathname.endsWith(".json"))
-        .map(async (blob) => {
-          const response = await fetch(blob.url, { next: { revalidate: 300 } });
-          return response.ok ? ((await response.json()) as EditorialItem) : null;
-        }),
-    );
 
-    return items.filter((item): item is EditorialItem => item !== null);
-  } catch {
-    return [];
+const repeats = new Map<string, Set<string>>();
+for (const row of archivedEditorialItems) {
+  for (const line of [...row.whyItMatters, ...row.storyAngles, ...row.whatToWatch]) {
+    const group = repeats.get(line) ?? new Set<string>();
+    group.add(row.slug);
+    repeats.set(line, group);
   }
 }
 
-export async function getEditorialItems(): Promise<EditorialItem[]> {
+export function readerSummary(value: string) {
+  const text = value.trim();
+  const match = /\s+(?:The story matters because AI is moving deeper into legal and regulatory territory|The competitive question is whether this changes the model race|The larger angle is AI infrastructure: compute capacity|The business angle is capital allocation: inv)[^.!?]*(?:\.{1,3}|…)?$/i.exec(text);
+  return match ? text.slice(0, match.index).trim() : text;
+}
+
+export function publicationTime(value: string) {
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric",
+    hour: "numeric", minute: "2-digit", timeZoneName: "short",
+  }).format(new Date(value));
+}
+
+export function readerNotes(lines: string[]) {
+  const generated = /^(?:Key people or organizations:|Story focus:|Source context:|AI desk signal:|Market context: major AI platform|Watch for follow-up statements, product details or customer evidence from |Editors (?:should|need|must) )/i;
+  return lines.map(line => line.trim()).filter(line =>
+    line && !generated.test(line) && (repeats.get(line)?.size ?? 0) < 10
+  );
+}
+
+export async function getStoredEditorialItems(): Promise<EditorialItem[]> {
+  const items: EditorialItem[] = [];
+  const cursors = new Set<string>();
+  let cursor: string | undefined;
+  do {
+    let page;
+    try {
+      page = await list({ prefix: "editorial/", cursor, limit: 250 });
+    } catch {
+      console.error("Editorial listing unavailable. Using available records", items.length);
+      break;
+    }
+    const files = page.blobs.filter(b => b.pathname.endsWith(".json"));
+    let failed = 0;
+    for (let i = 0; i < files.length; i += 16) {
+      const batch = await Promise.allSettled(files.slice(i, i + 16).map(async b => {
+        const res = await fetch(b.url, { next: { revalidate: 300 } });
+        if (!res.ok) throw new Error("Article unavailable");
+        const row = await res.json() as EditorialItem;
+        if (!row?.slug || !row.headline || !row.context ||
+            !Number.isFinite(Date.parse(row.published))) throw new Error("Invalid article");
+        return row;
+      }));
+      for (const result of batch) {
+        if (result.status === "fulfilled") items.push(result.value);
+        else failed++;
+      }
+    }
+    if (failed) console.warn("Editorial records unavailable", failed);
+    if (!page.hasMore) break;
+    cursor = page.cursor;
+    if (!cursor || cursors.has(cursor)) {
+      console.error("Invalid editorial cursor");
+      break;
+    }
+    cursors.add(cursor);
+  } while (cursor);
+  return items;
+}
+
+export const getEditorialItems = cache(async function getEditorialItems(): Promise<EditorialItem[]> {
   const stored = await getStoredEditorialItems();
   const unique = new Map<string, EditorialItem>();
 
@@ -137,7 +190,14 @@ export async function getEditorialItems(): Promise<EditorialItem[]> {
     });
   });
 
-  return [...unique.values()].sort(
+  return [...unique.values()].map(row => ({
+    ...row,
+    context: readerSummary(row.context),
+    keyData: readerNotes(row.keyData),
+    whyItMatters: readerNotes(row.whyItMatters),
+    whatToWatch: readerNotes(row.whatToWatch),
+    storyAngles: readerNotes(row.storyAngles),
+  })).sort(
     (a, b) => new Date(b.published).getTime() - new Date(a.published).getTime(),
   );
-}
+});

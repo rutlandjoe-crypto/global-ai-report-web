@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
+  publicationTime,
   getEditorialItems,
   seededEditorialItems,
   SITE_URL,
@@ -53,7 +54,7 @@ export default async function EditorialPage({ params }: Props) {
           className="mt-4 block text-sm font-medium text-slate-600"
           dateTime={new Date(item.published).toISOString()}
         >
-          {item.published}
+          {publicationTime(item.published)}
         </time>
 
         <p className="mt-6 text-lg leading-8 text-slate-700">{item.context}</p>
