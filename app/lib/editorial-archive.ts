@@ -108,9 +108,24 @@ for (const row of archivedEditorialItems) {
   }
 }
 
+export function readerSummary(value: string) {
+  const text = value.trim();
+  const match = /\s+(?:The story matters because AI is moving deeper into legal and regulatory territory|The competitive question is whether this changes the model race|The larger angle is AI infrastructure: compute capacity|The business angle is capital allocation: inv)[^.!?]*(?:\.{1,3}|…)?$/i.exec(text);
+  return match ? text.slice(0, match.index).trim() : text;
+}
+
+export function publicationTime(value: string) {
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric",
+    hour: "numeric", minute: "2-digit", timeZoneName: "short",
+  }).format(new Date(value));
+}
+
 export function readerNotes(lines: string[]) {
-  return lines.filter(line => (repeats.get(line)?.size ?? 0) < 10 &&
-    !/^Editors (should|need|must) /i.test(line));
+  const generated = /^(?:Key people or organizations:|Story focus:|Source context:|AI desk signal:|Market context: major AI platform|Watch for follow-up statements, product details or customer evidence from |Editors (?:should|need|must) )/i;
+  return lines.map(line => line.trim()).filter(line =>
+    line && !generated.test(line) && (repeats.get(line)?.size ?? 0) < 10
+  );
 }
 
 export async function getStoredEditorialItems(): Promise<EditorialItem[]> {
@@ -177,6 +192,8 @@ export const getEditorialItems = cache(async function getEditorialItems(): Promi
 
   return [...unique.values()].map(row => ({
     ...row,
+    context: readerSummary(row.context),
+    keyData: readerNotes(row.keyData),
     whyItMatters: readerNotes(row.whyItMatters),
     whatToWatch: readerNotes(row.whatToWatch),
     storyAngles: readerNotes(row.storyAngles),
