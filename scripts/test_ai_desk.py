@@ -5,12 +5,35 @@ import network_ai_engine as desk
 
 class AIDeskTests(unittest.TestCase):
     def story(self, headline, snapshot):
-        return dict(headline=headline, snapshot=snapshot, url="https://example.org/story",
+        return dict(published=desk.now_utc().isoformat(), headline=headline, snapshot=snapshot, url="https://example.org/story",
                     source_name="Example", source_feed="https://example.org/ai/feed")
 
     def reject(self, headline, summary):
         with patch.object(desk, "story_is_fresh", return_value=True):
             return desk.is_bad_public_story(self.story(headline, summary), "ai")
+
+    def test_guardian_commentary(self):
+        story = self.story("ChatGPT and the future of education", "AI tools in classrooms.")
+        story["url"] = "https://www.theguardian.com/commentisfree/example"
+        self.assertTrue(desk.is_bad_public_story(story, "ai"))
+        story["url"] = "https://www.theguardian.com/technology/example"
+        self.assertFalse(desk.is_bad_public_story(story, "ai"))
+        story["headline"] += " | Letters"
+        self.assertTrue(desk.is_bad_public_story(story, "ai"))
+
+    def test_unknown_and_future_dates(self):
+        story = self.story("ChatGPT and the future of education", "AI tools in classrooms.")
+        for value in ("", "not a date", "2999-01-01T00:00:00Z"):
+            story["published"] = value
+            self.assertTrue(desk.is_bad_public_story(story, "ai"))
+
+    def test_editorial_fallback_stays_out_of_live(self):
+        from datetime import timedelta
+        story = self.story("ChatGPT and the future of education", "AI tools in classrooms.")
+        story["published"] = (desk.now_utc() - timedelta(hours=18)).isoformat()
+        result = desk.build_spotlights([story], [story], "ai")
+        self.assertFalse(result["live_newsroom"])
+        self.assertEqual(len(result["editor_signals"]), 1)
 
     def test_repair_is_not_ai(self):
         self.assertTrue(self.reject("My smoke alarm expired", "Give the gift of repairability."))
@@ -46,3 +69,4 @@ class AIDeskTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

@@ -6,6 +6,7 @@ import json
 import re
 import time
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -67,9 +68,13 @@ SITES = {
         "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
         "feeds": [
             "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+            "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+            "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss",
             "https://techcrunch.com/category/artificial-intelligence/feed/",
             "https://venturebeat.com/category/ai/feed/",
-            "https://www.artificialintelligence-news.com/feed/",
+            # AI News returned HTML instead of RSS. Keep it out until verified.
+            "https://www.engadget.com/rss.xml",
+            "https://www.theregister.com/headlines.atom",
             "https://www.wired.com/feed/tag/ai/latest/rss",
             "https://arstechnica.com/feed/",
         ],
@@ -117,6 +122,10 @@ HEADERS = {
 
 
 SOURCE_LABELS = {
+    "theguardian.com": "The Guardian",
+    "spectrum.ieee.org": "IEEE Spectrum",
+    "engadget.com": "Engadget",
+    "theregister.com": "The Register",
     "theverge.com": "The Verge",
     "techcrunch.com": "TechCrunch",
     "venturebeat.com": "VentureBeat",
@@ -774,6 +783,14 @@ def is_bad_public_story(story: dict[str, str], site_slug: str) -> bool:
 
     if site_slug == "ai":
         if any(ai_term(combined, term) for term in AI_BLOCK_TERMS):
+            return True
+        published = parse_story_datetime(story.get("published", ""))
+        if published is None or published > now_utc():
+            return True
+        if "theguardian.com/" in story.get("url", "") and (
+            "manifesto" in headline or "/commentisfree/" in story["url"]
+            or re.search(r"\|\s*letters?\b", headline)
+        ):
             return True
         if not AI_EVIDENCE.search(combined) or not snapshot or snapshot == headline:
             return True
@@ -1762,6 +1779,11 @@ def build_spotlights(
     live_used: set[str] = set()
     editor_used: set[str] = set()
 
+    if site_slug == "ai":
+        ranked_live_stories = [
+            story for story in ranked_live_stories
+            if story_is_fresh(story, MAX_LIVE_STORY_AGE_HOURS)
+        ]
     live_candidates = urgent_stories(ranked_live_stories, site_slug)
     if not live_candidates:
         live_candidates = newest_stories(ranked_live_stories)
@@ -1904,12 +1926,22 @@ def build_report(site_name: str, config: dict[str, Any]) -> dict[str, Any]:
     for feed in config["feeds"]:
         try:
             xml_text = fetch_url(feed)
+            if re.match(r"\s*(?:<!doctype\s+html|<html\b)", xml_text, re.I):
+                print(f"[WARN] Skipping HTML response from {feed}")
+                continue
             parsed = parse_feed(xml_text, feed)
+            if not parsed:
+                print(f"[WARN] No usable RSS or Atom entries from {feed}")
             fetched_stories.extend(parsed)
             source_label = source_name_from_url(feed)
             feed_counts[source_label] = feed_counts.get(source_label, 0) + len(parsed)
             print(f"[FEED] {site_name}: {len(parsed)} stories from {feed}")
             time.sleep(0.4)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429:
+                print(f"[WARN] Rate limited by {feed}. Skipping without retry.")
+            else:
+                print(f"[WARN] HTTP {exc.code} from {feed}")
         except Exception as exc:
             print(f"[WARN] {site_name} feed failed: {feed} | {exc}")
 
@@ -2009,7 +2041,8 @@ def build_report(site_name: str, config: dict[str, Any]) -> dict[str, Any]:
         )
 
         sections = [enrich_story(story, config["slug"]) for story in diversified_leads]
-        spotlights = build_spotlights(diversified_leads, ranked_editor_stories, config["slug"])
+        live_pool = ranked_live_stories if config["slug"] == "ai" else diversified_leads
+        spotlights = build_spotlights(live_pool, ranked_editor_stories, config["slug"])
 
     if config["slug"] == "ai":
         def publisher(story):
@@ -2189,5 +2222,6 @@ def main(argv: list[str] | tuple[str, ...] = ()) -> None:
 
 if __name__ == "__main__":
     main()
+
 
 
