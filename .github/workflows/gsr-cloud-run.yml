@@ -4,7 +4,11 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/gsr-cloud-run.yml"]
+    paths:
+      - ".github/workflows/gsr-cloud-run.yml"
+      - "scripts/check_ai_agent.py"
+      - "scripts/generate_ai_report.py"
+      - "scripts/network_ai_engine.py"
   schedule:
     - cron: "11 * * * *"
 

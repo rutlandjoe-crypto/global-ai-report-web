@@ -2,6 +2,8 @@
 import re
 import sys
 from collections import Counter
+from datetime import datetime, timezone
+from network_ai_engine import parse_story_datetime, MAX_LIVE_STORY_AGE_HOURS
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -41,8 +43,20 @@ all_items = public_items + editor_signals
 if len(public_items) < 8:
     failures.append(f"Public AI output has only {len(public_items)} items; expected at least 8.")
 
-if len(live_newsroom) < 5:
-    failures.append(f"Live newsroom has only {len(live_newsroom)} items; expected at least 5.")
+# Five is a coverage target, not permission to pad the report with older news.
+# In a quiet cycle, publish fewer verified live stories rather than freeze the
+# entire newsroom. Zero qualified live stories still blocks publication.
+if not live_newsroom:
+    failures.append("Live newsroom has no qualifying fresh stories.")
+elif len(live_newsroom) < 5:
+    warnings.append(f"Live newsroom has {len(live_newsroom)} verified items; target is 5. No stale stories added.")
+
+checked_at = datetime.now(timezone.utc)
+for item in live_newsroom:
+    published = parse_story_datetime(item.get("published", "")) if isinstance(item, dict) else None
+    age_hours = (checked_at - published).total_seconds() / 3600 if published else None
+    if age_hours is None or not 0 <= age_hours <= MAX_LIVE_STORY_AGE_HOURS:
+        failures.append("Live newsroom contains a missing, future-dated or over-12-hour-old publication date.")
 
 if len(editor_signals) < 3:
     warnings.append(f"Editor signals has only {len(editor_signals)} items; expected at least 3.")
