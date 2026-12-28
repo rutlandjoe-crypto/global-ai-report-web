@@ -1,18 +1,19 @@
-name: GSR Morning Run
+name: GSR AI Hourly Update
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/gsr-cloud-run.yml"]
   schedule:
-    - cron: "0 13 * * *"
-    - cron: "0 19 * * *"
-    - cron: "0 1 * * *"
+    - cron: "11 * * * *"
 
 permissions:
   contents: write
 
 concurrency:
   group: gsr-morning-run-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   run-gsr:
@@ -21,6 +22,7 @@ jobs:
 
     env:
       PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       TWITTER_API_KEY: ${{ secrets.TWITTER_API_KEY }}
@@ -35,6 +37,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -65,7 +68,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add public/latest_report.json public/latest_report.txt public/editorial-archive.json || true
+          git add public/latest_report.json public/latest_report.txt public/editorial-archive.json latest_report.json
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
@@ -74,5 +77,7 @@ jobs:
 
           git commit -m "Update AI report"
 
-          git pull --rebase origin main
+          # Generated runner/log files may remain unstaged; never publish them.
+          git status --short
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
