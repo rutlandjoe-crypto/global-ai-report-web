@@ -1,68 +1,77 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-  "snapshot": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
-  "updated_at": "2026-12-28 07:58:04 AM ET",
-  "generated_at": "2026-12-28 07:58:04 AM ET",
+  "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "snapshot": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+  "updated_at": "2026-12-28 02:31:11 PM ET",
+  "generated_at": "2026-12-28 02:31:11 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 179,
-    "live_fresh_items": 12,
-    "editor_fresh_items": 41,
-    "public_fallback_items": 57,
-    "stale_or_blocked_items": 167,
+    "total_items_checked": 60,
+    "live_fresh_items": 11,
+    "editor_fresh_items": 16,
+    "public_fallback_items": 21,
+    "stale_or_blocked_items": 49,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-28 07:58:04 AM ET"
+    "last_checked": "2026-12-28 02:31:11 PM ET"
   },
   "live_newsroom": [
     {
-      "headline": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-      "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-      "snapshot": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Mon, 28 Dec 2026 08:24:00 +0000",
-      "age_hours": "4.57",
-      "freshness_status": "fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "snapshot": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "snapshot": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: Trump, President Donald Trump, China, CNBC",
+        "AI desk signal: chip",
+        "Story focus: Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "Source context: President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Trump.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-28T07:30:00-05:00",
-      "age_hours": "0.47",
+      "published": "2026-12-28T10:13:10-05:00",
+      "age_hours": "4.30",
       "freshness_status": "fresh",
-      "editorial_score": "54",
+      "editorial_score": "90",
       "urgency": ""
     },
     {
-      "headline": "Bakers bemoan impossible cake designs inspired by AI",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "snapshot": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients' expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
-      "source_name": "The Guardian",
-      "published": "Mon, 28 Dec 2026 12:00:19 GMT",
-      "age_hours": "0.96",
+      "headline": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "snapshot": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "key_data": [
+        "Key people or organizations: Infected",
+        "Story focus: Why zombie-ant corpses linger longer",
+        "Source context: Infected ant cadavers lasted months longer than other infected arthropod remains."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Infected.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 28 Dec 2026 17:05:07 +0000",
+      "age_hours": "2.43",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
@@ -71,30 +80,83 @@
       "headline": "Math Drama Is Officially the Sexiest Drama",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "snapshot": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "key_data": [
+        "Key people or organizations: Math Drama Is Officially, Sexiest Drama, In, Is",
+        "Specific figures mentioned: 2026",
+        "Story focus: Math Drama Is Officially the Sexiest Drama",
+        "Source context: In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Math Drama Is Officially.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Mon, 28 Dec 2026 11:00:00 +0000",
-      "age_hours": "1.97",
+      "age_hours": "8.52",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
     },
     {
-      "headline": "The Most Dangerous People on the Internet in 2026",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "snapshot": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "source_name": "wired.com",
-      "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "age_hours": "2.97",
+      "headline": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "snapshot": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "key_data": [
+        "Key people or organizations: Big, So",
+        "Story focus: Big scientific publisher down for five days due to cybersecurity incident",
+        "Source context: So far, no details on what's gone wrong, or schedule for restoring access."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Big.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 28 Dec 2026 15:13:05 +0000",
+      "age_hours": "4.30",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "snapshot": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "key_data": [
+        "Specific figures mentioned: 2026",
+        "Story focus: 2026 was the year that AI changed security forever",
+        "Source context: The good, the bad, and the hype of AI's role in today's security regimens."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from the main source or organization.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+      "age_hours": "6.51",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
@@ -104,150 +166,293 @@
     {
       "headline": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "snapshot": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "snapshot": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. The story matters because AI is moving deeper into legal and regulatory territory, where product speed, data rights, safety obligations and public accountability can affect adoption.",
+      "key_data": [
+        "Key people or organizations: Google, Gemini, It",
+        "AI desk signal: model",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+        "Source context: It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. The story matters because AI is moving..."
+      ],
+      "why_it_matters": [
+        "This shows AI moving from product hype into the legal and regulatory systems that can define its limits.",
+        "The consequences may affect data rights, safety obligations, user trust and enterprise adoption.",
+        "Editors should identify who gains leverage: companies, regulators, courts, creators, workers or customers."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Track court, regulator, creator, customer or enterprise responses.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "age_hours": "17.43",
+      "age_hours": "23.98",
       "freshness_status": "editor_fresh",
       "editorial_score": "98",
       "urgency": ""
     },
     {
-      "headline": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-      "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-      "snapshot": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Mon, 28 Dec 2026 08:24:00 +0000",
-      "age_hours": "4.57",
-      "freshness_status": "fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "snapshot": "President says he will allow 'misguided legislation' to advance but will not sign it because it is 'dangerous' for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
-      "source_name": "The Guardian",
-      "published": "Mon, 28 Dec 2026 00:39:46 GMT",
-      "age_hours": "12.30",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "58",
-      "urgency": ""
-    },
-    {
-      "headline": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "snapshot": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "snapshot": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: Trump, President Donald Trump, China, CNBC",
+        "AI desk signal: chip",
+        "Story focus: Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "Source context: President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Trump.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
-      "published": "2026-12-28T07:30:00-05:00",
-      "age_hours": "0.47",
+      "published": "2026-12-28T10:13:10-05:00",
+      "age_hours": "4.30",
       "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "Bakers bemoan impossible cake designs inspired by AI",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "snapshot": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients' expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
-      "source_name": "The Guardian",
-      "published": "Mon, 28 Dec 2026 12:00:19 GMT",
-      "age_hours": "0.96",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    }
-  ],
-  "key_storylines": [
-    "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-    "The year AI broke our faith in the written world",
-    "Bakers bemoan impossible cake designs inspired by AI"
-  ],
-  "sections": [
-    {
-      "headline": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-      "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-      "snapshot": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Mon, 28 Dec 2026 08:24:00 +0000",
-      "age_hours": "4.57",
-      "freshness_status": "fresh",
-      "editorial_score": "72",
-      "urgency": ""
-    },
-    {
-      "headline": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "snapshot": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-28T07:30:00-05:00",
-      "age_hours": "0.47",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "Bakers bemoan impossible cake designs inspired by AI",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "snapshot": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients' expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
-      "source_name": "The Guardian",
-      "published": "Mon, 28 Dec 2026 12:00:19 GMT",
-      "age_hours": "0.96",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
+      "editorial_score": "90",
       "urgency": ""
     },
     {
       "headline": "Math Drama Is Officially the Sexiest Drama",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "snapshot": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "key_data": [
+        "Key people or organizations: Math Drama Is Officially, Sexiest Drama, In, Is",
+        "Specific figures mentioned: 2026",
+        "Story focus: Math Drama Is Officially the Sexiest Drama",
+        "Source context: In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Math Drama Is Officially.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Mon, 28 Dec 2026 11:00:00 +0000",
-      "age_hours": "1.97",
+      "age_hours": "8.52",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "snapshot": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \"could end up, literally, in World War III.\" The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are increasingly determining which companies can scale products for enterprise and government customers.",
+      "key_data": [
+        "Key people or organizations: Trump, Republicans, Taiwan, President Donald Trump",
+        "AI desk signal: chip, enterprise",
+        "Story focus: Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+        "Source context: A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \"could end up,..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Trump.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "source_name": "TechCrunch",
+      "published": "Sun, 27 Dec 2026 22:15:00 +0000",
+      "age_hours": "21.27",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "58",
+      "urgency": ""
+    },
+    {
+      "headline": "I'm ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "snapshot": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is...",
+      "key_data": [
+        "Key people or organizations: Managing, But",
+        "Story focus: I'm ready to hand my inbox over to AI",
+        "Source context: I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list,..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Managing.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-28T08:00:00-05:00",
+      "age_hours": "6.52",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    }
+  ],
+  "key_storylines": [
+    "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "Math Drama Is Officially the Sexiest Drama",
+    "Why zombie-ant corpses linger longer"
+  ],
+  "sections": [
+    {
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "snapshot": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: Trump, President Donald Trump, China, CNBC",
+        "AI desk signal: chip",
+        "Story focus: Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "Source context: President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as..."
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Trump.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-28T10:13:10-05:00",
+      "age_hours": "4.30",
+      "freshness_status": "fresh",
+      "editorial_score": "90",
+      "urgency": ""
+    },
+    {
+      "headline": "Math Drama Is Officially the Sexiest Drama",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "snapshot": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "key_data": [
+        "Key people or organizations: Math Drama Is Officially, Sexiest Drama, In, Is",
+        "Specific figures mentioned: 2026",
+        "Story focus: Math Drama Is Officially the Sexiest Drama",
+        "Source context: In 2026, AI came for the mathematicians, raising the question: Is anyone safe?"
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Math Drama Is Officially.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "source_name": "wired.com",
+      "published": "Mon, 28 Dec 2026 11:00:00 +0000",
+      "age_hours": "8.52",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "snapshot": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "key_data": [
+        "Key people or organizations: Infected",
+        "Story focus: Why zombie-ant corpses linger longer",
+        "Source context: Infected ant cadavers lasted months longer than other infected arthropod remains."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Infected.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 28 Dec 2026 17:05:07 +0000",
+      "age_hours": "2.43",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "I'm ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "snapshot": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is...",
+      "key_data": [
+        "Key people or organizations: Managing, But",
+        "Story focus: I'm ready to hand my inbox over to AI",
+        "Source context: I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list,..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Managing.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-28T08:00:00-05:00",
+      "age_hours": "6.52",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "snapshot": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being...",
+      "key_data": [
+        "Key people or organizations: Publishers",
+        "Story focus: The year AI broke our faith in the written world",
+        "Source context: AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Publishers.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-28T07:30:00-05:00",
+      "age_hours": "7.02",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
@@ -256,32 +461,85 @@
       "headline": "The Most Dangerous People on the Internet in 2026",
       "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
       "snapshot": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "key_data": [
+        "Key people or organizations: Most Dangerous People, Internet, Iranian",
+        "Specific figures mentioned: 2026",
+        "Story focus: The Most Dangerous People on the Internet in 2026",
+        "Source context: From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Most Dangerous People.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
       "source_feed": "https://www.wired.com/feed/tag/ai/latest/rss",
       "source_name": "wired.com",
       "published": "Mon, 28 Dec 2026 10:00:00 +0000",
-      "age_hours": "2.97",
+      "age_hours": "9.52",
       "freshness_status": "fresh",
       "editorial_score": "54",
       "urgency": ""
     },
     {
-      "headline": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "snapshot": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-28T07:00:00-05:00",
-      "age_hours": "0.97",
+      "headline": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "snapshot": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "key_data": [
+        "Key people or organizations: Big, So",
+        "Story focus: Big scientific publisher down for five days due to cybersecurity incident",
+        "Source context: So far, no details on what's gone wrong, or schedule for restoring access."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Big.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 28 Dec 2026 15:13:05 +0000",
+      "age_hours": "4.30",
       "freshness_status": "fresh",
-      "editorial_score": "51",
+      "editorial_score": "54",
+      "urgency": ""
+    },
+    {
+      "headline": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "snapshot": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "key_data": [
+        "Specific figures mentioned: 2026",
+        "Story focus: 2026 was the year that AI changed security forever",
+        "Source context: The good, the bad, and the hype of AI's role in today's security regimens."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from the main source or organization.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://arstechnica.com/feed/",
+      "source_name": "arstechnica.com",
+      "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+      "age_hours": "6.51",
+      "freshness_status": "fresh",
+      "editorial_score": "54",
       "urgency": ""
     }
   ],
