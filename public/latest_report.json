@@ -1,22 +1,22 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "Google's Gemini AI code breach is being investigated by the FBI",
-  "snapshot": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-  "updated_at": "2026-12-30 09:00:26 PM ET",
-  "generated_at": "2026-12-30 09:00:26 PM ET",
+  "headline": "Report: SpaceX suspended employees' access to Anthropic models over AI distillation",
+  "snapshot": "SpaceX Corp. reportedly suspended its employees' access to Anthropic's artificial intelligence models after finding that they had breached its terms of service. The New York Times today cited sources as saying that the unauthorized use included distillation. That's a term for... The competitive question is whether this changes the model race, enterprise integrations or...",
+  "updated_at": "2026-12-30 09:52:45 PM ET",
+  "generated_at": "2026-12-30 09:52:45 PM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
     "total_items_checked": 108,
-    "live_fresh_items": 8,
+    "live_fresh_items": 7,
     "editor_fresh_items": 41,
     "public_fallback_items": 64,
-    "stale_or_blocked_items": 100,
+    "stale_or_blocked_items": 101,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-30 09:00:26 PM ET"
+    "last_checked": "2026-12-30 09:52:45 PM ET"
   },
   "live_newsroom": [
     {
@@ -44,9 +44,9 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-30T09:28:47-05:00",
-      "age_hours": "11.53",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
+      "age_hours": "12.40",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "130",
       "urgency": "WATCH"
     },
     {
@@ -74,7 +74,7 @@
       "source_feed": "https://siliconangle.com/category/ai/feed/",
       "source_name": "SiliconANGLE",
       "published": "Wed, 30 Dec 2026 23:37:16 +0000",
-      "age_hours": "2.39",
+      "age_hours": "3.26",
       "freshness_status": "fresh",
       "editorial_score": "144",
       "urgency": ""
@@ -104,7 +104,7 @@
       "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "source_name": "The Guardian",
       "published": "Wed, 30 Dec 2026 16:00:26 GMT",
-      "age_hours": "10.00",
+      "age_hours": "10.87",
       "freshness_status": "fresh",
       "editorial_score": "116",
       "urgency": ""
@@ -134,7 +134,7 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-30T08:00:00-05:00",
-      "age_hours": "13.01",
+      "age_hours": "13.88",
       "freshness_status": "editor_fresh",
       "editorial_score": "134",
       "urgency": "WATCH"
@@ -164,43 +164,13 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Wed, 30 Dec 2026 15:27:00 +0000",
-      "age_hours": "10.56",
+      "age_hours": "11.43",
       "freshness_status": "fresh",
       "editorial_score": "92",
       "urgency": ""
     }
   ],
   "editor_signals": [
-    {
-      "headline": "Google's Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "snapshot": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-      "key_data": [
-        "Key people or organizations: Google, Gemini AI, FBI, Citing",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google's Gemini AI code breach is being investigated by the FBI",
-        "Source context: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models...."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-30T09:28:47-05:00",
-      "age_hours": "11.53",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
-      "urgency": "WATCH"
-    },
     {
       "headline": "Report: SpaceX suspended employees' access to Anthropic models over AI distillation",
       "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
@@ -226,39 +196,9 @@
       "source_feed": "https://siliconangle.com/category/ai/feed/",
       "source_name": "SiliconANGLE",
       "published": "Wed, 30 Dec 2026 23:37:16 +0000",
-      "age_hours": "2.39",
+      "age_hours": "3.26",
       "freshness_status": "fresh",
       "editorial_score": "144",
-      "urgency": ""
-    },
-    {
-      "headline": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-      "snapshot": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century;... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-      "key_data": [
-        "Key people or organizations: Trump, Christ, Artificial",
-        "Specific figures mentioned: 2026",
-        "AI desk signal: model, enterprise",
-        "Story focus: Trump as Christ and a robot kicking a child",
-        "Source context: Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable..."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Trump.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
-      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
-      "source_name": "The Guardian",
-      "published": "Wed, 30 Dec 2026 16:00:26 GMT",
-      "age_hours": "10.00",
-      "freshness_status": "fresh",
-      "editorial_score": "116",
       "urgency": ""
     },
     {
@@ -286,9 +226,69 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-30T08:00:00-05:00",
-      "age_hours": "13.01",
+      "age_hours": "13.88",
       "freshness_status": "editor_fresh",
       "editorial_score": "134",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
+      "snapshot": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century;... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Trump, Christ, Artificial",
+        "Specific figures mentioned: 2026",
+        "AI desk signal: model, enterprise",
+        "Story focus: Trump as Christ and a robot kicking a child",
+        "Source context: Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Trump.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "source_name": "The Guardian",
+      "published": "Wed, 30 Dec 2026 16:00:26 GMT",
+      "age_hours": "10.87",
+      "freshness_status": "fresh",
+      "editorial_score": "116",
+      "urgency": ""
+    },
+    {
+      "headline": "Google's Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "snapshot": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Google, Gemini AI, FBI, Citing",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Google's Gemini AI code breach is being investigated by the FBI",
+        "Source context: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-30T09:28:47-05:00",
+      "age_hours": "12.40",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "130",
       "urgency": "WATCH"
     },
     {
@@ -316,48 +316,18 @@
       "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "source_name": "The Guardian",
       "published": "Tue, 29 Dec 2026 17:50:11 GMT",
-      "age_hours": "32.17",
+      "age_hours": "33.04",
       "freshness_status": "editor_fresh",
       "editorial_score": "114",
       "urgency": ""
     }
   ],
   "key_storylines": [
-    "Google's Gemini AI code breach is being investigated by the FBI",
     "Report: SpaceX suspended employees' access to Anthropic models over AI distillation",
-    "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026"
+    "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
+    "How to get the AI pop-ups in your Google Docs to go away"
   ],
   "sections": [
-    {
-      "headline": "Google's Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "snapshot": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
-      "key_data": [
-        "Key people or organizations: Google, Gemini AI, FBI, Citing",
-        "AI desk signal: model, enterprise",
-        "Market context: major AI platform or infrastructure player involved",
-        "Story focus: Google's Gemini AI code breach is being investigated by the FBI",
-        "Source context: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models...."
-      ],
-      "why_it_matters": [
-        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
-        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
-        "Editors should separate meaningful product movement from promotional AI noise."
-      ],
-      "what_to_watch": [
-        "Watch for follow-up statements, product details or customer evidence from Google.",
-        "Track whether competitors answer with pricing, product or integration changes.",
-        "Look for measurable adoption signals rather than promotional claims."
-      ],
-      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
-      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "source_name": "The Verge",
-      "published": "2026-12-30T09:28:47-05:00",
-      "age_hours": "11.53",
-      "freshness_status": "fresh",
-      "editorial_score": "160",
-      "urgency": "WATCH"
-    },
     {
       "headline": "Report: SpaceX suspended employees' access to Anthropic models over AI distillation",
       "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
@@ -383,7 +353,7 @@
       "source_feed": "https://siliconangle.com/category/ai/feed/",
       "source_name": "SiliconANGLE",
       "published": "Wed, 30 Dec 2026 23:37:16 +0000",
-      "age_hours": "2.39",
+      "age_hours": "3.26",
       "freshness_status": "fresh",
       "editorial_score": "144",
       "urgency": ""
@@ -413,7 +383,7 @@
       "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "source_name": "The Guardian",
       "published": "Wed, 30 Dec 2026 16:00:26 GMT",
-      "age_hours": "10.00",
+      "age_hours": "10.87",
       "freshness_status": "fresh",
       "editorial_score": "116",
       "urgency": ""
@@ -443,7 +413,7 @@
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Wed, 30 Dec 2026 15:27:00 +0000",
-      "age_hours": "10.56",
+      "age_hours": "11.43",
       "freshness_status": "fresh",
       "editorial_score": "92",
       "urgency": ""
@@ -473,7 +443,7 @@
       "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
       "source_name": "The Guardian",
       "published": "Wed, 30 Dec 2026 19:53:28 GMT",
-      "age_hours": "6.12",
+      "age_hours": "6.99",
       "freshness_status": "fresh",
       "editorial_score": "84",
       "urgency": ""
@@ -503,9 +473,39 @@
       "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "source_name": "The Verge",
       "published": "2026-12-30T08:00:00-05:00",
-      "age_hours": "13.01",
+      "age_hours": "13.88",
       "freshness_status": "editor_fresh",
       "editorial_score": "134",
+      "urgency": "WATCH"
+    },
+    {
+      "headline": "Google's Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "snapshot": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the... The competitive question is whether this changes the model race, enterprise integrations or customer...",
+      "key_data": [
+        "Key people or organizations: Google, Gemini AI, FBI, Citing",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Google's Gemini AI code breach is being investigated by the FBI",
+        "Source context: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Google.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "source_name": "The Verge",
+      "published": "2026-12-30T09:28:47-05:00",
+      "age_hours": "12.40",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "130",
       "urgency": "WATCH"
     }
   ],
