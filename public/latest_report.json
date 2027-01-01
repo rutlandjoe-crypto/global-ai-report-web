@@ -1,287 +1,501 @@
 {
   "site": "Global AI Report",
   "vertical": "AI",
-  "headline": "The AI graveyard: a running list of projects and startups that didn't make it",
-  "snapshot": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-  "updated_at": "2026-12-31 10:45:42 PM ET",
-  "generated_at": "2026-12-31 10:45:42 PM ET",
+  "headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+  "snapshot": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+  "updated_at": "2027-01-01 02:43:15 AM ET",
+  "generated_at": "2027-01-01 02:43:15 AM ET",
   "video_url": "https://www.youtube.com/embed/21X5lGlDOfg?rel=0&autoplay=1&mute=1",
   "freshness": {
     "max_live_story_age_hours": 12,
     "max_editor_story_age_hours": 36,
     "max_public_fallback_age_hours": 72,
-    "total_items_checked": 176,
-    "live_fresh_items": 8,
-    "editor_fresh_items": 45,
-    "public_fallback_items": 98,
-    "stale_or_blocked_items": 168,
+    "total_items_checked": 107,
+    "live_fresh_items": 7,
+    "editor_fresh_items": 26,
+    "public_fallback_items": 60,
+    "stale_or_blocked_items": 100,
     "unknown_date_items": 0,
-    "last_checked": "2026-12-31 10:45:42 PM ET"
+    "last_checked": "2027-01-01 02:43:15 AM ET"
   },
   "live_newsroom": [
     {
+      "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "snapshot": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain's economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary...",
+      "key_data": [
+        "Key people or organizations: Risks, MP, Exclusive, Toby Perkins",
+        "Story focus: Risks for economy and environment if datacentre rollout bungled, MP warns",
+        "Source context: Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain's economic growth and..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Risks.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "source_name": "The Guardian",
+      "published": "Fri, 01 Jan 2027 06:00:11 GMT",
+      "age_hours": "1.72",
+      "freshness_status": "fresh",
+      "editorial_score": "66",
+      "urgency": ""
+    },
+    {
+      "headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "snapshot": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: River AI, River, Base, River AI Inc",
+        "Specific figures mentioned: 1, 60, 2.66, $1.1 billion",
+        "AI desk signal: model, chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: River AI releases cutting-edge River-1-Base model developed in 60 days"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from River AI.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+      "age_hours": "7.30",
+      "freshness_status": "fresh",
+      "editorial_score": "114",
+      "urgency": ""
+    },
+    {
       "headline": "The AI graveyard: a running list of projects and startups that didn't make it",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "snapshot": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "snapshot": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Apple, Siri AI, OpenAI",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: The AI graveyard",
+        "Source context: From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Apple.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 31 Dec 2026 18:30:00 +0000",
-      "age_hours": "9.26",
-      "freshness_status": "fresh",
-      "editorial_score": "80",
+      "age_hours": "13.22",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "58",
       "urgency": "WATCH"
     },
     {
-      "headline": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "snapshot": "Does vinyl still sound better when the music comes from pixels?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Thu, 31 Dec 2026 19:42:50 +0000",
-      "age_hours": "8.05",
+      "headline": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+      "snapshot": "My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading in It's that time of year again when, rather than looking back, I get out my crystal ball to try to predict the biggest health issues for...",
+      "key_data": [
+        "Key people or organizations: Man, Devi Sridhar, My, It",
+        "Specific figures mentioned: 2027",
+        "Story focus: Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+        "Source context: My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading in It's that..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Man.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "source_name": "The Guardian",
+      "published": "Fri, 01 Jan 2027 05:00:09 GMT",
+      "age_hours": "2.72",
       "freshness_status": "fresh",
-      "editorial_score": "68",
+      "editorial_score": "66",
       "urgency": ""
     },
     {
-      "headline": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "snapshot": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Thu, 31 Dec 2026 19:27:58 +0000",
-      "age_hours": "8.30",
+      "headline": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+      "snapshot": "Elon Musk's artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for the new model. The company says no publicly... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: SpaceXSI, Grok, SpaceX, Tesla",
+        "Specific figures mentioned: 5",
+        "AI desk signal: model, enterprise",
+        "Story focus: SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+        "Source context: Elon Musk's artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from SpaceXSI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+      "age_hours": "9.13",
       "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "snapshot": "Sorry, security teams: You've got a lot of work to do",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Thu, 31 Dec 2026 17:17:01 +0000",
-      "age_hours": "10.48",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "ManxOS steps onto the stage to honor the Isle of Man",
-      "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
-      "snapshot": "Whole new digital sovereignty-focused remix of Kubuntu with added AI",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Thu, 31 Dec 2026 16:30:00 +0000",
-      "age_hours": "11.26",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
+      "editorial_score": "90",
+      "urgency": "WATCH"
     }
   ],
   "editor_signals": [
     {
+      "headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "snapshot": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: River AI, River, Base, River AI Inc",
+        "Specific figures mentioned: 1, 60, 2.66, $1.1 billion",
+        "AI desk signal: model, chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: River AI releases cutting-edge River-1-Base model developed in 60 days"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from River AI.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+      "age_hours": "7.30",
+      "freshness_status": "fresh",
+      "editorial_score": "114",
+      "urgency": ""
+    },
+    {
+      "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "snapshot": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain's economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary...",
+      "key_data": [
+        "Key people or organizations: Risks, MP, Exclusive, Toby Perkins",
+        "Story focus: Risks for economy and environment if datacentre rollout bungled, MP warns",
+        "Source context: Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain's economic growth and..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Risks.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "source_name": "The Guardian",
+      "published": "Fri, 01 Jan 2027 06:00:11 GMT",
+      "age_hours": "1.72",
+      "freshness_status": "fresh",
+      "editorial_score": "66",
+      "urgency": ""
+    },
+    {
       "headline": "The AI graveyard: a running list of projects and startups that didn't make it",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "snapshot": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "snapshot": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Apple, Siri AI, OpenAI",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: The AI graveyard",
+        "Source context: From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Apple.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 31 Dec 2026 18:30:00 +0000",
-      "age_hours": "9.26",
-      "freshness_status": "fresh",
-      "editorial_score": "80",
+      "age_hours": "13.22",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "58",
       "urgency": "WATCH"
     },
     {
-      "headline": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "snapshot": "Anthropic has yet to publicly comment on the allegations.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.engadget.com/rss.xml",
-      "source_name": "Engadget",
-      "published": "Wed, 30 Dec 2026 18:56:55 +0000",
-      "age_hours": "32.81",
+      "headline": "Report: SpaceX suspended employees' access to Anthropic models over AI distillation",
+      "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
+      "snapshot": "SpaceX Corp. reportedly suspended its employees' access to Anthropic's artificial intelligence models after finding that they had breached its terms of service. The New York Times today cited sources as saying that the unauthorized use included distillation. That's a term for... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: SpaceX, Anthropic, SpaceX Corp, York Times",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: Report",
+        "Source context: SpaceX Corp. reportedly suspended its employees' access to Anthropic's artificial intelligence models after finding that they had breached its terms..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from SpaceX.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Wed, 30 Dec 2026 23:37:16 +0000",
+      "age_hours": "32.10",
       "freshness_status": "editor_fresh",
-      "editorial_score": "72",
+      "editorial_score": "114",
       "urgency": ""
     },
     {
-      "headline": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-      "snapshot": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century;...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
-      "source_name": "The Guardian",
-      "published": "Wed, 30 Dec 2026 16:00:26 GMT",
-      "age_hours": "35.75",
+      "headline": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+      "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+      "snapshot": "Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The gap between perceived and... The competitive question is whether this changes the model race, enterprise integrations or customer lock-in...",
+      "key_data": [
+        "Key people or organizations: Sovereign AI",
+        "AI desk signal: model, agent, enterprise",
+        "Story focus: Sovereign AI faces a real-world test as enterprises confront gaps in control",
+        "Source context: Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Sovereign AI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 19:33:27 +0000",
+      "age_hours": "12.16",
       "freshness_status": "editor_fresh",
-      "editorial_score": "68",
-      "urgency": ""
-    },
-    {
-      "headline": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "snapshot": "Does vinyl still sound better when the music comes from pixels?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Thu, 31 Dec 2026 19:42:50 +0000",
-      "age_hours": "8.05",
-      "freshness_status": "fresh",
-      "editorial_score": "68",
-      "urgency": ""
-    },
-    {
-      "headline": "Google treated consent as a 'speed bump' in the AI race – a $1bn miscalculation",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "snapshot": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users' consent At the close of 2024, Google executives were worried the company's AI assistant, Gemini, wasn't growing fast enough. But the tech giant had something few of its rivals...",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
-      "source_name": "The Guardian",
-      "published": "Thu, 31 Dec 2026 12:00:49 GMT",
-      "age_hours": "15.75",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "62",
+      "editorial_score": "96",
       "urgency": ""
     }
   ],
   "key_storylines": [
-    "The AI graveyard: a running list of projects and startups that didn't make it",
-    "No needle needed! Play your records with an iPhone camera and GPT instead",
-    "SpaceX reportedly used Anthropic's AI models to train Grok"
+    "River AI releases cutting-edge River-1-Base model developed in 60 days",
+    "Risks for economy and environment if datacentre rollout bungled, MP warns",
+    "The AI graveyard: a running list of projects and startups that didn't make it"
   ],
   "sections": [
     {
+      "headline": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "snapshot": "River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia... The larger angle is AI infrastructure: compute capacity, chip access and data-center economics are...",
+      "key_data": [
+        "Key people or organizations: River AI, River, Base, River AI Inc",
+        "Specific figures mentioned: 1, 60, 2.66, $1.1 billion",
+        "AI desk signal: model, chip, nvidia",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: River AI releases cutting-edge River-1-Base model developed in 60 days"
+      ],
+      "why_it_matters": [
+        "AI competition is increasingly being decided by infrastructure, not just product announcements.",
+        "Compute supply, data-center capacity and institutional buyers can shape which companies actually scale.",
+        "Editors should frame the story around power, procurement, capacity and durable competitive advantage."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from River AI.",
+        "Track whether the story changes compute capacity, cloud spending or supplier leverage.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Infrastructure angle: compute capacity, supplier leverage and enterprise/government demand.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 00:25:14 +0000",
+      "age_hours": "7.30",
+      "freshness_status": "fresh",
+      "editorial_score": "114",
+      "urgency": ""
+    },
+    {
+      "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "snapshot": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain's economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary...",
+      "key_data": [
+        "Key people or organizations: Risks, MP, Exclusive, Toby Perkins",
+        "Story focus: Risks for economy and environment if datacentre rollout bungled, MP warns",
+        "Source context: Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain's economic growth and..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Risks.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "source_name": "The Guardian",
+      "published": "Fri, 01 Jan 2027 06:00:11 GMT",
+      "age_hours": "1.72",
+      "freshness_status": "fresh",
+      "editorial_score": "66",
+      "urgency": ""
+    },
+    {
       "headline": "The AI graveyard: a running list of projects and startups that didn't make it",
       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "snapshot": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
+      "snapshot": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. The competitive question is whether this changes the model race, enterprise integrations or customer lock-in as major AI providers battle for durable platform advantage.",
+      "key_data": [
+        "Key people or organizations: Apple, Siri AI, OpenAI",
+        "AI desk signal: model, enterprise",
+        "Market context: major AI platform or infrastructure player involved",
+        "Story focus: The AI graveyard",
+        "Source context: From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations...."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Apple.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
       "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "source_name": "TechCrunch",
       "published": "Thu, 31 Dec 2026 18:30:00 +0000",
-      "age_hours": "9.26",
-      "freshness_status": "fresh",
-      "editorial_score": "80",
+      "age_hours": "13.22",
+      "freshness_status": "editor_fresh",
+      "editorial_score": "58",
       "urgency": "WATCH"
     },
     {
-      "headline": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "snapshot": "Does vinyl still sound better when the music comes from pixels?",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Thu, 31 Dec 2026 19:42:50 +0000",
-      "age_hours": "8.05",
+      "headline": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+      "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+      "snapshot": "Elon Musk's artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work. Engineering is where SpaceXSI is making its strongest claims for the new model. The company says no publicly... The competitive question is whether this changes the model race, enterprise integrations or...",
+      "key_data": [
+        "Key people or organizations: SpaceXSI, Grok, SpaceX, Tesla",
+        "Specific figures mentioned: 5",
+        "AI desk signal: model, enterprise",
+        "Story focus: SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+        "Source context: Elon Musk's artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering..."
+      ],
+      "why_it_matters": [
+        "This affects the competitive race among major AI platforms, model providers and enterprise vendors.",
+        "The key test is whether the move changes customer behavior, integration depth or platform lock-in.",
+        "Editors should separate meaningful product movement from promotional AI noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from SpaceXSI.",
+        "Track whether competitors answer with pricing, product or integration changes.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Platform competition angle: model capability, integration depth and customer lock-in.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Thu, 31 Dec 2026 22:35:14 +0000",
+      "age_hours": "9.13",
       "freshness_status": "fresh",
-      "editorial_score": "68",
-      "urgency": ""
+      "editorial_score": "90",
+      "urgency": "WATCH"
     },
     {
-      "headline": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "snapshot": "Anthropic has yet to publicly comment on the allegations.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.engadget.com/rss.xml",
-      "source_name": "Engadget",
-      "published": "Wed, 30 Dec 2026 18:56:55 +0000",
-      "age_hours": "32.81",
-      "freshness_status": "editor_fresh",
-      "editorial_score": "72",
-      "urgency": ""
+      "headline": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+      "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+      "snapshot": "The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificial intelligence firm Air Space Intelligence Inc. According to the FAA, the... The business angle is capital allocation: investors and strategic buyers are still sorting which AI...",
+      "key_data": [
+        "Key people or organizations: FAA, Air Space Intelligence, Federal Aviation Administration, Air Space Intelligence Inc",
+        "Specific figures mentioned: 10%",
+        "Story focus: FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+        "Source context: The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that..."
+      ],
+      "why_it_matters": [
+        "This is a capital-allocation story as the AI market separates durable businesses from momentum plays.",
+        "Funding, valuation and acquisition signals can reveal where investors believe defensibility exists.",
+        "Editors should connect the deal logic to revenue, infrastructure costs and enterprise demand."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from FAA.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "AI adoption angle: separate verified business impact from product-cycle noise.",
+      "source_feed": "https://siliconangle.com/category/ai/feed/",
+      "source_name": "SiliconANGLE",
+      "published": "Fri, 01 Jan 2027 02:04:34 +0000",
+      "age_hours": "5.64",
+      "freshness_status": "fresh",
+      "editorial_score": "70",
+      "urgency": "WATCH"
     },
     {
-      "headline": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "snapshot": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "source_name": "TechCrunch",
-      "published": "Thu, 31 Dec 2026 19:27:58 +0000",
-      "age_hours": "8.30",
+      "headline": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
+      "snapshot": "My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading in It's that time of year again when, rather than looking back, I get out my crystal ball to try to predict the biggest health issues for...",
+      "key_data": [
+        "Key people or organizations: Man, Devi Sridhar, My, It",
+        "Specific figures mentioned: 2027",
+        "Story focus: Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
+        "Source context: My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading in It's that..."
+      ],
+      "why_it_matters": [
+        "This belongs in the broader AI adoption story across business, labor, policy and technology infrastructure.",
+        "The newsroom value is identifying whether the development changes behavior, budgets or institutional trust.",
+        "Editors should separate real market movement from promotional noise."
+      ],
+      "what_to_watch": [
+        "Watch for follow-up statements, product details or customer evidence from Man.",
+        "Track whether competitors, regulators or enterprise customers respond.",
+        "Look for measurable adoption signals rather than promotional claims."
+      ],
+      "editor_note": "Developing AI industry story; prioritize primary company statements, filings, technical details and customer impact.",
+      "source_feed": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "source_name": "The Guardian",
+      "published": "Fri, 01 Jan 2027 05:00:09 GMT",
+      "age_hours": "2.72",
       "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "snapshot": "Sorry, security teams: You've got a lot of work to do",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Thu, 31 Dec 2026 17:17:01 +0000",
-      "age_hours": "10.48",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
-      "urgency": ""
-    },
-    {
-      "headline": "ManxOS steps onto the stage to honor the Isle of Man",
-      "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
-      "snapshot": "Whole new digital sovereignty-focused remix of Kubuntu with added AI",
-      "key_data": [],
-      "why_it_matters": [],
-      "what_to_watch": [],
-      "editor_note": "",
-      "source_feed": "https://www.theregister.com/headlines.atom",
-      "source_name": "The Register",
-      "published": "Thu, 31 Dec 2026 16:30:00 +0000",
-      "age_hours": "11.26",
-      "freshness_status": "fresh",
-      "editorial_score": "54",
+      "editorial_score": "66",
       "urgency": ""
     }
   ],
